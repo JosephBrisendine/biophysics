@@ -25,7 +25,7 @@ The picture is a staircase that repeats for ever (Figure 9.1), each flight like 
 The ratio of each rate to its reverse is fixed by the free energy the step gives up. In the product over a whole turn, everything that belongs to the machine cancels:
 
 $$
-A = \ln\frac{\Pi_+}{\Pi_-}, \qquad\Pi_\pm= \prod_{i=1}^{N} k_i^{\pm} \qquad\qquad\text{(9.2)}
+A = \ln\thinspace\frac{\Pi_+}{\Pi_-}, \qquad\Pi_\pm= \prod_{i=1}^{N} k_i^{\pm} \qquad\qquad\text{(9.2)}
 $$
 
 For a machine that turns $S$ into $P$, the drive is $A = \mu_{S} - \mu_{P}$. It vanishes when the two are at equilibrium with one another.
@@ -47,7 +47,7 @@ $$
 A machine is therefore two independent things. One is a **coin**, which decides the direction of each turn and falls forward or backward with probability
 
 $$
-p_\pm= \frac{e^{\pm A/2}}{2\cosh(A/2)} \qquad\qquad\text{(9.4)}
+p_\pm= \frac{e^{\pm A/2}}{2\cos\thinspace h(A/2)} \qquad\qquad\text{(9.4)}
 $$
 
 The other is a **clock**, which decides when the turn is complete and knows nothing of the coin. The bias of the coin depends on the drive alone and is set by the bath. The molecule has a say only in the clock.
@@ -71,7 +71,7 @@ This is the fluctuation theorem in its most familiar form. In Part One it was no
 The form that growth does obey holds here as well. Weight each history by $e^{-\chi\sigma}$, where $\sigma= nA$ is what it has dissipated in its turns. Let $\Lambda(\chi)$ be the rate at which the weighted total grows. It is an eigenvalue of the rates of the ring, with the step that closes the ring weighted by $e^{\mp\chi A}$. In the determinant that fixes the eigenvalues, $\chi$ can enter only through products that go right round. There are two of these, $\Pi_{+}$ and $\Pi_{-}$, so that
 
 $$
-Q(\Lambda) = \Pi_+e^{-\chi A} + \Pi_-e^{\chi A} = 2\sqrt{\Pi_+\Pi_-}\thinspace\cosh\negthinspace\big[A(\chi-\tfrac12)\big] \qquad\qquad\text{(9.6)}
+Q(\Lambda) = \Pi_+e^{-\chi A} + \Pi_-e^{\chi A} = 2\sqrt{\Pi_+\Pi_-}\thinspace\cos\thinspace h\negthinspace\big[A(\chi-\tfrac12)\big] \qquad\qquad\text{(9.6)}
 $$
 
 where $Q$ is a polynomial of degree $N$ that doesn't contain $\chi$. The coin is on the right of this equation and the clock is on the left. The right side is unchanged when $\chi$ is replaced by $1 - \chi$. Hence so is $\Lambda$:
@@ -121,13 +121,13 @@ They are the greatest speed, the extent to which substrate fills the machines, a
 Two machines with the same $J$ may differ in how evenly they turn. Let the variance of $n$ grow as $FJt$. For events that come at random $F$ is one, and for a perfect clock with no backward turns it is zero. Let $c^{2}$ be the variance of the time of one turn, divided by the square of its mean. The coin and the clock each contribute:
 
 $$
-F = \coth\frac A2 - (1-c^2)\tanh\frac A2 \qquad\qquad\text{(9.12)}
+F = \coth\thinspace\frac A2 - (1-c^2)\tanh\thinspace\frac A2 \qquad\qquad\text{(9.12)}
 $$
 
 The drive limits the evenness. For a ring of $N$ states,
 
 $$
-F \ \ge\  \frac1N\coth\frac{A}{2N} \ \ge\  \frac2A \qquad\qquad\text{(9.13)}
+F \ \ge\  \frac1N\coth\thinspace\frac{A}{2N} \ \ge\  \frac2A \qquad\qquad\text{(9.13)}
 $$
 
 The first bound is reached when all steps are alike. When the drive is strong it becomes $F \ge1/N$, so that a machine more regular than $1/N$ has more than $N$ states. In this way the unevenness of its turning shows states that can't be seen. When the number of states is large only the drive is left, and $F$ can't be less than $2/A$.
@@ -155,7 +155,7 @@ $$
 Suppose the forward rates are already as great as they can be, limited for instance by diffusion, and only the depths of the states can still be changed. The depths move push from one step to another. The turning is fastest when
 
 $$
-\sinh\frac{x_i}{2} \ \propto\  \frac{1}{\sqrt{k_i^+}}, \qquad\text{and for small } A \qquad J = \frac{A}{\big(\sum_i 1/\sqrt{k_i^+}\big)^2} \qquad\qquad\text{(9.16)}
+\sinh\thinspace\frac{x_i}{2} \ \propto\  \frac{1}{\sqrt{k_i^+}}, \qquad\text{and for small } A \qquad J = \frac{A}{\big(\sum_i 1/\sqrt{k_i^+}\big)^2} \qquad\qquad\text{(9.16)}
 $$
 
 **The slowest step should be given the most push.** A deep state spoils this. It makes the step into it steep and the step out of it shallow, and the machine spends its time in the hole. To grip well and to let go are two demands on one energy, a theme of Chapter 10.
@@ -173,7 +173,7 @@ $$
 As $a$ is raised from nothing to a great excess, $R$ goes from $k_{2}'/k_{2}$ to $k_{1}/k_{1}'$. Divide the second by the first:
 
 $$
-\frac{R_{\max}}{R_{\min}} = \frac{k_1k_2}{k_1'k_2'} = e^{A}, \qquad\frac{\partial\ln R}{\partial\ln a} \ \le\  \tanh\frac A4 \qquad\qquad\text{(9.18)}
+\frac{R_{\max}}{R_{\min}} = \frac{k_1k_2}{k_1'k_2'} = e^{A}, \qquad\frac{\partial\ln\thinspace R}{\partial\ln\thinspace a} \ \le\  \tanh\thinspace\frac A4 \qquad\qquad\text{(9.18)}
 $$
 
 **The range of the switch is the exponential of the drive.** At equilibrium the range is one. The enzymes may be present in any amounts and the protein won't take notice, because catalysts don't move an equilibrium. With a drive the ratio of the forms reports the amount of an enzyme, and the cell can use it as a signal.
@@ -350,7 +350,7 @@ since the mean of the squares of $N$ numbers is not less than the square of thei
 **9.4 An hourglass.** By (9.14) with $\varepsilon= 0.01$ the count costs at least $20{,}000\thinspace kT$. At $18\thinspace kT$ per turn this is about 1,100 turns. To come near this the machine needs many states: at $N = 18$ the first bound of (9.13) gives $F = 0.120$, against $2/A = 0.111$. With three states $F$ is at least
 
 $$
-\tfrac13\coth3 = 0.335
+\tfrac13\coth\thinspace3 = 0.335
 $$
 
 and $n = F/\varepsilon^{2}$ is about 3,350 turns, or $60{,}000\thinspace kT$. Either cost is small. A bacterium uses some $10^{10}$ ATP to make a cell. For most purposes, then, precision in timing is limited by the design of the machine and not by its fuel.
@@ -361,4 +361,4 @@ $$
 (\lambda+ d)\thinspace w = J\thinspace\frac{w}{m}, \qquad\lambda+ d = \frac Jm
 $$
 
-The worth itself cancels. During its mean stay $1/(\lambda+ d)$ the machine makes $J/(m(\lambda+ d))$ copies, which is exactly one. This holds at every growth rate, since the stay includes dilution. The number $\mathcal{R}$ of Part One counts the copies made before breaking, with dilution left out. It is $J/(md) = 1 + \lambda/d$, in agreement with equation (1.7). For a ribosome, counting only its amino acids, $J/m$ is one per 8.3 minutes. Since $\lambda$ can't exceed it, no cell with such ribosomes can double in less than $8.3\thinspace\ln2$, or 5.7 minutes, whatever else it does.
+The worth itself cancels. During its mean stay $1/(\lambda+ d)$ the machine makes $J/(m(\lambda+ d))$ copies, which is exactly one. This holds at every growth rate, since the stay includes dilution. The number $\mathcal{R}$ of Part One counts the copies made before breaking, with dilution left out. It is $J/(md) = 1 + \lambda/d$, in agreement with equation (1.7). For a ribosome, counting only its amino acids, $J/m$ is one per 8.3 minutes. Since $\lambda$ can't exceed it, no cell with such ribosomes can double in less than $8.3\thinspace\ln\thinspace2$, or 5.7 minutes, whatever else it does.

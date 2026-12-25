@@ -300,7 +300,7 @@ When $q > k$ no supply of food lets machines keep up. The ratio $W/M$ rises with
 A crystal still makes more of itself in that new layers copy the order of the old ones, and new surface is made by surface. It lacks a way to return to its first size. If something outside breaks it in two whenever it reaches $2z_{0}$ molecules, the pieces multiply exponentially, with
 
 $$
-\lambda= \frac{\ln2}{T}, \qquad T = \frac{3\thinspace z_0^{1/3}}{c}\thinspace\big(2^{1/3}-1\big)
+\lambda= \frac{\ln\thinspace2}{T}, \qquad T = \frac{3\thinspace z_0^{1/3}}{c}\thinspace\big(2^{1/3}-1\big)
 $$
 
 A stirred solution of crystals does this. The breaking is done by the stirrer, whereas a cell divides on its own account.

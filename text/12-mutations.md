@@ -37,7 +37,7 @@ That errors destroy is thus not a law of its own. For a poor sequence most error
 *The push.* If single errors change $\xi$ by small amounts, (12.3) becomes a statement about drift and diffusion. Let $D_{\xi}$ be half the mean square change of $\xi$ per turn, and let it be the same for all $\xi$. Then $\xi$ drifts at the mean rate
 
 $$
-\langle\dot\xi\rangle_{\text{errors}} = D_\xi\thinspace\frac{d\ln\Omega}{d\xi} \qquad\qquad\text{(12.4)}
+\langle\dot\xi\rangle_{\text{errors}} = D_\xi\thinspace\frac{d\ln\thinspace\Omega}{d\xi} \qquad\qquad\text{(12.4)}
 $$
 
 This is the Einstein relation. The logarithm of $\Omega$ is an entropy, and errors push along its gradient, as thermal motion does. No single error has a direction. There are only more sequences on one side than on the other.
@@ -158,7 +158,7 @@ $$
 Like every such distribution, (12.14) makes a certain quantity as large as possible:
 
 $$
-\langle g\rangle_P - \frac{1}{2N}\sum_s P_s\ln\frac{P_s}{q_s} \qquad\qquad\text{(12.15)}
+\langle g\rangle_P - \frac{1}{2N}\sum_s P_s\ln\thinspace\frac{P_s}{q_s} \qquad\qquad\text{(12.15)}
 $$
 
 It is growth less the price of information, once more. For a population without end the price was the rent. For a small one it is $1/2N$ per nat.
@@ -196,13 +196,13 @@ Let a large population stand on a long slope, where improvements worth $s$ each 
 By Fisher’s theorem the speed $v$ is the variance of $g$ in the cloud. In a population without end, a few sequences would at once be far ahead, and the variance would grow without limit. But sequences come in whole numbers. The front of the cloud is where the expected number falls to one. For a Gaussian cloud of variance $v$ this is at a height $\ell$ above the mean, with
 
 $$
-\ell^2 = 2v\ln N \qquad\qquad\text{(12.19)}
+\ell^2 = 2v\ln\thinspace N \qquad\qquad\text{(12.19)}
 $$
 
 The front moves when one of the few sequences there is improved. They multiply at the rate $\ell$ relative to the mean, and it takes them a time of about $\ln(s/u)/\ell$ to become numerous enough to yield a sequence one step better. So $v = s\ell/\ln(s/u)$. Eliminating $\ell$,
 
 $$
-v \ \approx\  \frac{2s^2\thinspace\ln N}{\ln^2(s/u)} \qquad\qquad\text{(12.20)}
+v \ \approx\  \frac{2s^2\thinspace\ln\thinspace N}{\ln^2(s/u)} \qquad\qquad\text{(12.20)}
 $$
 
 The speed rises only as the logarithm of the number. Improvements that arise in different lines can’t be joined. They compete, and all but one of them are lost. **What limits a large population is not the supply of improvements but the fact that each sequence has only one parent.** If sequences exchange pieces, improvements at different places need not compete, letters become independent as in (12.7), and the speed can rise with the number itself.
@@ -281,7 +281,7 @@ $$
 
 For $\Delta \gg\kappa$ this is $1 - \kappa/2\Delta$. The share of wrong letters is the chance of an error, $\kappa/2$, divided by the disadvantage. For $\Delta \ll\kappa$ it is $\tfrac12 + \Delta/4\kappa$. The letter then does little better than chance, but there is no threshold: a single place always leans towards the right letter.
 
-**12.2 Up or down.** Here $d\thinspace\ln\Omega/d\xi= -\xi/\sigma^{2}$, so by (12.4) the mean drifts as
+**12.2 Up or down.** Here $d\thinspace\ln\thinspace\Omega/d\xi= -\xi/\sigma^{2}$, so by (12.4) the mean drifts as
 
 $$
 \frac{d\langle\xi\rangle}{dt} = -\frac{D_\xi}{\sigma^2}\thinspace\langle\xi\rangle
@@ -307,7 +307,7 @@ $$
 
 or $\varepsilon= 5 \times10^{-4}$. With more errors than that the second wins, though it is worth less.
 
-In a small population the odds of the second against the first are, by (12.14), $e^{\Delta I - 2N \times0.01}$, where $\Delta I = 20\thinspace\ln4 = 27.7$ is the difference of information. The second is found more often if $N$ is below $27.7/0.02 = 1{,}390$. Errors and small numbers favour the same thing, a function that many sequences can do.
+In a small population the odds of the second against the first are, by (12.14), $e^{\Delta I - 2N \times0.01}$, where $\Delta I = 20\thinspace\ln\thinspace4 = 27.7$ is the difference of information. The second is found more often if $N$ is below $27.7/0.02 = 1{,}390$. Errors and small numbers favour the same thing, a function that many sequences can do.
 
 **12.6 A clock.** At a free place the population takes on a redrawn letter at the rate $\kappa$, by (12.13). Neither line has had its letter redrawn since they parted with the probability $e^{-2\kappa t}$. In that case the letters agree. Otherwise they agree by chance, one time in four. So
 

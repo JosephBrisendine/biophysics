@@ -102,14 +102,14 @@ $$
 
 For each division a cell must take in at least the free energy of one newborn cell in the bath. This is the second law for replication.
 
-What is counted matters. If one daughter is chosen at random at each division, a history is weighted by its probability and not by its number of descendants. Each division then contributes a factor of one half, and $\sigma$ in equation (3.6) is replaced by $\sigma- K\thinspace\ln2$. The missing $\ln2$ is the information in the choice of daughter.
+What is counted matters. If one daughter is chosen at random at each division, a history is weighted by its probability and not by its number of descendants. Each division then contributes a factor of one half, and $\sigma$ in equation (3.6) is replaced by $\sigma- K\thinspace\ln\thinspace2$. The missing $\ln\thinspace2$ is the information in the choice of daughter.
 
 ## 3.5 The dividing step
 
 Suppose a full-grown cell can become two newborn cells by several routes, with rates $a_{i}$ and reverse rates $b_{i} = a_{i}e^{-\sigma_{i}}$. The total rate of fusing back, divided by the total rate of dividing, is the average of $e^{-\sigma}$ over routes. Since the exponential is convex,
 
 $$
-\langle\sigma_{\text{div}}\rangle\ \ge\  \ln\frac{\text{rate of dividing}}{\text{rate of fusing back}} \qquad\qquad\text{(3.13)}
+\langle\sigma_{\text{div}}\rangle\ \ge\  \ln\thinspace\frac{\text{rate of dividing}}{\text{rate of fusing back}} \qquad\qquad\text{(3.13)}
 $$
 
 Fusion requires two cells to meet, so its rate is proportional to their concentration. **Each tenfold dilution raises the least dissipation per division by $2.3\thinspace kT$.** One-way division is the limit of infinite dilution. It would cost infinite free energy, and the dilute world approaches it only logarithmically.
@@ -143,7 +143,7 @@ whatever its size. Here $\kappa$ is the bending stiffness and $\bar{\kappa}$ the
 
 ## 3.7 Magnitudes
 
-An *E. coli* cell holds about $3 \times10^{-13}$ g of dry matter and makes about 71 g of cells from a mole of glucose. If 40 to 45% of the free energy of the glucose is stored, it dissipates of order $10^{12}\thinspace kT$ per division. The topological term, the $\ln2$ and the logarithm of the dilution are all minute beside this.
+An *E. coli* cell holds about $3 \times10^{-13}$ g of dry matter and makes about 71 g of cells from a mole of glucose. If 40 to 45% of the free energy of the glucose is stored, it dissipates of order $10^{12}\thinspace kT$ per division. The topological term, the $\ln\thinspace2$ and the logarithm of the dilution are all minute beside this.
 
 A whole cell is therefore never seen to run backwards. The theorem constrains it all the same, through inequalities such as (3.12) and (3.13). The fluctuations themselves are visible in single pumps and channels, and in vesicles tens of nanometres across.
 
@@ -160,7 +160,7 @@ A whole cell is therefore never seen to run backwards. The theorem constrains it
 The chapter assumes that the bath is held fixed, that the cells are dilute and independent, and that the contents of a cell are bounded. A cell that fuses with a bath cell is counted as a descendant, which is negligible at high dilution. Copying of a genetic parts list, which may add a term for information, is not treated.
 
 - The general theorem behind equation (3.6), for probabilities, is reviewed by [Rao and Esposito](https://arxiv.org/pdf/1807.09242).
-- The $K\thinspace\ln2$ term appears in [Genthon and Lacoste](https://pmc.ncbi.nlm.nih.gov/articles/PMC7367869), as a relation between two ways of sampling a family tree.
+- The $K\thinspace\ln\thinspace2$ term appears in [Genthon and Lacoste](https://pmc.ncbi.nlm.nih.gov/articles/PMC7367869), as a relation between two ways of sampling a family tree.
 - The argument of Section 3.5 is that of [England](https://www.englandlab.com/uploads/7/8/0/3/7803054/2013jcpsrep.pdf), who took the falling apart of a cell as the reverse path. [Kolchinsky](https://arxiv.org/html/2404.01130v3) discusses why that choice fails.
 - [Sughiyama and co-workers](https://arxiv.org/html/2201.09417) treat the thermodynamics of steady growth without fluctuations or division. For a whole culture, the content of equation (3.12) is well known: [the second law sets a maximum yield of biomass from food](https://infoscience.epfl.ch/record/172092/files/jnetdy.2010.024.pdf?version=1). Here it is derived for single lines of descent, per division.
 - The rule for the voltage, and the paradox behind Problem 3.2, are in [Freitas, Delvenne and Esposito](https://arxiv.org/pdf/2008.10578). The ratio $\bar{\kappa}/\kappa$ is from [this simulation study](https://pmc.ncbi.nlm.nih.gov/articles/PMC3309410).
@@ -186,7 +186,7 @@ This is not $e^{x}$ even at the start, and it falls as time passes. A lump that 
 **3.2 A pump with no fuel.** Measure voltage in units of $kT/e$ and let $v = e^{2}/(CkT)$ be the change made by one crossing. Consider an inward crossing that takes the voltage from $\psi$ to $\psi+ v$. If it feels only the voltage before it, its rate is proportional to $e^{-\alpha\psi}$. The reverse crossing starts from $\psi+ v$, and its rate is proportional to $e^{(1 - \alpha)(\psi+ v)}$. So
 
 $$
-\ln\frac{\text{inward}}{\text{outward}} = -\psi- (1-\alpha)\thinspace v
+\ln\thinspace\frac{\text{inward}}{\text{outward}} = -\psi- (1-\alpha)\thinspace v
 $$
 
 The true free energy change is the change of the stored energy, which would give $-\psi- v/2$, the mean of the voltages before and after. The rule is wrong unless $\alpha= \tfrac12$. Now let an ion go in through the pump and out through the leak. The voltage returns to its first value, no fuel is used, and the sum of the logarithms round the cycle ought to be zero. It is
@@ -199,4 +199,4 @@ or $(\alpha_{1} - \alpha_{2})e^{2}/C$ in units of energy. The model drives a cur
 
 With $\alpha_{1} - \alpha_{2} = \tfrac12$, the push is below $0.01\thinspace kT$ when $e^{2}/C$ is below $0.02\thinspace kT$. By the table in Section 3.6 this happens at a radius of 50 nm. Since $C$ grows as the area, the error falls as $1/R^{2}$.
 
-**3.3 Dilution.** By (3.13) the least dissipation rises by $\ln10^{6} = 13.8\thinspace kT$. The topological term is about $280\thinspace kT$, some twenty times larger. For dilution to matter as much as topology, the culture would have to be diluted by $e^{280}$, or about $10^{122}$. The logarithm keeps the cost of dilution small in any world of finite size.
+**3.3 Dilution.** By (3.13) the least dissipation rises by $\ln\thinspace10^{6} = 13.8\thinspace kT$. The topological term is about $280\thinspace kT$, some twenty times larger. For dilution to matter as much as topology, the culture would have to be diluted by $e^{280}$, or about $10^{122}$. The logarithm keeps the cost of dilution small in any world of finite size.

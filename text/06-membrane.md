@@ -9,7 +9,7 @@ The membrane is described by its permeabilities $P$, one for each substance, and
 Let the bath be held, let nothing react, and wait. Every substance that can cross moves until its free energy per particle is the same on both sides:
 
 $$
-\ln c^{\rm in}_ i + q_i\psi= \ln c^{\rm out}_ i, \qquad\psi= \frac{e(\varphi_{\rm in}-\varphi_{\rm out})}{kT} \qquad\qquad\text{(6.1)}
+\ln\thinspace c^{\rm in}_ i + q_i\psi= \ln\thinspace c^{\rm out}_ i, \qquad\psi= \frac{e(\varphi_{\rm in}-\varphi_{\rm out})}{kT} \qquad\qquad\text{(6.1)}
 $$
 
 Here $q_{i}$ is the charge of substance $i$. The permeabilities have dropped out. They decide how long the wait is, and not where it ends.
@@ -17,7 +17,7 @@ Here $q_{i}$ is the charge of substance $i$. The permeabilities have dropped out
 The end state need not be uniform. Suppose the inside holds particles that can’t cross, at concentration $X$, each with charge $-q$, in a bath with a salt of single charges at concentration $c_{0}$. Neutrality of the inside then requires
 
 $$
-\sinh\psi= -\frac{qX}{2c_0} \qquad\qquad\text{(6.2)}
+\sinh\thinspace\psi= -\frac{qX}{2c_0} \qquad\qquad\text{(6.2)}
 $$
 
 This is Donnan’s equilibrium. There is a voltage, and there are unequal concentrations of every ion. Yet no ion gains anything by crossing, so the voltage can drive nothing. **A voltage is not a battery.** What can do work is the distance from (6.1), and at rest that distance is zero.
@@ -25,7 +25,7 @@ This is Donnan’s equilibrium. There is a voltage, and there are unequal concen
 Water crosses too. The solutes inside outnumber those outside by
 
 $$
-X + 2c_0(\cosh\psi- 1) \ >\  0 \qquad\qquad\text{(6.3)}
+X + 2c_0(\cosh\thinspace\psi- 1) \ >\  0 \qquad\qquad\text{(6.3)}
 $$
 
 which is positive for any $X$, charged or not. Water enters, $X$ falls, and the sum stays positive however far it falls. **A soft bag of contents in a bath whose solutes all cross has no equilibrium short of bursting.** Something must oppose the water: a stiff wall, a solute outside that can’t enter, or a process that is not at equilibrium.
@@ -163,7 +163,7 @@ $$
 For ions of single charge, with no pump that carries current, zero total current gives Goldman’s formula:
 
 $$
-\psi= \ln\frac{\sum_+ P_i\thinspace c^{\rm out}_ i + \sum_- P_i\thinspace c^{\rm in}_ i}{\sum_+ P_i\thinspace c^{\rm in}_ i + \sum_- P_i\thinspace c^{\rm out}_ i} \qquad\qquad\text{(6.17)}
+\psi= \ln\thinspace\frac{\sum_+ P_i\thinspace c^{\rm out}_ i + \sum_- P_i\thinspace c^{\rm in}_ i}{\sum_+ P_i\thinspace c^{\rm in}_ i + \sum_- P_i\thinspace c^{\rm out}_ i} \qquad\qquad\text{(6.17)}
 $$
 
 The most permeant ion has the largest say. A cell that opens a channel to one ion moves its voltage towards that ion’s equilibrium, at almost no cost in ions.
@@ -183,7 +183,7 @@ It is about one elementary charge per square micrometre per second, and can be n
 Let a cell keep an uncharged substance at $c$, above its level $c_{0}$ in the bath. What leaks out and what growth dilutes must both be replaced, and each particle brought in costs at least $\ln(c/c_{0})$. The least power, per unit volume, is
 
 $$
-\dot w = \big[\thinspace Ps\thinspace(c - c_0) + \lambda\thinspace c\thinspace\big]\thinspace\ln\frac{c}{c_0} \qquad\qquad\text{(6.19)}
+\dot w = \big[\thinspace Ps\thinspace(c - c_0) + \lambda\thinspace c\thinspace\big]\thinspace\ln\thinspace\frac{c}{c_0} \qquad\qquad\text{(6.19)}
 $$
 
 The two terms differ in kind. The first is dissipated, and is paid for as long as the difference is kept. The second is stored, and leaves as part of the next cell. Their ratio is $(Ps/\lambda)(1 - c_{0}/c)$. **Leaks are dear to a slow cell and cheap to a fast one.** At rest only the leak remains, and it alone sets the cost of staying as one is.

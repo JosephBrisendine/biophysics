@@ -15,7 +15,7 @@ $$
 and with it the growth rate $\lambda$, the composition, and the prospects $v$ of every state. For a machine, Part Two gave the ratio of forward to backward turns, which is fixed by the bath alone. It also showed that a machine has no worth of its own, since every state of a cycle has the same prospects. Its worth is lent by the cell. For a sequence that is copied once in every generation it gave the rent,
 
 $$
-\rho= n_e\thinspace\varepsilon\ \le\  \ln M - \lambda T \qquad\qquad\text{(13.2)}
+\rho= n_e\thinspace\varepsilon\ \le\  \ln\thinspace M - \lambda T \qquad\qquad\text{(13.2)}
 $$
 
 where $n_{e}$ is the number of letters that matter, $\varepsilon$ the error made on each, $M$ the number of copies left by each working sequence, and $T$ the generation time.
@@ -41,7 +41,7 @@ Equation (13.3) is a way of putting the problem, and no more. Every question bel
 The first need is the map from a sequence to its parameters $\xi$. Chapter 10 found what values a machine should have. Its grip should release near the geometric mean of two rates, and its fold should lie in a window set by the generation time. Chapters 11 and 12 found the cost of finding such values. If a share $\Omega$ of all sequences has them, the cost is
 
 $$
-I = -\ln\Omega \qquad\qquad\text{(13.4)}
+I = -\ln\thinspace\Omega \qquad\qquad\text{(13.4)}
 $$
 
 and the same $\Omega$ fixes how easily they are lost, since the share of sequences at $\xi$ times the chance of stepping to $\xi'$ equals the share at $\xi'$ times the chance of stepping back.
@@ -69,7 +69,7 @@ The steady solution of (13.3) would then be the same in every cell. The sequence
 Where (13.5) holds, a sequence carries no information about the cell it is in. Over any set of cell states for which the solution of (13.3) is the same, the mutual information between sequence and state is zero,
 
 $$
-I(\sigma; z) = \Big\langle\sum_{\xi} p_z(\xi)\thinspace\ln\frac{p_z(\xi)}{\bar p(\xi)} \Big\rangle_z = 0 \qquad\qquad\text{(13.6)}
+I(\sigma; z) = \Big\langle\sum_{\xi} p_z(\xi)\thinspace\ln\thinspace\frac{p_z(\xi)}{\bar p(\xi)} \Big\rangle_z = 0 \qquad\qquad\text{(13.6)}
 $$
 
 where $p_{z}$ is the distribution of sequences in state $z$ and $\bar{p}$ its mean over the states. **The directions in which the problem separates are those in which a sequence says nothing about its cell.** Whatever a sequence knows of its cell lies in the remainder, and there the two descriptions must be solved together.
@@ -119,7 +119,7 @@ Part One found when a part is kept. Its gain in growth must exceed its rent. It 
 A step from a list $A$ to a list with one part more changes the distribution of sequences from $p_{A}$ to $p_{B}$. Its cost is
 
 $$
-I(A \to B) = \sum_{\xi} p_B(\xi)\thinspace\ln\frac{p_B(\xi)}{p_A(\xi)} \qquad\qquad\text{(13.7)}
+I(A \to B) = \sum_{\xi} p_B(\xi)\thinspace\ln\thinspace\frac{p_B(\xi)}{p_A(\xi)} \qquad\qquad\text{(13.7)}
 $$
 
 16. Is there a staircase? That is, a sequence of lists, each of them a growing state, in which every step costs less than the search potential of the state before it, running from a few parts to a cell.
@@ -132,10 +132,10 @@ Whether the steps are small enough is a property of $\Omega$ and of $\beta$. The
 
 Every known cell keeps its list in one polymer and does its work with another. A machine reads the first and makes the second, and that machine is itself on the list. The book has treated lists, and it has treated machines. It has not said why there should be two polymers, or how the letters of one came to stand for those of the other.
 
-The rent sharpens an old difficulty. A list is held only if $n_{e}\thinspace\varepsilon$ is less than $\ln M$. A reader that makes few errors is long, and a long reader is a long list. Let the reader need $n_{r}(\varepsilon)$ letters to reach the error $\varepsilon$. Then
+The rent sharpens an old difficulty. A list is held only if $n_{e}\thinspace\varepsilon$ is less than $\ln\thinspace M$. A reader that makes few errors is long, and a long reader is a long list. Let the reader need $n_{r}(\varepsilon)$ letters to reach the error $\varepsilon$. Then
 
 $$
-\big[\thinspace n_r(\varepsilon) + n_0\thinspace\big]\thinspace\varepsilon\ \le\  \ln M \qquad\qquad\text{(13.8)}
+\big[\thinspace n_r(\varepsilon) + n_0\thinspace\big]\thinspace\varepsilon\ \le\  \ln\thinspace M \qquad\qquad\text{(13.8)}
 $$
 
 where $n_{0}$ counts the letters for everything else. Whether (13.8) can be met at all depends on how fast $n_{r}$ rises as $\varepsilon$ falls, and this is a fact about machines that is not known.

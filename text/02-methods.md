@@ -33,10 +33,10 @@ The quantity $\sigma$ is the free energy dissipated in the event. **Each event i
 Counting and thermodynamics are not independent. For dilute contents the free energy is
 
 $$
-G(n) = \sum_i \Big[\thinspace  n_i\thinspace\mu_i^\circ+ \ln n_i! - n_i \ln\frac{V}{v_0} \Big] \qquad\qquad\text{(2.3)}
+G(n) = \sum_i \Big[\thinspace  n_i\thinspace\mu_i^\circ+ \ln\thinspace n_i! - n_i \ln\thinspace\frac{V}{v_0} \Big] \qquad\qquad\text{(2.3)}
 $$
 
-with $v_{0}$ a fixed reference volume. The term $\ln n!$ is there because molecules of a kind are alike. Put (2.3) in (2.2), and the factors of $n$ in (2.1) come out of it. Mass action and the ideal free energy are the same assumption.
+with $v_{0}$ a fixed reference volume. The term $\ln\thinspace n!$ is there because molecules of a kind are alike. Put (2.3) in (2.2), and the factors of $n$ in (2.1) come out of it. Mass action and the ideal free energy are the same assumption.
 
 **Cycles.** Follow a series of events that brings the cell back to its starting state. $G$ returns to its first value, so all its changes cancel, and
 
@@ -65,7 +65,7 @@ Equation (2.5) is exact for means at any numbers, even for a single founding cel
 Consider one kind of event in the whole population. Let it occur $a$ times per unit time, and its reverse $b$ times. The force behind it is $\ln(a/b)$, and the rate of dissipation is
 
 $$
-D = \sum_{\text{events}} (a-b)\thinspace\ln\frac{a}{b} \ \ge\  0 \qquad\qquad\text{(2.6)}
+D = \sum_{\text{events}} (a-b)\thinspace\ln\thinspace\frac{a}{b} \ \ge\  0 \qquad\qquad\text{(2.6)}
 $$
 
 Every term is positive or zero, since the two factors always have the same sign. This $D$ is the one that stands in $\lambda G = \dot W - D$. It belongs to the population as a whole, dying cells included, at one moment.
@@ -75,7 +75,7 @@ There is a second quantity, the $\sigma$ of (2.2) added up along the history of 
 Now suppose that some states can’t be told apart, or that we choose not to. Their events are added together, and $a$ and $b$ become sums. The function $(a - b)\thinspace\ln(a/b)$ is convex and of degree one, and for such a function the value at a sum never exceeds the sum of the values:
 
 $$
-\Big(\sum_i a_i-\sum_i b_i\Big)\ln\frac{\sum_i a_i}{\sum_i b_i} \ \le\  \sum_i (a_i-b_i)\ln\frac{a_i}{b_i} \qquad\qquad\text{(2.7)}
+\Big(\sum_i a_i-\sum_i b_i\Big)\ln\thinspace\frac{\sum_i a_i}{\sum_i b_i} \ \le\  \sum_i (a_i-b_i)\ln\thinspace\frac{a_i}{b_i} \qquad\qquad\text{(2.7)}
 $$
 
 **What is left out of a description goes on dissipating unseen.** A simplified model may give the right rates and the right growth. The dissipation it shows is a lower bound. The two sides of (2.7) agree when all the events that were joined had the same force, and in particular when the states that were merged are at equilibrium with one another and the joined events take the same free energy from the bath.
@@ -177,7 +177,7 @@ This is the greatest value of the constant in (2.1). That it is a constant at al
 The inside of a cell isn’t dilute. Large molecules occupy between a third and a half of the interior of *E. coli*. Each excludes the others from its own neighbourhood, and the free energy (2.3) gains a term. For equal hard spheres that fill a fraction $\varphi$ of the volume, the free energy of adding one more rises by
 
 $$
-\ln\gamma= \frac{8\varphi- 9\varphi^2 + 3\varphi^3}{(1-\varphi)^3} \qquad\qquad\text{(2.17)}
+\ln\thinspace\gamma= \frac{8\varphi- 9\varphi^2 + 3\varphi^3}{(1-\varphi)^3} \qquad\qquad\text{(2.17)}
 $$
 
 At $\varphi= 0.34$ this is 6.2, so such a molecule behaves as if it were some 500 times as concentrated. Crowding of this strength is no small correction.
@@ -260,7 +260,7 @@ When $b$ is only slightly greater than $\delta$, a few lines are very large and 
 **2.2 Mass action from entropy.** Let the state hold $a$, $b$ and $c$ molecules of $A$, $B$ and $C$. The event leads to $a - 1$, $b - 1$, $c + 1$. From (2.3),
 
 $$
-G_y - G_x = \Delta\mu^\circ+ \ln\frac{c+1}{a\thinspace b} + \ln\frac{V}{v_0}, \qquad\Delta\mu^\circ= \mu^\circ_C - \mu^\circ_A - \mu^\circ_B
+G_y - G_x = \Delta\mu^\circ+ \ln\thinspace\frac{c+1}{a\thinspace b} + \ln\thinspace\frac{V}{v_0}, \qquad\Delta\mu^\circ= \mu^\circ_C - \mu^\circ_A - \mu^\circ_B
 $$
 
 Nothing is taken from the bath, so $w = 0$ and (2.2) gives
@@ -297,4 +297,4 @@ $$
 \lambda T = \ln(2-q)
 $$
 
-Here a daughter that receives both copies is taken to grow like the others and to have one pair at its next division. For $q = \tfrac12$ this is $\ln1.5$, the same as (2.14) with $N = 2$. A pair dealt at random goes to one side half the time, so random dealing is pulling that fails half the time. For small $q$ the growth lost per generation is $q/2$. The gain from a mechanism lies in making $q$ small, and a pair with a small $q$ does as well as many copies dealt at random.
+Here a daughter that receives both copies is taken to grow like the others and to have one pair at its next division. For $q = \tfrac12$ this is $\ln\thinspace1.5$, the same as (2.14) with $N = 2$. A pair dealt at random goes to one side half the time, so random dealing is pulling that fails half the time. For small $q$ the growth lost per generation is $q/2$. The gain from a mechanism lies in making $q$ small, and a pair with a small $q$ does as well as many copies dealt at random.

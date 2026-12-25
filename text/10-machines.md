@@ -7,7 +7,7 @@ A growing cell returns to itself enlarged. A machine returns to itself unchanged
 A machine takes part in a process and is not used up by it. After each turn it is back in the state it started from. Its own free energy has then returned to its first value, and
 
 $$
-\ln\frac{\text{forward turns}}{\text{backward turns}} = A - w \qquad\qquad\text{(10.1)}
+\ln\thinspace\frac{\text{forward turns}}{\text{backward turns}} = A - w \qquad\qquad\text{(10.1)}
 $$
 
 where $A$ is the free energy that the fuel gives up in a turn and $w$ is the free energy that the load gains. Nothing in (10.1) belongs to the machine. Its shape, the strength of its fold and the firmness of its grip have all cancelled.
@@ -69,13 +69,13 @@ Near equilibrium none of this matters. The best load is then $A/2$ for every $\t
 A pump binds its load on one side of a membrane, where the concentration is $c_{o}$, and releases it on the other, where it is $c_{i}$. Raising one particle costs $w = \ln(c_{i}/c_{o})$. Let the machine have two shapes. In the first its site faces out and binds with dissociation constant $K_{1}$. In the second it faces in and binds with $K_{2}$. The **change of grip** is
 
 $$
-\Delta\varepsilon= \ln\frac{K_2}{K_1} \qquad\qquad\text{(10.7)}
+\Delta\varepsilon= \ln\thinspace\frac{K_2}{K_1} \qquad\qquad\text{(10.7)}
 $$
 
 A turn has two binding steps, one on each side, and two changes of shape, one with the load and one without. Add up what each pair gives:
 
 $$
-\text{both binding steps:}\ \  \ln\frac{c_o}{K_1} + \ln\frac{K_2}{c_i} = \Delta\varepsilon- w, \qquad\text{both changes of shape:}\ \  A - \Delta\varepsilon\qquad\qquad\text{(10.8)}
+\text{both binding steps:}\ \  \ln\thinspace\frac{c_o}{K_1} + \ln\thinspace\frac{K_2}{c_i} = \Delta\varepsilon- w, \qquad\text{both changes of shape:}\ \  A - \Delta\varepsilon\qquad\qquad\text{(10.8)}
 $$
 
 The sum is $A - w$, as it must be. The grip has cancelled from the total but not from its parts. If neither pair is to run uphill,
@@ -116,18 +116,18 @@ The optimum is not sharp. Away from it, the last two terms of (10.11) grow as th
 
 ## 10.6 Choosing
 
-Some machines do nothing but choose: one sequence among many, one letter out of four, one of two shapes. Picking one of $M$ equally likely states reduces the entropy of the machine by $\ln M$. The surroundings must gain at least as much, so
+Some machines do nothing but choose: one sequence among many, one letter out of four, one of two shapes. Picking one of $M$ equally likely states reduces the entropy of the machine by $\ln\thinspace M$. The surroundings must gain at least as much, so
 
 $$
-\sigma\ \ge\  \ln M \qquad\qquad\text{(10.13)}
+\sigma\ \ge\  \ln\thinspace M \qquad\qquad\text{(10.13)}
 $$
 
-which is $\ln2$ for each bit. How near can a real machine come, when thermal motion blurs its states?
+which is $\ln\thinspace2$ for each bit. How near can a real machine come, when thermal motion blurs its states?
 
 Let the machine have $m$ independent moving parts, each with one coordinate and one momentum. Thermal motion gives them the energy $N = m$ in all. In the space of these $2m$ variables, a state is not a point but a ball, whose squared radius is proportional to $N$. If the machine is primed with an energy $P$, which it dissipates in choosing, all its states lie in a ball whose squared radius is proportional to $P + N$. The number of small balls that fit into the large one is at most the ratio of their volumes, and its logarithm is
 
 $$
-\ln M \ \le\  m\thinspace\ln\Big(1 + \frac PN\Big) \qquad\qquad\text{(10.14)}
+\ln\thinspace M \ \le\  m\thinspace\ln\Big(1 + \frac PN\Big) \qquad\qquad\text{(10.14)}
 $$
 
 This is Schneider’s **machine capacity**. It is Shannon’s formula for a noisy channel, with molecular parts in place of independent signals. In units of the bound (10.13), the efficiency of the choice is at most
@@ -136,7 +136,7 @@ $$
 \eta= \frac{\ln(1+\rho)}{\rho}, \qquad\rho= \frac PN \qquad\qquad\text{(10.15)}
 $$
 
-It approaches one only when $\rho$ is small. But then the balls overlap: the state before the choice and the state after can’t be told apart. For the two to be distinct the energy must exceed the noise, $\rho> 1$. **A machine that can tell its own two states apart chooses with an efficiency of at most $\ln2$, or 69%.** Schneider found values near this for proteins that bind DNA and for the pigment of the eye.
+It approaches one only when $\rho$ is small. But then the balls overlap: the state before the choice and the state after can’t be told apart. For the two to be distinct the energy must exceed the noise, $\rho> 1$. **A machine that can tell its own two states apart chooses with an efficiency of at most $\ln\thinspace2$, or 69%.** Schneider found values near this for proteins that bind DNA and for the pigment of the eye.
 
 Choosing and letting go are opposed. What a machine dissipates on binding must be found again on release, or waited for. A machine that chooses 12 bits can’t hold more loosely than $8.3\thinspace kT$, and by (10.15) it holds with 12.
 
@@ -149,7 +149,7 @@ By Section 10.1 the fold can’t help to drive the machine. It cancels from ever
 Let the chain fold at the rate $k_{f}$ and open at the rate $k_{u}$. Its stability is
 
 $$
-\Delta G = \ln\frac{k_f}{k_u} \qquad\qquad\text{(10.16)}
+\Delta G = \ln\thinspace\frac{k_f}{k_u} \qquad\qquad\text{(10.16)}
 $$
 
 **Stability is the logarithm of a ratio of two times**, that of staying folded to that of folding. It says nothing about either alone.
@@ -175,7 +175,7 @@ What is asked of a fold can now be written down. Every demand sets $k_{u}$ again
 *It must last.* The amount held is half of the most possible when
 
 $$
-\Delta G_1 = \ln\frac d\lambda\qquad\qquad\text{(10.19)}
+\Delta G_1 = \ln\thinspace\frac d\lambda\qquad\qquad\text{(10.19)}
 $$
 
 Below this the cell makes chains to destroy them. Above it, the fraction lost falls by a factor of $e$ for each further $kT$.
@@ -183,7 +183,7 @@ Below this the cell makes chains to destroy them. Above it, the fraction lost fa
 *It need not outlast the cell.* A fold opens less than once in the time $1/\lambda$ if
 
 $$
-\Delta G > \Delta G_2 = \ln\frac{k_f}\lambda\qquad\qquad\text{(10.20)}
+\Delta G > \Delta G_2 = \ln\thinspace\frac{k_f}\lambda\qquad\qquad\text{(10.20)}
 $$
 
 From here on the fate of open chains is of no consequence, because there are none. **Beyond $\Delta G_{2}$ growth is blind to stability.** For a one-hour doubling and folding at rates between 1 and $10^{4}$ per second, $\Delta G_{2}$ lies between 8.6 and $17.8\thinspace kT$, or 5 and 10.5 kcal/mol. The stabilities of most natural proteins are between 5 and 10.
@@ -191,7 +191,7 @@ From here on the fate of open chains is of no consequence, because there are non
 *It may have to open.* Some machines let go of what they hold by coming apart, wholly or in part, and folding again. If this happens at every turn, and $J$ turns are needed per unit time, then
 
 $$
-\Delta G < \ln\frac{k_f}J \qquad\qquad\text{(10.21)}
+\Delta G < \ln\thinspace\frac{k_f}J \qquad\qquad\text{(10.21)}
 $$
 
 Such a machine passes through the open state $J/\lambda$ times in its life, and each time it is destroyed with the chance $d/k_{f}$. It survives its own work only if
@@ -211,7 +211,7 @@ What is made must sometimes be unmade: a protein that is no longer wanted, a cop
 Let a machine pull on the fold and supply the free energy $u$ while it opens. The opening and its reverse are now in the ratio $e^{u - \Delta G}$. The reverse is folding against the pull, which is no faster than folding freely. So opening proceeds at the rate $k_{f}\thinspace e^{u - \Delta G}$ at best, and to have it done at the rate $r$ takes
 
 $$
-u \ \ge\  \Delta G - \ln\frac{k_f}{r} \qquad\qquad\text{(10.23)}
+u \ \ge\  \Delta G - \ln\thinspace\frac{k_f}{r} \qquad\qquad\text{(10.23)}
 $$
 
 **The price of undoing is the stability in excess of what time would undo for nothing.** For removal within a generation, $r = \lambda$, it is the stability beyond $\Delta G_{2}$. The same $kT$ that no longer protects the machine is the first that has to be paid for.
@@ -221,7 +221,7 @@ The free energy gained when the chain folded is of no help here. It went to the 
 A single event can’t draw on more than one unit of fuel. So a structure that has to be undone in one step must satisfy
 
 $$
-\Delta G < A + \ln\frac{k_f}{r} \qquad\qquad\text{(10.24)}
+\Delta G < A + \ln\thinspace\frac{k_f}{r} \qquad\qquad\text{(10.24)}
 $$
 
 With $A = 20$, $k_{f} = 10^{3}$ per second and an hour to wait, this is $35\thinspace kT$, or 21 kcal/mol. Anything deeper has to be taken apart piece by piece, each piece within the reach of one unit of fuel. **What is held by many weak bonds can always be undone, and what is held by one strong bond may not be.** Double helices are opened one pair at a time.
@@ -271,7 +271,7 @@ How far real machines are from the bound (10.23) can be seen from ClpXP, a machi
 
 **10.5 Slow lives.** By how much do the limits $\Delta G_{1}$ and $\Delta G_{2}$ of Section 10.8 change if a cell divides once a day and not once an hour? A spore doesn’t divide at all. What stability do its proteins need, if they fold at $10^{3}$ per second and are to open less than once a year?
 
-**10.6 Blunt choice.** A machine with $m$ moving parts chooses one letter out of four, and spends on it the least energy $P$ that (10.14) allows. How many parts has it if $P$ is just equal to the thermal energy of the parts, so that $\rho= 1$? Show that with more parts $P$ falls towards $\ln4$, and say what is lost.
+**10.6 Blunt choice.** A machine with $m$ moving parts chooses one letter out of four, and spends on it the least energy $P$ that (10.14) allows. How many parts has it if $P$ is just equal to the thermal energy of the parts, so that $\rho= 1$? Show that with more parts $P$ falls towards $\ln\thinspace4$, and say what is lost.
 
 ## Notes
 
@@ -293,7 +293,7 @@ The machine is a single molecule in a held bath, with every step reversible. Rat
 **10.1 The myosin motor.** (a) The motor stands still when $\alpha= \gamma$, that is, when $F_{m}L = kT\thinspace\ln(\alpha_{0}/\gamma_{0})$. Without load the ratio of forward to backward steps is fixed by the fuel, so
 
 $$
-F_m L = kT\thinspace\ln\frac{\alpha_0}{\gamma_0} = \Delta\mu_0 + kT\thinspace\ln\frac{[\text{ATP}]}{[\text{ADP}][\text{P}_ i]}
+F_m L = kT\thinspace\ln\thinspace\frac{\alpha_0}{\gamma_0} = \Delta\mu_0 + kT\thinspace\ln\thinspace\frac{[\text{ATP}]}{[\text{ADP}][\text{P}_ i]}
 $$
 
 with $\Delta\mu_{0}$ the value at unit concentrations. The barrier has dropped out. The force at rest is a matter of thermodynamics alone, and rises with the logarithm of the ATP. At chemical equilibrium it is zero.
@@ -332,7 +332,7 @@ $$
 
 The time lost to the compromise falls as $e^{-\eta/2}$, and for large $\eta$ only arrival and work remain. The looser grip has to be paid for in the step that does the work. Bound substrate turns into bound product, and if the product is held more weakly by $\eta$, this step gives up less free energy by $\eta$. The step must still run forward, so $\eta$ can’t exceed the free energy that the bound reaction would have given with equal grips. A machine that spends its drive on loosening its grip is doing within one turn what the pump of Section 10.4 does with its two shapes.
 
-**10.5 Slow lives.** Both limits contain $-\ln\lambda$. If $\lambda$ is 24 times smaller, both rise by $\ln24 = 3.2\thinspace kT$, or 1.9 kcal/mol. The window moves up and keeps its width, $\ln(k_{f}/d)$. In a spore nothing is diluted and nothing is made. A protein that folds at $10^{3}$ per second opens less than once a year if
+**10.5 Slow lives.** Both limits contain $-\ln\thinspace\lambda$. If $\lambda$ is 24 times smaller, both rise by $\ln\thinspace24 = 3.2\thinspace kT$, or 1.9 kcal/mol. The window moves up and keeps its width, $\ln(k_{f}/d)$. In a spore nothing is diluted and nothing is made. A protein that folds at $10^{3}$ per second opens less than once a year if
 
 $$
 \Delta G > \ln\big(10^3 \times3.2\times10^7\big) = 24
@@ -340,10 +340,10 @@ $$
 
 in units of $kT$, or about 14 kcal/mol. The longer a cell means to stand still, the more firmly its parts must be built. By (10.23) they will also cost more to clear away when it wakes, unless there is time to wait.
 
-**10.6 Blunt choice.** One letter out of four is $\ln4$. With $\rho= 1$, (10.14) gives $m\thinspace\ln2 \ge\ln4$, so $m = 2$. The machine then dissipates $P = N = m = 2\thinspace kT$, against the bound $\ln4 = 1.39$. With $m$ parts, $\ln4 = m\thinspace\ln(1 + \rho)$, and the energy is
+**10.6 Blunt choice.** One letter out of four is $\ln\thinspace4$. With $\rho= 1$, (10.14) gives $m\thinspace\ln\thinspace2 \ge\ln\thinspace4$, so $m = 2$. The machine then dissipates $P = N = m = 2\thinspace kT$, against the bound $\ln\thinspace4 = 1.39$. With $m$ parts, $\ln\thinspace4 = m\thinspace\ln(1 + \rho)$, and the energy is
 
 $$
 P = m\thinspace\rho= m\thinspace\big(4^{1/m} - 1\big)
 $$
 
-which falls towards $\ln4$ as $m$ grows. For $m = 10$ it is 1.49. But $\rho$ is then 0.15, and the energy put into the choice is lost in the noise of ten moving parts. The states before and after the choice overlap, and the machine can’t be relied on to stay chosen. Cheapness is bought with blurring.
+which falls towards $\ln\thinspace4$ as $m$ grows. For $m = 10$ it is 1.49. But $\rho$ is then 0.15, and the energy put into the choice is lost in the noise of ten moving parts. The states before and after the choice overlap, and the machine can’t be relied on to stay chosen. Cheapness is bought with blurring.

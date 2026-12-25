@@ -27,7 +27,7 @@ $$
 Define the control of step $r$ as the change in growth rate per relative change in its rate constant. Because $n$ and $v$ are eigenvectors, their own changes cancel to first order, and
 
 $$
-c_r \equiv\frac{\partial\lambda}{\partial\ln k_r} = k_r\thinspace v\thinspace(B_r - D_r)\thinspace n \qquad\qquad\text{(5.4)}
+c_r \equiv\frac{\partial\lambda}{\partial\ln\thinspace k_r} = k_r\thinspace v\thinspace(B_r - D_r)\thinspace n \qquad\qquad\text{(5.4)}
 $$
 
 Differentiating (5.3) with respect to $s$ gives
@@ -62,7 +62,7 @@ $$
 
 Here $V(z)$ is the prospects of a cell with contents $z$, and its gradient $\nabla V$ is the worth of one more molecule of each kind. A step has control in proportion to the worth of what it makes, less the worth of what it uses.
 
-Let $\varepsilon^{r}_ {i} = \partial\ln f_{r}/\partial\ln z_{i}$ be the elasticity of step $r$ towards substance $i$. Since $\nabla V$ is a left eigenvector of the linearised motion,
+Let $\varepsilon^{r}_ {i} = \partial\ln\thinspace f_{r}/\partial\ln\thinspace z_{i}$ be the elasticity of step $r$ towards substance $i$. Since $\nabla V$ is a left eigenvector of the linearised motion,
 
 $$
 \sum_r C_r\thinspace\varepsilon^r_i = z_i\thinspace\frac{\partial V}{\partial z_i} \qquad\qquad\text{(5.8)}
@@ -95,7 +95,7 @@ The right side is an average, over states, of the gain $g_{i} = [v(L'-L)]_ {i}/v
 For a large cell the same law reads
 
 $$
-\lambda' - \lambda= \sum_r \big[f'_ r(z') - f_r(z')\big]\  S_r\cdot\nabla\ln V(z') \qquad\qquad\text{(5.11)}
+\lambda' - \lambda= \sum_r \big[f'_ r(z') - f_r(z')\big]\  S_r\cdot\nabla\ln\thinspace V(z') \qquad\qquad\text{(5.11)}
 $$
 
 Here $V$ is needed at the new composition $z'$, away from the old steady state. It can be measured there without making the change: bring an old cell to that composition and count the descendants it leaves. The law is silent if $V(z') = 0$, that is, if the old cell could not live from the new composition.
@@ -147,7 +147,7 @@ What can’t be escaped is information. A derivative needs the old steady state 
 Its weakness can be stated. If step $r$ occurs $N$ times in the ancestry per generation and its rate changes by the small fraction $\delta$, the bound falls below the estimate from (5.4) by up to about $J_{r}\delta^{2}/2$. That is small compared with $\lambda$ only if
 
 $$
-\delta\ \ll\  \sqrt{\frac{2\ln2}{N}} \qquad\qquad\text{(5.14)}
+\delta\ \ll\  \sqrt{\frac{2\ln\thinspace2}{N}} \qquad\qquad\text{(5.14)}
 $$
 
 So the bound is informative for rare events, such as dividing, starting a round of copying or switching state. It is empty for a reaction that runs billions of times per generation. Such reactions must first be averaged out, which leaves an $L$ among slow states whose rates may depend on $k$ in any way. The bound then applies to those rates.
@@ -199,7 +199,7 @@ $$
 L = \begin{pmatrix} 0 & b \cr  a & 0 \end{pmatrix}, \qquad\lambda= \sqrt{ab}, \qquad n \propto(\sqrt b, \sqrt a), \qquad v \propto(\sqrt a, \sqrt b)
 $$
 
-Since $\ln\lambda= \tfrac12\thinspace\ln a + \tfrac12\thinspace\ln b$, each step has the share $\tfrac12$ of the control.
+Since $\ln\thinspace\lambda= \tfrac12\thinspace\ln\thinspace a + \tfrac12\thinspace\ln\thinspace b$, each step has the share $\tfrac12$ of the control.
 
 The part that does the making is not used up, so count each event as adding one new part and taking nothing away. Then $T = 0$ for both steps, and by (5.6) $J_{1} = J_{2} = \lambda/2$, with sum $J = \lambda$. The bound (5.12) reads
 
@@ -224,13 +224,13 @@ If $J_{r} > 0$ the product contains the factor 0 raised to a positive power, and
 **5.3 Le Chatelier.** Since $e^{y} \ge1 + y$, the first term of (5.12) is at least $J + \Sigma J_{r}\thinspace\ln(k'_ {r}/k_{r})$. With $\lambda= J - \Sigma k_{r}T_{r}$ this gives the simpler form. Exchange the two cells, so that $J'$ and $T'$ belong to the ancestry of the changed one:
 
 $$
-\lambda- \lambda' \ \ge\  \sum_r \Big[ -J'_ r \ln\frac{k'_ r}{k_r} + (k'_ r - k_r)\thinspace T'_ r \Big]
+\lambda- \lambda' \ \ge\  \sum_r \Big[ -J'_ r \ln\thinspace\frac{k'_ r}{k_r} + (k'_ r - k_r)\thinspace T'_ r \Big]
 $$
 
 The sum of the two inequalities is
 
 $$
-\sum_r \Big[ (J'_ r - J_r)\ln\frac{k'_ r}{k_r} - (k'_ r - k_r)(T'_ r - T_r) \Big] \ \ge\  0
+\sum_r \Big[ (J'_ r - J_r)\ln\thinspace\frac{k'_ r}{k_r} - (k'_ r - k_r)(T'_ r - T_r) \Big] \ \ge\  0
 $$
 
 Let a single rate be raised, and let $\bar{k} = (k' - k)/\ln(k'/k)$, a mean that lies between $k$ and $k'$. Then

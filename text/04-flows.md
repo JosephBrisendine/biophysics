@@ -206,7 +206,7 @@ The chapter assumes a held, dilute bath at one temperature, steps that all have 
 
 ## Solutions
 
-**4.1 Young matter.** In steady growth the inflow a time a ago was smaller than today’s by the factor $e^{-\lambda a}$. If nothing leaves, what entered between $a$ and $a + da$ ago is $Ie^{-\lambda a}\thinspace da$, and the whole content is $I/\lambda$. The share is the ratio, $\lambda e^{-\lambda a}\thinspace da$. Its mean is $1/\lambda$, and the part with $a < \ln2/\lambda$ is one half.
+**4.1 Young matter.** In steady growth the inflow a time a ago was smaller than today’s by the factor $e^{-\lambda a}$. If nothing leaves, what entered between $a$ and $a + da$ ago is $Ie^{-\lambda a}\thinspace da$, and the whole content is $I/\lambda$. The share is the ratio, $\lambda e^{-\lambda a}\thinspace da$. Its mean is $1/\lambda$, and the part with $a < \ln\thinspace2/\lambda$ is one half.
 
 If each unit leaks out with probability $k$ per unit time, only a fraction $e^{-ka}$ of what entered at age $a$ is still inside. The distribution becomes
 

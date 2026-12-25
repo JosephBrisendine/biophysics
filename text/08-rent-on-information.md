@@ -153,7 +153,7 @@ Growing matter carries its own clock. Each turn runs from birth through growth a
 A family tree can be read in two directions. To read it down, start from a founder and follow either daughter with equal chance at each division. A line with $K$ divisions then has weight $2^{-K}$. To read it up, start from any living cell with equal chance, so that every line has weight $1/N$. For one founder and no deaths,
 
 $$
-\frac{p_{\text{up}}}{p_{\text{down}}} = \frac{2^K}{N} = e^{K\ln\thinspace2-\lambda T} \qquad\qquad\text{(8.16)}
+\frac{p_{\text{up}}}{p_{\text{down}}} = \frac{2^K}{N} = e^{K\thinspace\ln\thinspace2-\lambda T} \qquad\qquad\text{(8.16)}
 $$
 
 Read down, the lists change by errors alone. Read up, they are those of the lines that lasted. Let $\langle\tau\rangle$ be the mean time between divisions, read up. The average of the logarithm of (8.16), per generation, is $\ln\thinspace2 - \lambda\langle\tau\rangle$. With deaths allowed, the same quantity splits without remainder into three costs, none of them negative:
@@ -193,7 +193,7 @@ So far a list has been no more than the name of a kind. In fact it is written in
 Let no sequence outlast a turn, and let each working one leave $M$ finished copies. Let $n_{\ast}$ of its letters be essential, so that the function is lost if any of them is wrong, and let each letter be miscopied with chance $\varepsilon$. A copy works with chance $(1 - \varepsilon)$ to the power $n_{\ast}$. The rent per turn is therefore
 
 $$
-r = n_\ast\ln\thinspace\frac{1}{1-\varepsilon} \ \approx\  n_\ast\thinspace\varepsilon\qquad\qquad\text{(8.20)}
+r = n_\ast\thinspace\ln\thinspace\frac{1}{1-\varepsilon} \ \approx\  n_\ast\thinspace\varepsilon\qquad\qquad\text{(8.20)}
 $$
 
 It is the logarithm of a ratio of two counts, copies made to copies that work, and it grows in proportion to the length. The argument of Section 8.7 holds with $M$ branches in place of two. If each cell keeps the same number of the sequence and turns and generations keep step, then
@@ -215,7 +215,7 @@ This is Eigen’s limit on the length of a message. **The one bit of Section 8.7
 What a sequence says doesn’t matter, only how much of it must be right. The essential letters, from an alphabet of $m$, hold $n_{\ast}\thinspace\ln\thinspace m$ nats. The ratio of the rent to the information it keeps is
 
 $$
-\frac{r}{n_\ast\ln\thinspace m} \ \approx\  \frac{\varepsilon}{\ln\thinspace m} \qquad\qquad\text{(8.23)}
+\frac{r}{n_\ast\thinspace\ln\thinspace m} \ \approx\  \frac{\varepsilon}{\ln\thinspace m} \qquad\qquad\text{(8.23)}
 $$
 
 per turn, whatever the length. The second law is almost indifferent to accuracy. The rent on a nat depends on little else.
@@ -325,7 +325,7 @@ The growth rate is the same. The rent differs by $k/2$, the rate at which unfini
 **8.5 Errors that circulate.** First take any slow change. Let $\hat{n}$ be the growing state of the moment, with its shares adding up to one, and $v$ its left eigenvector, with $v\cdot\hat{n} = 1$. When conditions change slowly the population stays close to $N \hat{n}$. Put this in $dn/dt = Ln$ and multiply by $v$ from the left:
 
 $$
-\frac{d\ln\thinspace N}{dt} = \lambda- v\cdot\frac{d\hat n}{dt}, \qquad\text{so}\qquad X = \int v\cdot d\hat n
+\frac{d\thinspace\ln\thinspace N}{dt} = \lambda- v\cdot\frac{d\hat n}{dt}, \qquad\text{so}\qquad X = \int v\cdot d\hat n
 $$
 
 If errors obey detailed balance, $v$ is proportional to $\hat{n}/q$, and the integrand is $\tfrac12dI_{2}$. Its integral round a cycle is zero. In general $v\cdot d \hat{n}$ is not the differential of anything, and the integral depends on the path.
@@ -333,7 +333,7 @@ If errors obey detailed balance, $v$ is proportional to $\hat{n}/q$, and the int
 Now let kinds 0, 1 and 2 turn into one another in the order $0 \to1 \to2 \to0$ at the rate $k$, and let selection be weak, with a best kind that moves round the ring:
 
 $$
-g_s = g_0 + \eta\cos\negthinspace\Big(\varphi- \frac{2\pi s}{3}\Big)
+g_s = g_0 + \eta\thinspace\cos\negthinspace\Big(\varphi- \frac{2\pi s}{3}\Big)
 $$
 
 When $\varphi$ increases, the best kind moves with the errors. To first order in $\eta$, write $\hat{n} = 1/3 + \eta\delta n$ and $v = 1 + \eta\delta v$. Solving $L \hat{n} = \lambda\hat{n}$ and $vL = \lambda v$ with the wave $e^{i(\varphi- 2\pi s/3)}$ gives

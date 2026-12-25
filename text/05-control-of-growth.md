@@ -147,7 +147,7 @@ What can’t be escaped is information. A derivative needs the old steady state 
 Its weakness can be stated. If step $r$ occurs $N$ times in the ancestry per generation and its rate changes by the small fraction $\delta$, the bound falls below the estimate from (5.4) by up to about $J_{r}\delta^{2}/2$. That is small compared with $\lambda$ only if
 
 $$
-\delta\ \ll\  \sqrt{\frac{2\ln\thinspace2}{N}} \qquad\qquad\text{(5.14)}
+\delta\ \ll\  \sqrt{\frac{2\thinspace\ln\thinspace2}{N}} \qquad\qquad\text{(5.14)}
 $$
 
 So the bound is informative for rare events, such as dividing, starting a round of copying or switching state. It is empty for a reaction that runs billions of times per generation. Such reactions must first be averaged out, which leaves an $L$ among slow states whose rates may depend on $k$ in any way. The bound then applies to those rates.
@@ -224,7 +224,7 @@ If $J_{r} > 0$ the product contains the factor 0 raised to a positive power, and
 **5.3 Le Chatelier.** Since $e^{y} \ge1 + y$, the first term of (5.12) is at least $J + \Sigma J_{r}\thinspace\ln(k'_ {r}/k_{r})$. With $\lambda= J - \Sigma k_{r}T_{r}$ this gives the simpler form. Exchange the two cells, so that $J'$ and $T'$ belong to the ancestry of the changed one:
 
 $$
-\lambda- \lambda' \ \ge\  \sum_r \Big[ -J'_ r \ln\thinspace\frac{k'_ r}{k_r} + (k'_ r - k_r)\thinspace T'_ r \Big]
+\lambda- \lambda' \ \ge\  \sum_r \Big[ -J'_ r\thinspace\ln\thinspace\frac{k'_ r}{k_r} + (k'_ r - k_r)\thinspace T'_ r \Big]
 $$
 
 The sum of the two inequalities is

@@ -101,6 +101,8 @@ def github(t):
         s = re.sub(r"(?<=[}\]')])_(?=\S)", "_ ", s)
         s = re.sub(r"\\(ln|log|exp|sinh|cosh|tanh|coth|sin|cos)\s*(?=[A-Za-z0-9]|\\(?!big|Big|lbrace|left|thinspace|negthinspace|qquad|cdot|ne\b|ge\b|le\b| ))",
                    lambda k: k[0].strip() + r"\thinspace ", s)      # GitHub sets "ln c" as "lnc"
+        s = re.sub(r"((?<![\\A-Za-z])[A-Za-z]|[0-9}]|\\(?:eta|alpha|beta|kappa|lambda|sigma|Sigma|pi|ast))\s*(?=\\(?:ln|log|exp|sinh|cosh|tanh|coth|sin|cos)\b)",
+                   r"\1\\thinspace ", s)
         return re.sub(r"(\\[a-z]+) (?=[^A-Za-z ])", r"\1", s)
     return re.sub(r"\$\$.*?\$\$|\$[^$\n]+\$", words, t, flags=re.S)
 

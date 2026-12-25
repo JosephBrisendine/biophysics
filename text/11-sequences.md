@@ -75,7 +75,7 @@ It also says what a landscape is. We shall picture function as a height above th
 Suppose an environment can make a single distinction among the letters: this group, or the rest. Which one tells it most? If the group makes up the share $x$ of the letters, the answer to one such question is worth
 
 $$
-H(x) = -x\ln\thinspace x - (1-x)\ln(1-x) \qquad\qquad\text{(11.7)}
+H(x) = -x\thinspace\ln\thinspace x - (1-x)\ln(1-x) \qquad\qquad\text{(11.7)}
 $$
 
 This is greatest when the split is even.
@@ -164,14 +164,14 @@ It is near one if $\ln\thinspace N$ exceeds $I$ and near zero if it falls short.
 
 Here $q$ is the reference the supply provides. In one experiment $6 \times10^{12}$ proteins were made with 80 letters in random order, and four kinds that bind ATP came out. The estimate is one in $10^{11}$, or 25 nats. The library held 29. The space had $10^{104}$ sequences, and no one had to look at them.
 
-*In steps.* If a function can be reached through parts that are each worth having, and each is kept once found, the tries add up as $\Sigma \exp(I_{k})$ where at a single stroke they would be $\exp(\Sigma I_{k})$. The information is the same, but the number of sequences needed is not. This is what keeping does for finding, and keeping has its price.
+*In steps.* If a function can be reached through parts that are each worth having, and each is kept once found, the tries add up as $\Sigma\thinspace\exp(I_{k})$ where at a single stroke they would be $\exp(\Sigma I_{k})$. The information is the same, but the number of sequences needed is not. This is what keeping does for finding, and keeping has its price.
 
 ## 11.8 Tolerance
 
 How often does a single change do no harm? Take letters equally common, and let $\nu$ be the share of all single changes that leave a working sequence working, averaged over $W$. Then
 
 $$
-\nu\ \le\  1 - \frac{I}{n\ln\thinspace m} \qquad\qquad\text{(11.16)}
+\nu\ \le\  1 - \frac{I}{n\thinspace\ln\thinspace m} \qquad\qquad\text{(11.16)}
 $$
 
 The proof is short. Draw $s$ at random from $W$. Its entropy, $n\thinspace\ln\thinspace m - I$, is at least the sum over places of the entropy of one letter when all others are given. If $k_{i}$ letters are allowed at place $i$, given the others, that entropy is the mean of $\ln\thinspace k_{i}$. And since the logarithm is concave, $\ln\thinspace k$ is at least $(k - 1)\thinspace\ln\thinspace m/(m - 1)$ for $k$ between 1 and $m$. The sum of the $k_{i} - 1$ is the number of harmless changes, and (11.16) follows.
@@ -191,7 +191,7 @@ $$
 where $k_{ts}$ is the chance per turn that $s$ is miscopied as $t$. This is a kinetic energy. It is small if $f$ changes little from each sequence to its neighbours. But a cloud with much information is confined to a small part of the space, and there $f$ must fall to zero over a short way. The two demands conflict, as they do for a particle in a box, and there is a theorem that says by how much. It is the logarithmic Sobolev inequality, and for sequences it reads
 
 $$
-\rho\ \ge\  \kappa\thinspace\alpha\thinspace  \sum_s a_s\ln\thinspace\frac{a_s}{q_s}, \qquad\alpha= \frac{1-2q_{\min}}{\ln(1/q_{\min}-1)} \qquad\qquad\text{(11.18)}
+\rho\ \ge\  \kappa\thinspace\alpha\thinspace  \sum_s a_s\thinspace\ln\thinspace\frac{a_s}{q_s}, \qquad\alpha= \frac{1-2q_{\min}}{\ln(1/q_{\min}-1)} \qquad\qquad\text{(11.18)}
 $$
 
 Here $q_{\mathrm{min}}$ is the share of the rarest letter, and $\alpha= \tfrac12$ for two equal letters. The length doesn’t appear. If only working sequences leave lasting lines, the sum is at least $I$. So

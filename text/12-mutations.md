@@ -37,7 +37,7 @@ That errors destroy is thus not a law of its own. For a poor sequence most error
 *The push.* If single errors change $\xi$ by small amounts, (12.3) becomes a statement about drift and diffusion. Let $D_{\xi}$ be half the mean square change of $\xi$ per turn, and let it be the same for all $\xi$. Then $\xi$ drifts at the mean rate
 
 $$
-\langle\dot\xi\rangle_{\text{errors}} = D_\xi\thinspace\frac{d\ln\thinspace\Omega}{d\xi} \qquad\qquad\text{(12.4)}
+\langle\dot\xi\rangle_{\text{errors}} = D_\xi\thinspace\frac{d\thinspace\ln\thinspace\Omega}{d\xi} \qquad\qquad\text{(12.4)}
 $$
 
 This is the Einstein relation. The logarithm of $\Omega$ is an entropy, and errors push along its gradient, as thermal motion does. No single error has a direction. There are only more sequences on one side than on the other.
@@ -158,7 +158,7 @@ $$
 Like every such distribution, (12.14) makes a certain quantity as large as possible:
 
 $$
-\langle g\rangle_P - \frac{1}{2N}\sum_s P_s\ln\thinspace\frac{P_s}{q_s} \qquad\qquad\text{(12.15)}
+\langle g\rangle_P - \frac{1}{2N}\sum_s P_s\thinspace\ln\thinspace\frac{P_s}{q_s} \qquad\qquad\text{(12.15)}
 $$
 
 It is growth less the price of information, once more. For a population without end the price was the rent. For a small one it is $1/2N$ per nat.
@@ -196,7 +196,7 @@ Let a large population stand on a long slope, where improvements worth $s$ each 
 By Fisher’s theorem the speed $v$ is the variance of $g$ in the cloud. In a population without end, a few sequences would at once be far ahead, and the variance would grow without limit. But sequences come in whole numbers. The front of the cloud is where the expected number falls to one. For a Gaussian cloud of variance $v$ this is at a height $\ell$ above the mean, with
 
 $$
-\ell^2 = 2v\ln\thinspace N \qquad\qquad\text{(12.19)}
+\ell^2 = 2v\thinspace\ln\thinspace N \qquad\qquad\text{(12.19)}
 $$
 
 The front moves when one of the few sequences there is improved. They multiply at the rate $\ell$ relative to the mean, and it takes them a time of about $\ln(s/u)/\ell$ to become numerous enough to yield a sequence one step better. So $v = s\ell/\ln(s/u)$. Eliminating $\ell$,

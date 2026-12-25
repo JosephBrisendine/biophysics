@@ -33,7 +33,7 @@ The quantity $\sigma$ is the free energy dissipated in the event. **Each event i
 Counting and thermodynamics are not independent. For dilute contents the free energy is
 
 $$
-G(n) = \sum_i \Big[\thinspace  n_i\thinspace\mu_i^\circ+ \ln\thinspace n_i! - n_i \ln\thinspace\frac{V}{v_0} \Big] \qquad\qquad\text{(2.3)}
+G(n) = \sum_i \Big[\thinspace  n_i\thinspace\mu_i^\circ+ \ln\thinspace n_i! - n_i\thinspace\ln\thinspace\frac{V}{v_0} \Big] \qquad\qquad\text{(2.3)}
 $$
 
 with $v_{0}$ a fixed reference volume. The term $\ln\thinspace n!$ is there because molecules of a kind are alike. Put (2.3) in (2.2), and the factors of $n$ in (2.1) come out of it. Mass action and the ideal free energy are the same assumption.

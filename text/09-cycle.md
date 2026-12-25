@@ -47,7 +47,7 @@ $$
 A machine is therefore two independent things. One is a **coin**, which decides the direction of each turn and falls forward or backward with probability
 
 $$
-p_\pm= \frac{e^{\pm A/2}}{2\cos\thinspace h(A/2)} \qquad\qquad\text{(9.4)}
+p_\pm= \frac{e^{\pm A/2}}{2\thinspace\cos\thinspace h(A/2)} \qquad\qquad\text{(9.4)}
 $$
 
 The other is a **clock**, which decides when the turn is complete and knows nothing of the coin. The bias of the coin depends on the drive alone and is set by the bath. The molecule has a say only in the clock.
@@ -127,7 +127,7 @@ $$
 The drive limits the evenness. For a ring of $N$ states,
 
 $$
-F \ \ge\  \frac1N\coth\thinspace\frac{A}{2N} \ \ge\  \frac2A \qquad\qquad\text{(9.13)}
+F \ \ge\  \frac1N\thinspace\coth\thinspace\frac{A}{2N} \ \ge\  \frac2A \qquad\qquad\text{(9.13)}
 $$
 
 The first bound is reached when all steps are alike. When the drive is strong it becomes $F \ge1/N$, so that a machine more regular than $1/N$ has more than $N$ states. In this way the unevenness of its turning shows states that can't be seen. When the number of states is large only the drive is left, and $F$ can't be less than $2/A$.
@@ -350,7 +350,7 @@ since the mean of the squares of $N$ numbers is not less than the square of thei
 **9.4 An hourglass.** By (9.14) with $\varepsilon= 0.01$ the count costs at least $20{,}000\thinspace kT$. At $18\thinspace kT$ per turn this is about 1,100 turns. To come near this the machine needs many states: at $N = 18$ the first bound of (9.13) gives $F = 0.120$, against $2/A = 0.111$. With three states $F$ is at least
 
 $$
-\tfrac13\coth\thinspace3 = 0.335
+\tfrac13\thinspace\coth\thinspace3 = 0.335
 $$
 
 and $n = F/\varepsilon^{2}$ is about 3,350 turns, or $60{,}000\thinspace kT$. Either cost is small. A bacterium uses some $10^{10}$ ATP to make a cell. For most purposes, then, precision in timing is limited by the design of the machine and not by its fuel.

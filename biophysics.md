@@ -433,7 +433,7 @@ The quantity $\sigma$ is the free energy dissipated in the event. **Each event i
 Counting and thermodynamics are not independent. For dilute contents the free energy is
 
 $$
-G(n) = \sum_i \Big[\thinspace  n_i\thinspace\mu_i^\circ+ \ln\thinspace n_i! - n_i \ln\thinspace\frac{V}{v_0} \Big] \qquad\qquad\text{(2.3)}
+G(n) = \sum_i \Big[\thinspace  n_i\thinspace\mu_i^\circ+ \ln\thinspace n_i! - n_i\thinspace\ln\thinspace\frac{V}{v_0} \Big] \qquad\qquad\text{(2.3)}
 $$
 
 with $v_{0}$ a fixed reference volume. The term $\ln\thinspace n!$ is there because molecules of a kind are alike. Put (2.3) in (2.2), and the factors of $n$ in (2.1) come out of it. Mass action and the ideal free energy are the same assumption.
@@ -1322,7 +1322,7 @@ What can’t be escaped is information. A derivative needs the old steady state 
 Its weakness can be stated. If step $r$ occurs $N$ times in the ancestry per generation and its rate changes by the small fraction $\delta$, the bound falls below the estimate from (5.4) by up to about $J_{r}\delta^{2}/2$. That is small compared with $\lambda$ only if
 
 $$
-\delta\ \ll\  \sqrt{\frac{2\ln\thinspace2}{N}} \qquad\qquad\text{(5.14)}
+\delta\ \ll\  \sqrt{\frac{2\thinspace\ln\thinspace2}{N}} \qquad\qquad\text{(5.14)}
 $$
 
 So the bound is informative for rare events, such as dividing, starting a round of copying or switching state. It is empty for a reaction that runs billions of times per generation. Such reactions must first be averaged out, which leaves an $L$ among slow states whose rates may depend on $k$ in any way. The bound then applies to those rates.
@@ -1399,7 +1399,7 @@ If $J_{r} > 0$ the product contains the factor 0 raised to a positive power, and
 **5.3 Le Chatelier.** Since $e^{y} \ge1 + y$, the first term of (5.12) is at least $J + \Sigma J_{r}\thinspace\ln(k'_ {r}/k_{r})$. With $\lambda= J - \Sigma k_{r}T_{r}$ this gives the simpler form. Exchange the two cells, so that $J'$ and $T'$ belong to the ancestry of the changed one:
 
 $$
-\lambda- \lambda' \ \ge\  \sum_r \Big[ -J'_ r \ln\thinspace\frac{k'_ r}{k_r} + (k'_ r - k_r)\thinspace T'_ r \Big]
+\lambda- \lambda' \ \ge\  \sum_r \Big[ -J'_ r\thinspace\ln\thinspace\frac{k'_ r}{k_r} + (k'_ r - k_r)\thinspace T'_ r \Big]
 $$
 
 The sum of the two inequalities is
@@ -1748,7 +1748,7 @@ This is a symmetry, and heredity needs it. If some lists were much lower in free
 The symmetry has a price. At equilibrium all $m^{n}$ lists are equally likely, so equilibrium remembers nothing. A cell with one definite list therefore lies above a cell whose list is left to chance, of free energy $G_{0}$, by the entropy given up:
 
 $$
-G = G_0 + n\ln\thinspace m \qquad\qquad\text{(7.2)}
+G = G_0 + n\thinspace\ln\thinspace m \qquad\qquad\text{(7.2)}
 $$
 
 ## 7.2 The theorem with many kinds
@@ -1768,7 +1768,7 @@ $$
 Without heredity the history of a line was summed up by one integer. With heredity there is one integer for each kind. **The form of the theorem is unchanged.** Written with the total number of divisions $K$ and the chemical potential $\mu= G + \ln(cv_{0})$ of a cell in a bath of its own kind, it reads
 
 $$
-\frac{N[\gamma]}{N[\tilde\gamma]} = \exp\Big( W - K\mu+ \sum_{\text{sisters}} \ln\thinspace\frac{1}{p_s} \Big) \qquad\qquad\text{(7.5)}
+\frac{N[\gamma]}{N[\tilde\gamma]} = \exp\Big( W - K\mu+ \sum_{\text{sisters}}\thinspace\ln\thinspace\frac{1}{p_s} \Big) \qquad\qquad\text{(7.5)}
 $$
 
 The new term is the surprise of meeting each sister’s list in the bath. It has the same origin as the logarithm of the dilution. A cell can undo a division only with a cell of the right kind, and what matters is the concentration of that kind, $cp_{s}$. A list carried by one cell in ten is, to its owner, the same as a tenfold dilution: $2.3\thinspace kT$ more dissipated at each division.
@@ -1808,7 +1808,7 @@ $$
 The information in equation (7.7) isn’t the length of the list. It can’t exceed the entropy of the lists in the bath:
 
 $$
-0 \ \le\  I(s;t) \ \le\  H(p) = -\sum_s p_s \ln\thinspace p_s \qquad\qquad\text{(7.9)}
+0 \ \le\  I(s;t) \ \le\  H(p) = -\sum_s p_s\thinspace\ln\thinspace p_s \qquad\qquad\text{(7.9)}
 $$
 
 In a bath of a single kind it is zero, however long the list. Every cell met is then as good a partner as the sister that left. With $M$ kinds, equally common and copied without error, it is $\ln\thinspace M$.
@@ -1828,13 +1828,13 @@ The loss occurs when the sisters scatter, not when the list is copied. While the
 From one birth to the next, the followed cell returns to its starting point and one daughter is added to the bath. So $\sigma= w - \mu_{t}$, where $w$ is the free energy taken from food. Put this in (7.6) with the help of (7.2) and (7.3). The concentration $c$ cancels, and so does the composition $p$:
 
 $$
-\langle w\rangle\ \ge\  G_0 + \ln\thinspace\frac{a v_0}{\beta} + \big[\thinspace n\ln\thinspace m - H(t|s)\thinspace\big] \qquad\qquad\text{(7.11)}
+\langle w\rangle\ \ge\  G_0 + \ln\thinspace\frac{a v_0}{\beta} + \big[\thinspace n\thinspace\ln\thinspace m - H(t|s)\thinspace\big] \qquad\qquad\text{(7.11)}
 $$
 
 Here $H(t|s)$ is the entropy of the copying errors. The bracket is the number of nats by which copying narrows the choice of list, and every one of them must be paid for in food. The price is the same whether a cell is alone in the world, among its own kind, or among strangers. The company it keeps decides only where the payment goes:
 
 $$
-n\ln\thinspace m - H(t|s) \ =\  \underbrace{\big[\thinspace n\ln\thinspace m - H(t)\thinspace\big]}_ {\text{stored in the population}} \ +\  \underbrace{I(s;t)}_ {\text{dissipated by scattering}} \qquad\qquad\text{(7.12)}
+n\thinspace\ln\thinspace m - H(t|s) \ =\  \underbrace{\big[\thinspace n\thinspace\ln\thinspace m - H(t)\thinspace\big]}_ {\text{stored in the population}} \ +\  \underbrace{I(s;t)}_ {\text{dissipated by scattering}} \qquad\qquad\text{(7.12)}
 $$
 
 The stored part is free energy of the ordinary kind, held in the newborn cells like the rest of their substance, and lost when they fall apart. For lists copied without error:
@@ -2091,7 +2091,7 @@ Growing matter carries its own clock. Each turn runs from birth through growth a
 A family tree can be read in two directions. To read it down, start from a founder and follow either daughter with equal chance at each division. A line with $K$ divisions then has weight $2^{-K}$. To read it up, start from any living cell with equal chance, so that every line has weight $1/N$. For one founder and no deaths,
 
 $$
-\frac{p_{\text{up}}}{p_{\text{down}}} = \frac{2^K}{N} = e^{K\ln\thinspace2-\lambda T} \qquad\qquad\text{(8.16)}
+\frac{p_{\text{up}}}{p_{\text{down}}} = \frac{2^K}{N} = e^{K\thinspace\ln\thinspace2-\lambda T} \qquad\qquad\text{(8.16)}
 $$
 
 Read down, the lists change by errors alone. Read up, they are those of the lines that lasted. Let $\langle\tau\rangle$ be the mean time between divisions, read up. The average of the logarithm of (8.16), per generation, is $\ln\thinspace2 - \lambda\langle\tau\rangle$. With deaths allowed, the same quantity splits without remainder into three costs, none of them negative:
@@ -2131,7 +2131,7 @@ So far a list has been no more than the name of a kind. In fact it is written in
 Let no sequence outlast a turn, and let each working one leave $M$ finished copies. Let $n_{\ast}$ of its letters be essential, so that the function is lost if any of them is wrong, and let each letter be miscopied with chance $\varepsilon$. A copy works with chance $(1 - \varepsilon)$ to the power $n_{\ast}$. The rent per turn is therefore
 
 $$
-r = n_\ast\ln\thinspace\frac{1}{1-\varepsilon} \ \approx\  n_\ast\thinspace\varepsilon\qquad\qquad\text{(8.20)}
+r = n_\ast\thinspace\ln\thinspace\frac{1}{1-\varepsilon} \ \approx\  n_\ast\thinspace\varepsilon\qquad\qquad\text{(8.20)}
 $$
 
 It is the logarithm of a ratio of two counts, copies made to copies that work, and it grows in proportion to the length. The argument of Section 8.7 holds with $M$ branches in place of two. If each cell keeps the same number of the sequence and turns and generations keep step, then
@@ -2153,7 +2153,7 @@ This is Eigen’s limit on the length of a message. **The one bit of Section 8.7
 What a sequence says doesn’t matter, only how much of it must be right. The essential letters, from an alphabet of $m$, hold $n_{\ast}\thinspace\ln\thinspace m$ nats. The ratio of the rent to the information it keeps is
 
 $$
-\frac{r}{n_\ast\ln\thinspace m} \ \approx\  \frac{\varepsilon}{\ln\thinspace m} \qquad\qquad\text{(8.23)}
+\frac{r}{n_\ast\thinspace\ln\thinspace m} \ \approx\  \frac{\varepsilon}{\ln\thinspace m} \qquad\qquad\text{(8.23)}
 $$
 
 per turn, whatever the length. The second law is almost indifferent to accuracy. The rent on a nat depends on little else.
@@ -2263,7 +2263,7 @@ The growth rate is the same. The rent differs by $k/2$, the rate at which unfini
 **8.5 Errors that circulate.** First take any slow change. Let $\hat{n}$ be the growing state of the moment, with its shares adding up to one, and $v$ its left eigenvector, with $v\cdot\hat{n} = 1$. When conditions change slowly the population stays close to $N \hat{n}$. Put this in $dn/dt = Ln$ and multiply by $v$ from the left:
 
 $$
-\frac{d\ln\thinspace N}{dt} = \lambda- v\cdot\frac{d\hat n}{dt}, \qquad\text{so}\qquad X = \int v\cdot d\hat n
+\frac{d\thinspace\ln\thinspace N}{dt} = \lambda- v\cdot\frac{d\hat n}{dt}, \qquad\text{so}\qquad X = \int v\cdot d\hat n
 $$
 
 If errors obey detailed balance, $v$ is proportional to $\hat{n}/q$, and the integrand is $\tfrac12dI_{2}$. Its integral round a cycle is zero. In general $v\cdot d \hat{n}$ is not the differential of anything, and the integral depends on the path.
@@ -2271,7 +2271,7 @@ If errors obey detailed balance, $v$ is proportional to $\hat{n}/q$, and the int
 Now let kinds 0, 1 and 2 turn into one another in the order $0 \to1 \to2 \to0$ at the rate $k$, and let selection be weak, with a best kind that moves round the ring:
 
 $$
-g_s = g_0 + \eta\cos\negthinspace\Big(\varphi- \frac{2\pi s}{3}\Big)
+g_s = g_0 + \eta\thinspace\cos\negthinspace\Big(\varphi- \frac{2\pi s}{3}\Big)
 $$
 
 When $\varphi$ increases, the best kind moves with the errors. To first order in $\eta$, write $\hat{n} = 1/3 + \eta\delta n$ and $v = 1 + \eta\delta v$. Solving $L \hat{n} = \lambda\hat{n}$ and $vL = \lambda v$ with the wave $e^{i(\varphi- 2\pi s/3)}$ gives
@@ -2365,7 +2365,7 @@ $$
 A machine is therefore two independent things. One is a **coin**, which decides the direction of each turn and falls forward or backward with probability
 
 $$
-p_\pm= \frac{e^{\pm A/2}}{2\cos\thinspace h(A/2)} \qquad\qquad\text{(9.4)}
+p_\pm= \frac{e^{\pm A/2}}{2\thinspace\cos\thinspace h(A/2)} \qquad\qquad\text{(9.4)}
 $$
 
 The other is a **clock**, which decides when the turn is complete and knows nothing of the coin. The bias of the coin depends on the drive alone and is set by the bath. The molecule has a say only in the clock.
@@ -2445,7 +2445,7 @@ $$
 The drive limits the evenness. For a ring of $N$ states,
 
 $$
-F \ \ge\  \frac1N\coth\thinspace\frac{A}{2N} \ \ge\  \frac2A \qquad\qquad\text{(9.13)}
+F \ \ge\  \frac1N\thinspace\coth\thinspace\frac{A}{2N} \ \ge\  \frac2A \qquad\qquad\text{(9.13)}
 $$
 
 The first bound is reached when all steps are alike. When the drive is strong it becomes $F \ge1/N$, so that a machine more regular than $1/N$ has more than $N$ states. In this way the unevenness of its turning shows states that can't be seen. When the number of states is large only the drive is left, and $F$ can't be less than $2/A$.
@@ -2668,7 +2668,7 @@ since the mean of the squares of $N$ numbers is not less than the square of thei
 **9.4 An hourglass.** By (9.14) with $\varepsilon= 0.01$ the count costs at least $20{,}000\thinspace kT$. At $18\thinspace kT$ per turn this is about 1,100 turns. To come near this the machine needs many states: at $N = 18$ the first bound of (9.13) gives $F = 0.120$, against $2/A = 0.111$. With three states $F$ is at least
 
 $$
-\tfrac13\coth\thinspace3 = 0.335
+\tfrac13\thinspace\coth\thinspace3 = 0.335
 $$
 
 and $n = F/\varepsilon^{2}$ is about 3,350 turns, or $60{,}000\thinspace kT$. Either cost is small. A bacterium uses some $10^{10}$ ATP to make a cell. For most purposes, then, precision in timing is limited by the design of the machine and not by its fuel.
@@ -3110,7 +3110,7 @@ It also says what a landscape is. We shall picture function as a height above th
 Suppose an environment can make a single distinction among the letters: this group, or the rest. Which one tells it most? If the group makes up the share $x$ of the letters, the answer to one such question is worth
 
 $$
-H(x) = -x\ln\thinspace x - (1-x)\ln(1-x) \qquad\qquad\text{(11.7)}
+H(x) = -x\thinspace\ln\thinspace x - (1-x)\ln(1-x) \qquad\qquad\text{(11.7)}
 $$
 
 This is greatest when the split is even.
@@ -3199,14 +3199,14 @@ It is near one if $\ln\thinspace N$ exceeds $I$ and near zero if it falls short.
 
 Here $q$ is the reference the supply provides. In one experiment $6 \times10^{12}$ proteins were made with 80 letters in random order, and four kinds that bind ATP came out. The estimate is one in $10^{11}$, or 25 nats. The library held 29. The space had $10^{104}$ sequences, and no one had to look at them.
 
-*In steps.* If a function can be reached through parts that are each worth having, and each is kept once found, the tries add up as $\Sigma \exp(I_{k})$ where at a single stroke they would be $\exp(\Sigma I_{k})$. The information is the same, but the number of sequences needed is not. This is what keeping does for finding, and keeping has its price.
+*In steps.* If a function can be reached through parts that are each worth having, and each is kept once found, the tries add up as $\Sigma\thinspace\exp(I_{k})$ where at a single stroke they would be $\exp(\Sigma I_{k})$. The information is the same, but the number of sequences needed is not. This is what keeping does for finding, and keeping has its price.
 
 ## 11.8 Tolerance
 
 How often does a single change do no harm? Take letters equally common, and let $\nu$ be the share of all single changes that leave a working sequence working, averaged over $W$. Then
 
 $$
-\nu\ \le\  1 - \frac{I}{n\ln\thinspace m} \qquad\qquad\text{(11.16)}
+\nu\ \le\  1 - \frac{I}{n\thinspace\ln\thinspace m} \qquad\qquad\text{(11.16)}
 $$
 
 The proof is short. Draw $s$ at random from $W$. Its entropy, $n\thinspace\ln\thinspace m - I$, is at least the sum over places of the entropy of one letter when all others are given. If $k_{i}$ letters are allowed at place $i$, given the others, that entropy is the mean of $\ln\thinspace k_{i}$. And since the logarithm is concave, $\ln\thinspace k$ is at least $(k - 1)\thinspace\ln\thinspace m/(m - 1)$ for $k$ between 1 and $m$. The sum of the $k_{i} - 1$ is the number of harmless changes, and (11.16) follows.
@@ -3226,7 +3226,7 @@ $$
 where $k_{ts}$ is the chance per turn that $s$ is miscopied as $t$. This is a kinetic energy. It is small if $f$ changes little from each sequence to its neighbours. But a cloud with much information is confined to a small part of the space, and there $f$ must fall to zero over a short way. The two demands conflict, as they do for a particle in a box, and there is a theorem that says by how much. It is the logarithmic Sobolev inequality, and for sequences it reads
 
 $$
-\rho\ \ge\  \kappa\thinspace\alpha\thinspace  \sum_s a_s\ln\thinspace\frac{a_s}{q_s}, \qquad\alpha= \frac{1-2q_{\min}}{\ln(1/q_{\min}-1)} \qquad\qquad\text{(11.18)}
+\rho\ \ge\  \kappa\thinspace\alpha\thinspace  \sum_s a_s\thinspace\ln\thinspace\frac{a_s}{q_s}, \qquad\alpha= \frac{1-2q_{\min}}{\ln(1/q_{\min}-1)} \qquad\qquad\text{(11.18)}
 $$
 
 Here $q_{\mathrm{min}}$ is the share of the rarest letter, and $\alpha= \tfrac12$ for two equal letters. The length doesn’t appear. If only working sequences leave lasting lines, the sum is at least $I$. So
@@ -3368,7 +3368,7 @@ That errors destroy is thus not a law of its own. For a poor sequence most error
 *The push.* If single errors change $\xi$ by small amounts, (12.3) becomes a statement about drift and diffusion. Let $D_{\xi}$ be half the mean square change of $\xi$ per turn, and let it be the same for all $\xi$. Then $\xi$ drifts at the mean rate
 
 $$
-\langle\dot\xi\rangle_{\text{errors}} = D_\xi\thinspace\frac{d\ln\thinspace\Omega}{d\xi} \qquad\qquad\text{(12.4)}
+\langle\dot\xi\rangle_{\text{errors}} = D_\xi\thinspace\frac{d\thinspace\ln\thinspace\Omega}{d\xi} \qquad\qquad\text{(12.4)}
 $$
 
 This is the Einstein relation. The logarithm of $\Omega$ is an entropy, and errors push along its gradient, as thermal motion does. No single error has a direction. There are only more sequences on one side than on the other.
@@ -3489,7 +3489,7 @@ $$
 Like every such distribution, (12.14) makes a certain quantity as large as possible:
 
 $$
-\langle g\rangle_P - \frac{1}{2N}\sum_s P_s\ln\thinspace\frac{P_s}{q_s} \qquad\qquad\text{(12.15)}
+\langle g\rangle_P - \frac{1}{2N}\sum_s P_s\thinspace\ln\thinspace\frac{P_s}{q_s} \qquad\qquad\text{(12.15)}
 $$
 
 It is growth less the price of information, once more. For a population without end the price was the rent. For a small one it is $1/2N$ per nat.
@@ -3527,7 +3527,7 @@ Let a large population stand on a long slope, where improvements worth $s$ each 
 By Fisher’s theorem the speed $v$ is the variance of $g$ in the cloud. In a population without end, a few sequences would at once be far ahead, and the variance would grow without limit. But sequences come in whole numbers. The front of the cloud is where the expected number falls to one. For a Gaussian cloud of variance $v$ this is at a height $\ell$ above the mean, with
 
 $$
-\ell^2 = 2v\ln\thinspace N \qquad\qquad\text{(12.19)}
+\ell^2 = 2v\thinspace\ln\thinspace N \qquad\qquad\text{(12.19)}
 $$
 
 The front moves when one of the few sequences there is improved. They multiply at the rate $\ell$ relative to the mean, and it takes them a time of about $\ln(s/u)/\ell$ to become numerous enough to yield a sequence one step better. So $v = s\ell/\ln(s/u)$. Eliminating $\ell$,

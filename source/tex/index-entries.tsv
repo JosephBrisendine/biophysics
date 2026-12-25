@@ -1,0 +1,115 @@
+# printed entry <TAB> regular expression looked for in the text <TAB> first chapter to look in
+# A term found in many sections is indexed where it is used most.
+alphabet of letters	\balphabet
+ancestors	\b[Aa]ncest(or|ry)
+ATP	\bATP\b
+barrier	\bbarriers?\b
+bath	\b[Bb]ath\b
+bits and nats	\bone bit\b|\bone nat\b|\bin nats\b
+Boltzmann's distribution	\bBoltzmann
+Brouwer's theorem	\bBrouwer
+capacitance	\bcapacit(y of the membrane|ance)
+catalyst	\bcatalysts?\b|\b[Ee]nzymes?\b
+closure condition	\bclosure condition\b|\blist is closed\b|\bclosed list\b
+clock of a machine	\bclock\b	9
+coin of a machine	\bcoin\b	9
+composition	\bcompositions?\b
+conserved quantities	\bconserved quantit
+contents of a cell	\bcontents\b
+control coefficient	\bcontrol coefficient|\bshares? of (the )?control\b
+control, summation rule	\bsummation\b|\bsum rule\b
+counted cell	\bcounted cell\b
+coupling	\b[Cc]oupling\b
+crowding	\b[Cc]rowding\b
+cycle	\b[Cc]ycles?\b
+death	\b[Dd]eath rate\b|\bdead state|\b[Dd]ead cell
+degree one, functions of	\bdegree one\b
+designability	\b[Dd]esignability\b
+detailed balance	\bdetailed balance\b
+diffusion	\b[Dd]iffus(ion|es)\b
+dilution	\b[Dd]ilut(ion|es)\b
+dissipation	\b[Dd]issipat(ion|es|ed)\b
+division	\b[Dd]ivision\b
+Donnan equilibrium	\bDonnan
+drive of a cycle	\b[Tt]he drive\b
+E. coli	\bcoli\b
+edge of a landscape	\bthe edge\b|\ban edge\b
+Eigen, M.	\bEigen(’s)?\b(?!stat|val)
+eigenvector, left	\bleft eigenvector|\bleft one\b
+eigenvector, right	\bright eigenvector
+errors of copying	\b[Ee]rrors of copying\b|\b[Cc]opying errors?\b
+Euler's theorem	\bEuler
+excess information	\b[Tt]he excess\b
+family tree	\bfamily trees?\b|\blines? of descent\b
+fluctuation theorem	\bfluctuation theorem\b
+folding	\bfold(ing)?\b
+free energy	\bfree energ(y|ies)\b
+genome	\bgenomes?\b
+glycine	\b[Gg]lycine\b
+grip	\b[Gg]rip\b	9
+growing state	\bgrowing state\b
+growth rate	\bgrowth rate\b
+Haldane relation	\bHaldane
+heredity	\b[Hh]eredity\b
+Hill, T. L.	\bHill\b
+horizon of growing matter	\bhorizon\b
+idealisations	\bidealis
+information in a sequence	\binformation (in|of) a (sequence|function)\b|\bmutual information\b
+information rent	\b[Tt]he rent\b|\b[Ii]nformation rent\b
+landscape, mutation	\blandscape\b
+least cell	\bleast cell\b
+leaks	\b[Ll]eaks?\b
+living state	\bliving state\b
+machine	\b[Mm]achines?\b
+machine capacity	\bmachine capacity\b
+marginal stability	\b[Mm]arginal stability\b
+mass action	\bmass action\b
+master equation	\bmaster equation\b
+mean field	\bmean field\b
+measles virus	\bmeasles\b
+membrane	\b[Mm]embranes?\b
+membrane potential	\b[Tt]he potential\b|\b[Vv]oltage\b
+Michaelis and Menten, equation of	\bMichaelis
+miscopied letters	\bmiscopied\b
+motor	\bmotors?\b
+mutual information	\bmutual information\b
+parts list	\bparts list\b|\blist of (its )?parts\b
+permeability	\b[Pp]ermeabilit
+pH	\bpH\b
+population, small	\b[Ss]mall population
+pores	\bpores?\b
+power of a machine	\bgreatest power\b
+precision, price of	\b[Pp]recision\b
+prospects	\b[Pp]rospects\b
+pumps	\b[Pp]umps?\b
+Qian, H.	\bQian\b
+reference distribution of sequences	\b[Tt]he reference\b|\ba reference\b
+replacement number	\breplacement number\b
+ribosome	\b[Rr]ibosomes?\b
+RNA that copies RNA	\bcopying RNA\b|\bRNA that copies\b
+scale, change of	\bchange of scale\b|\bscale factor\b
+Schneider, T. D.	\bSchneider
+search potential	\bsearch potential\b
+Second Law	\b[Ss]econd [Ll]aw\b
+selection	\b[Ss]election\b
+separability	\bseparab|\bproblem separates\b
+Shannon's theorem	\bShannon
+shape of a cell	\bkeeps? its shape\b|\bkept its shape\b
+slip	\bslips?\b
+source and sink	\b[Ss]ource and (a )?sink\b|\bis a sink\b
+stability of a fold	\bstability\b
+states of a cell	\bstate of a cell\b
+steady growth	\bsteady growth\b
+stirred interior	\bstirred\b
+switch	\b[Tt]he switch\b
+symmetry	\b[Ss]ymmetr(y|ies)\b
+template	\btemplates?\b
+time-translation invariance	\bshift in time\b|\btime-translation\b
+tolerance of a sequence	\b[Tt]olerance\b
+turn	\b[Nn]et turns?\b
+turnover	\bturnover\b
+upkeep	\b[Uu]pkeep\b|\bstand(ing|s) still\b
+vesicles	\bvesicles?\b
+waste	\b[Ww]aste\b
+worth of a part	\bworth of\b
+zero-point energy	\bzero-point\b

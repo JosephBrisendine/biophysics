@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this book, please say where you got it."
+type: software
+title: "Biophysics"
+version: "0.1"
+date-released: 2026-12-24
+authors:
+  - family-names: Brisendine
+    given-names: Joseph Murphy
+license: CC-BY-NC-4.0
+repository-code: "https://github.com/JosephBrisendine/biophysics"
+preferred-citation:
+  type: book
+  title: "Biophysics"
+  version: "0.1"
+  year: 2026
+  authors:
+    - family-names: Brisendine
+      given-names: Joseph Murphy

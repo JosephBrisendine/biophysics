@@ -1,0 +1,128 @@
+% The look of the book.
+\usepackage[paperwidth=7in,paperheight=10in,inner=0.95in,outer=0.85in,top=0.95in,bottom=0.95in,headsep=0.3in,footskip=0.45in]{geometry}
+\usepackage{amsmath,mathtools}
+\usepackage{fontspec}
+\usepackage[math-style=ISO,bold-style=ISO]{unicode-math}
+\setmainfont{LibertinusSerif}[Extension=.otf,UprightFont=*-Regular,ItalicFont=*-Italic,BoldFont=*-Bold,BoldItalicFont=*-BoldItalic]
+\newfontfamily\lining{LibertinusSerif}[Extension=.otf,UprightFont=*-Regular,ItalicFont=*-Italic,BoldFont=*-Bold,BoldItalicFont=*-BoldItalic,Numbers=Lining]
+\setsansfont{LibertinusSans}[Extension=.otf,UprightFont=*-Regular,ItalicFont=*-Italic,BoldFont=*-Bold]
+\newfontfamily\display{LibertinusSerifDisplay-Regular.otf}
+\setmathfont{LibertinusMath-Regular.otf}
+\setmathfont{LibertinusMath-Regular.otf}[version=bold,FakeBold=2]
+\AtBeginDocument{\SetMathAlphabet{\mathrm}{bold}{TU}{\rmdefault}{b}{n}}
+\usepackage{microtype}
+\usepackage[english]{babel}
+\usepackage{xcolor,graphicx,tikz,booktabs,array,tabularx,colortbl,enumitem,caption,float,etoolbox,imakeidx,multicol,ragged2e,xurl,emptypage,needspace}
+\usepackage[most]{tcolorbox}
+\usepackage{fancyhdr}
+\usepackage[explicit]{titlesec}
+\usepackage{titletoc}
+\usepackage[hidelinks,pdfusetitle,bookmarksnumbered,bookmarksdepth=1]{hyperref}
+\usepackage{bookmark}
+
+\definecolor{spruce}{HTML}{12372A}
+\definecolor{leaf}{HTML}{2F6B53}
+\definecolor{cream}{HTML}{F4ECD8}
+\definecolor{verm}{HTML}{C23A22}
+\definecolor{gold}{HTML}{E0A93B}
+\definecolor{mute}{HTML}{5F6662}
+\definecolor{hair}{HTML}{C9CEC8}
+\definecolor{wash}{HTML}{F6F2E7}
+\hypersetup{pdftitle={Biophysics},pdfauthor={Joseph Murphy Brisendine},pdfsubject={Version 0.1, Christmas 2026}}
+
+\linespread{1.07}
+\setlength{\parindent}{1.2em}
+\setlength{\parskip}{0pt}
+\frenchspacing
+\emergencystretch=2em
+\clubpenalty=8000 \widowpenalty=8000 \displaywidowpenalty=3000
+\raggedbottom
+\graphicspath{{../figures/pdf/}}
+\setcounter{tocdepth}{1}
+\setcounter{secnumdepth}{1}
+\numberwithin{equation}{chapter}
+\allowdisplaybreaks[1]
+\AtBeginDocument{\setlength{\abovedisplayskip}{8pt plus 2pt minus 3pt}\setlength{\belowdisplayskip}{8pt plus 2pt minus 3pt}%
+  \setlength{\abovedisplayshortskip}{5pt plus 2pt}\setlength{\belowdisplayshortskip}{7pt plus 2pt minus 2pt}}
+
+% running heads
+\pagestyle{fancy}\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\chaptermark}[1]{\markboth{#1}{#1}}
+\renewcommand{\sectionmark}[1]{\markright{\thesection\enspace #1}}
+\fancyhead[LE]{\sffamily\footnotesize\color{mute}\textcolor{verm}{\thepage}\qquad\leftmark}
+\fancyhead[RO]{\sffamily\footnotesize\color{mute}\rightmark\qquad\textcolor{verm}{\thepage}}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\sffamily\footnotesize\color{mute}\thepage}}
+
+% chapters open under a picture computed from their subject
+\newcommand{\chapterart}{}
+\newif\ifhasart
+\newcommand{\chapterlook}[1]{%
+  \ifhasart
+  \begin{tikzpicture}[remember picture,overlay]
+    \node[anchor=north,inner sep=0pt] at ([yshift=0.125in]current page.north) {\includegraphics[width=7.25in]{\chapterart}};
+  \end{tikzpicture}%
+  \vspace*{2.05in}%
+  \par\noindent{\display\fontsize{54}{54}\selectfont\color{verm}\thechapter}\par\vspace{7pt}%
+  \fi
+  \noindent\begin{minipage}{\linewidth}\raggedright\display\fontsize{25}{29}\selectfont\color{spruce}#1\end{minipage}}
+\titleformat{\chapter}[display]{}{}{0pt}{\chapterlook{#1}}
+\titlespacing*{\chapter}{0pt}{-30pt}{20pt}
+\titleformat{name=\chapter,numberless}[display]{}{}{0pt}{\noindent\begin{minipage}{\linewidth}\raggedright\display\fontsize{25}{29}\selectfont\color{spruce}#1\end{minipage}}
+\titlespacing*{name=\chapter,numberless}{0pt}{0pt}{20pt}
+\titleformat{\section}{\needspace{5\baselineskip}\normalfont\large\sffamily\color{spruce}\boldmath}{\textcolor{verm}{\thesection}}{0.7em}{\bfseries #1}
+\titlespacing*{\section}{0pt}{20pt plus 4pt minus 3pt}{7pt}
+\newcommand{\closing}[1]{% Problems, Notes and Solutions
+  \par\needspace{7\baselineskip}\vspace{22pt plus 4pt}\noindent{\color{hair}\rule{\linewidth}{0.6pt}}\par\nobreak\vspace{5pt}%
+  \noindent{\display\Large\color{spruce}#1}\par\nobreak\vspace{6pt}\markright{#1}\pdfbookmark[1]{#1}{\thechapter#1}\small}
+
+% parts
+\newcommand{\bookpart}[4]{% roman, title, picture, words
+  \clearpage\thispagestyle{empty}\phantomsection
+  \addtocontents{toc}{\protect\tocpart{#1}{#2}}\bookmark[level=-1,dest=part.#1]{#1. #2}\hypertarget{part.#1}{}%
+  \begin{tikzpicture}[remember picture,overlay]
+    \node[inner sep=0pt] at (current page.center) {\includegraphics[width=7.25in]{#3}};
+    \node[anchor=south west,text width=5.6in,align=flush left,inner sep=0pt] at ([xshift=0.8in,yshift=0.75in]current page.south west)
+      {\sffamily\color{gold}\large Part #1\\[6pt]\display\fontsize{36}{40}\selectfont\color{cream}#2\\[10pt]\normalfont\normalsize\itshape\color{cream}#4};
+  \end{tikzpicture}\clearpage}
+\newcommand{\tocpart}[2]{\par\addvspace{16pt}\noindent{\sffamily\small\color{verm}Part #1}\quad{\display\large\color{spruce}#2}\par\nobreak\vspace{3pt}}
+
+% contents
+\titlecontents{chapter}[2.1em]{\addvspace{6pt}}{\contentslabel[\textcolor{verm}{\lining\thecontentslabel}]{2.1em}}{\hspace*{-2.1em}}{\hfill\lining\contentspage}
+\titlecontents{section}[4.9em]{\small\color{mute}}{\contentslabel[\lining\thecontentslabel]{2.8em}}{}{\hfill\lining\contentspage}
+
+% the statements and terms
+\newcommand{\statement}[1]{{\bfseries\boldmath\color{spruce}#1}}
+\newcommand{\term}[1]{{\bfseries\boldmath #1}}
+
+% problems and solutions, linked to one another
+\newcounter{problem}[chapter]
+\renewcommand{\theproblem}{\thechapter.\arabic{problem}}
+\newcommand{\problem}[2]{\par\addvspace{6pt}\refstepcounter{problem}\label{prob:#1}\noindent
+  \hyperref[sol:#1]{\textcolor{verm}{\lining\theproblem}}\enspace{\bfseries #2}\hspace{0.5em}\ignorespaces}
+\newcommand{\solution}[2]{\par\addvspace{8pt}\phantomsection\label{sol:#1}\noindent\hyperref[prob:#1]{\textcolor{verm}{\lining\ref*{prob:#1}}}\enspace{\bfseries #2}\hspace{0.5em}\ignorespaces}
+
+% lists
+\providecommand{\tightlist}{}
+\setlist[itemize]{leftmargin=1.1em,label={\textcolor{verm}{\small\textbullet}},itemsep=3pt,topsep=4pt,parsep=0pt}
+\setlist[enumerate]{leftmargin=1.7em,itemsep=3pt,topsep=4pt,parsep=0pt}
+\newcommand{\question}[2]{\par\addvspace{5pt}\noindent\hangindent=2em\hangafter=1\makebox[2em][l]{\textcolor{verm}{\lining\bfseries #1}}#2\par\addvspace{5pt}}
+
+% figures and tables
+\captionsetup{font={small,sf},labelfont={bf,color=verm},labelsep=quad,justification=raggedright,singlelinecheck=false,skip=6pt}
+\captionsetup[table]{position=top,skip=5pt}
+\renewcommand{\topfraction}{.85}\renewcommand{\bottomfraction}{.7}\renewcommand{\textfraction}{.1}\renewcommand{\floatpagefraction}{.75}
+\setcounter{topnumber}{3}\setcounter{totalnumber}{4}
+\setlength{\textfloatsep}{16pt plus 4pt minus 4pt}\setlength{\intextsep}{14pt plus 3pt minus 3pt}
+\newcolumntype{L}[1]{>{\RaggedRight\arraybackslash\hsize=#1\hsize}X}
+\newcommand{\thead}[1]{\leavevmode{\sffamily\footnotesize\color{mute}#1}}
+\newenvironment{answers}% the questions that return in every chapter
+  {\begin{tcolorbox}[enhanced,sharp corners,boxrule=0pt,colback=wash,borderline west={2pt}{0pt}{verm},left=9pt,right=7pt,top=5pt,bottom=5pt]\small}
+  {\end{tcolorbox}}
+
+\newcommand{\ask}[1]{\leavevmode{\itshape\color{spruce}#1}}
+
+% sources
+\newcommand{\src}[2]{\href{#1}{\textcolor{leaf}{#2}}}
+\indexsetup{level=\chapter*,toclevel=chapter,noclearpage,firstpagestyle=plain,headers={Index of terms}{Index of terms}}
+\makeindex[columns=2,title=Index of terms,options=-s ../tex/index.ist]

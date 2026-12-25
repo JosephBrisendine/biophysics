@@ -1,0 +1,108 @@
+% Cover, title pages, contents and the pages before Chapter 1.
+\frontmatter
+\begin{titlepage}
+\begin{tikzpicture}[remember picture,overlay]
+  \node[inner sep=0pt] at (current page.center) {\includegraphics[width=7.25in]{cover}};
+  \node[anchor=south west,inner sep=0pt] at ([xshift=0.62in,yshift=1.36in]current page.south west) {\display\fontsize{62}{62}\selectfont\color{cream}Biophysics};
+  \draw[gold,line width=0.8pt] ([xshift=0.68in,yshift=1.14in]current page.south west) -- ++(0.55in,0);
+  \node[anchor=south west,inner sep=0pt] at ([xshift=0.68in,yshift=0.78in]current page.south west) {\sffamily\large\color{cream}Joseph Murphy Brisendine};
+  \node[anchor=south east,inner sep=0pt] at ([xshift=-0.68in,yshift=0.78in]current page.south east) {\sffamily\small\color{gold}version 0.1};
+\end{tikzpicture}
+\end{titlepage}
+\thispagestyle{empty}
+\vspace*{1.1in}
+{\centering
+{\display\fontsize{48}{52}\selectfont\color{spruce}Biophysics\par}
+\vspace{20pt}{\color{verm}\rule{0.55in}{0.9pt}\par}\vspace{20pt}
+{\large\itshape The cell\par\vspace{4pt}Macromolecules\par}
+\vspace{1.5in}
+{\Large Joseph Murphy Brisendine\par}
+\vfill
+{\sffamily\small\color{mute}Version 0.1\par\vspace{2pt}Christmas 2026\par}
+\vspace*{0.4in}\par}
+\clearpage
+
+\thispagestyle{empty}
+\null\vfill
+{\small\RaggedRight\setlength{\parskip}{6pt}\setlength{\parindent}{0pt}
+\textit{Biophysics}, version 0.1, December 2026.\par
+A draft sent out for comment. Its results and its numbers may change.\par
+Written with Claude, of Anthropic.\par
+\href{https://creativecommons.org/licenses/by-nc/4.0/}{Licensed under CC BY-NC 4.0.} You may copy, share and adapt this book for any purpose that isn’t commercial, as long as you say where you got it and what you changed.\par
+The latest version is at \href{https://github.com/JosephBrisendine/biophysics}{github.com/JosephBrisendine/biophysics}.\par
+The figures were computed for this version. So were the pictures on the cover, the part pages and the first page of each chapter. What they show is told on page~\pageref{pictures}.\par
+Set in Libertinus with Lua\LaTeX.\par}
+\clearpage
+
+\InputIfFileExists{chapters/00}{\clearpage}{}% the foreword, when chapters/00-foreword.md exists
+\pdfbookmark[0]{Contents}{contents}
+\begingroup
+\renewcommand{\contentsname}{Contents}
+\makeatletter\let\@mkboth\@gobbletwo\makeatother
+\markboth{Contents}{Contents}\tableofcontents
+\endgroup
+\clearpage
+
+\chapter*{How to read this book}\markboth{How to read this book}{How to read this book}
+\addcontentsline{toc}{chapter}{How to read this book}
+
+The book has two parts. Part One describes a cell as a whole, by the state that growth returns to itself. Part Two describes the large molecules inside it, by the cycles they go through and by the errors made in copying them. A last chapter lists what is not known.
+
+\textbf{The questions.} The same few questions are put to each subject: what grows, what dissipates, what decays, what crosses the boundary, what could kill it, and what is inherited. Where a chapter closes with the answers, they stand in a table on a tinted ground.
+
+\textbf{The statements.} A sentence set in \statement{bold green} states a result, or the idea a chapter turns on. The principal ones are gathered at the end of the book, with the pages where they are derived.
+
+\textbf{Numbers.} Sections, equations, figures, tables and problems are numbered by chapter, so that (5.12) is the twelfth equation of Chapter~5. In the electronic edition every reference is a link. The number of a problem leads to its solution, and the number of the solution leads back.
+
+\textbf{Notes.} The notes that close each chapter state what it assumes, what is taken from others, what was not found in the literature, and how the results were tested. A book of this kind owes most of what is in it to earlier work, and the notes say to whom.
+
+\textbf{Problems.} Each problem can be done with what its chapter provides. Solutions follow the notes.
+
+\textbf{Units.} Free energies are in units of $kT$ and information is in nats, unless another unit is given.
+
+\textbf{Comments.} Mistakes and comments can be reported at \href{https://github.com/JosephBrisendine/biophysics/issues}{\mbox{github.com/JosephBrisendine/}\allowbreak\mbox{biophysics/issues}}. Please give the number of the section, equation, figure or problem. Page numbers will move from one version to the next.
+
+\clearpage
+\chapter*{Notation}\markboth{Notation}{Notation}\label{notation}
+\addcontentsline{toc}{chapter}{Notation}
+\noindent These letters keep one meaning throughout Part One.
+
+\medskip
+{\small\renewcommand{\arraystretch}{1.22}
+\noindent\begin{tabularx}{\linewidth}{@{}>{\hsize=.42\hsize}X>{\RaggedRight\arraybackslash\hsize=1.58\hsize}X@{}}
+\toprule
+$\lambda$ & growth rate\\
+$z,\ y$ & contents of a cell; contents per unit mass\\
+$x$ & internal state of a cell\\
+$F(z),\ K(z)$ & rate of change of the contents; its table of responses $\partial F/\partial z$\\
+$L,\ n,\ v$ & rates for a population; numbers of cells in each state; prospects\\
+$V(z)$ & prospects of a large cell\\
+$\mathcal R$ & replacement number\\
+$G,\ \mu$ & free energy of a cell; chemical potential, both in units of $kT$\\
+$\sigma$ & free energy dissipated in one event, or along one history\\
+$D$ & rate of dissipation. A diffusion constant carries the name of its substance, as in $D_c$\\
+$w,\ \dot W$ & free energy taken from food in one event; the same per unit time\\
+$d,\ \delta$ & loss rate of a part; death rate of a cell\\
+$P,\ s$ & permeability; membrane area per volume\\
+$\rho$ & rent on information\\
+\bottomrule
+\end{tabularx}}
+
+\bigskip
+\noindent Part Two adds letters of its own.
+
+\medskip
+{\small\renewcommand{\arraystretch}{1.22}
+\noindent\begin{tabularx}{\linewidth}{@{}>{\hsize=.42\hsize}X>{\RaggedRight\arraybackslash\hsize=1.58\hsize}X@{}}
+\toprule
+$A$ & drive of a cycle, the free energy given up by the bath in one turn\\
+$w$ & load on a machine, the free energy put into its work in one turn\\
+$I$ & information that a function needs\\
+$\xi,\ \Omega$ & measure of what a sequence does; share of all sequences that do it\\
+$\varepsilon,\ \kappa$ & chance that a letter is copied wrongly; chance that it is redrawn\\
+$N$ & number of states of a machine, or number of sequences in a population\\
+\bottomrule
+\end{tabularx}}
+
+\bigskip
+\noindent Other letters are local to a chapter, which says what they mean. Some letters serve twice, in chapters where the two uses don't meet: $n$ also counts the turns of a machine and the letters of a sequence, and $\sigma$ is also the width of a landscape.

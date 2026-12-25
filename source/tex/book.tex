@@ -1,0 +1,19 @@
+% Biophysics. The chapters are written in ../chapters as Markdown. build.py turns them into
+% build/chapters/*.tex, which this file sets.
+\documentclass[10pt,twoside,openany]{book}
+\input{../tex/style}
+\newcommand{\artchapter}[1]{\normalsize\hasarttrue\renewcommand{\chapterart}{art-#1}\input{chapters/#1}}
+\begin{document}
+\input{../tex/front}
+\mainmatter
+\bookpart{One}{The cell}{part-one}{A cell comes back to itself doubled.}
+\artchapter{01}\artchapter{02}\artchapter{03}\artchapter{04}\artchapter{05}\artchapter{06}\artchapter{07}\artchapter{08}
+\addtocontents{toc}{\protect\pagebreak}
+\bookpart{Two}{Macromolecules}{part-two}{A machine comes back to itself single, and it is the world around it that has moved on.}
+\artchapter{09}\artchapter{10}\artchapter{11}
+\addtocontents{toc}{\protect\pagebreak}
+\artchapter{12}
+\addtocontents{toc}{\protect\addvspace{16pt}}
+\artchapter{13}
+\input{../tex/back}
+\end{document}

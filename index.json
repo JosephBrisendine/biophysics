@@ -1,0 +1,2868 @@
+{
+ "title": "Biophysics",
+ "version": "0.1",
+ "date": "2026-12",
+ "author": "Joseph Murphy Brisendine",
+ "license": "CC-BY-NC-4.0",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "The growing state",
+   "sections": [
+    {
+     "number": "1.1",
+     "title": "The bath, the parts and the contents"
+    },
+    {
+     "number": "1.2",
+     "title": "Twice the cell does twice as much"
+    },
+    {
+     "number": "1.3",
+     "title": "The state"
+    },
+    {
+     "number": "1.4",
+     "title": "Closure"
+    },
+    {
+     "number": "1.5",
+     "title": "The least cell"
+    },
+    {
+     "number": "1.6",
+     "title": "What a part is worth"
+    },
+    {
+     "number": "1.7",
+     "title": "Standing still"
+    },
+    {
+     "number": "1.8",
+     "title": "One cell and many"
+    },
+    {
+     "number": "1.9",
+     "title": "Why cells divide"
+    },
+    {
+     "number": "1.10",
+     "title": "The living state"
+    },
+    {
+     "number": "1.11",
+     "title": "Magnitudes"
+    }
+   ],
+   "equations": [
+    {
+     "number": "1.1",
+     "latex": "\\frac{dz}{dt} = F(z)"
+    },
+    {
+     "number": "1.2",
+     "latex": "F(s z) = s\\,F(z)"
+    },
+    {
+     "number": "1.3",
+     "latex": "F(z) = K(z)\\,z, \\qquad K_{ij} = \\frac{\\partial F_i}{\\partial z_j}"
+    },
+    {
+     "number": "1.4",
+     "latex": "K(z)\\,z = \\lambda\\,z"
+    },
+    {
+     "number": "1.5",
+     "latex": "\\frac{dy}{dt} = F(y) - \\lambda(y)\\,y"
+    },
+    {
+     "number": "1.6",
+     "latex": "F(z) = \\lambda z, \\qquad z_i > 0 \\ \\text{for every part on the list}, \\qquad \\lambda \\ge 0"
+    },
+    {
+     "number": "1.7",
+     "latex": "\\lambda \\ge 0 \\quad\\Longleftrightarrow\\quad \\mathcal R \\ge 1, \\qquad\\text{and}\\qquad \\mathcal R = 1 + \\frac{\\lambda}{d}"
+    },
+    {
+     "number": "1.8",
+     "latex": "J = \\big(1-e^{-X}\\big)\\,\\frac{pW\\,kM}{pW + kM}, \\qquad e^{-X} = \\frac{c_1}{c_0}"
+    },
+    {
+     "number": "1.9",
+     "latex": "\\frac{dM}{dt} = fJ - dM, \\qquad \\frac{dW}{dt} = (1-f)J - dW"
+    },
+    {
+     "number": "1.10",
+     "latex": "\\lambda = \\big(1-e^{-X}\\big)\\,\\frac{p\\,k\\,f(1-f)}{p(1-f) + k f} \\;-\\; d"
+    },
+    {
+     "number": "1.11",
+     "latex": "f^* = \\frac{\\sqrt p}{\\sqrt p + \\sqrt k}, \\qquad \\lambda^* = \\big(1-e^{-X}\\big)\\,\\frac{p\\,k}{(\\sqrt p + \\sqrt k)^2} - d"
+    },
+    {
+     "number": "1.12",
+     "latex": "F(z)\\cdot\\nabla V = \\lambda\\,V, \\qquad V(sz) = s\\,V(z)"
+    },
+    {
+     "number": "1.13",
+     "latex": "V \\propto M^{\\alpha}\\,W^{1-\\alpha}, \\qquad \\alpha = \\frac{p(1-f)}{p(1-f)+kf}"
+    },
+    {
+     "number": "1.14",
+     "latex": "\\lambda\\,G = \\dot W - D, \\qquad D \\ge 0"
+    },
+    {
+     "number": "1.15",
+     "latex": "\\frac{dn}{dt} = L\\,n, \\qquad L\\,n = \\lambda\\,n \\ \\text{ in steady growth}"
+    },
+    {
+     "number": "1.16",
+     "latex": "\\lambda\\,\\langle z\\rangle = \\langle F(z)\\rangle"
+    },
+    {
+     "number": "1.17",
+     "latex": "\\frac{\\Delta A}{A_0} = s - s^{2/3}"
+    }
+   ],
+   "figures": [
+    {
+     "number": "1.1",
+     "caption": "The least cell, with $p = 4$, $k = 1$, $d = 0.12$ in arbitrary units and a strong push. Left: growth rate for each list. Right: the share of machines in cells with the best list, from seven starting compositions. A trace of the scarcer part is enough. Without any, the cell stays dead.",
+     "file": "figures/least-cell.png"
+    },
+    {
+     "number": "1.2",
+     "caption": "A cell whose area and volume have both grown by the factor $s$. Left: outlines with exactly that area and volume, drawn as two equal spheres that overlap. This is one family of shapes among many, chosen because it begins as one sphere and ends as two. Right: the area made, and the area that a sphere of the new volume would need.",
+     "file": "figures/why-cells-divide.png"
+    }
+   ],
+   "tables": [
+    {
+     "number": "1.1",
+     "caption": "One cell and many cells.",
+     "markdown": "|  | One cell | Many cells |\n| --- | --- | --- |\n| Equation | $K(z)\\,z = \\lambda z$ | $L n = \\lambda n$ |\n| The unknown | How much of each part | How many cells in each state |\n| Reason for its form | Twice the cell does twice as much | Twice as many cells do twice as much |\n| Linear? | No. $K$ depends on $z$ | Yes. $L$ is fixed by bath and list |\n| Exact? | When numbers of molecules are large | Always, in a held, dilute bath |\n| Right eigenvector | The composition | The mix of cell states |\n| Left eigenvector | The worth $\\nabla V$ of each part | The prospects $v$ of each state |"
+    },
+    {
+     "number": "1.2",
+     "caption": "The questions of this book, put to the growing state.",
+     "markdown": "| Question | Answer |\n| --- | --- |\n| What grows? | Everything on the list, in proportion, at the rate $\\lambda$ |\n| What dissipates? | Building, and the replacement of what falls apart, even at $\\lambda = 0$ |\n| What decays? | Every part. A list is closed when $\\mathcal{R} \\ge 1$ |\n| What crosses the boundary? | Food, in proportion to the membrane the cell has made |\n| What could kill it? | Loss of any part that can’t be made without itself |\n| What is inherited? | The list, and some of every such part |"
+    }
+   ],
+   "statements": [
+    "A cell is a state of matter that growth returns to itself, enlarged.",
+    "The growing cell is an eigenstate, and its growth rate is the eigenvalue.",
+    "For any parts list in any bath, there is at least one composition that the cell would keep.",
+    "To say that a list of parts is closed is to say that it has a growing state with every part in it.",
+    "On average, the parts of a living thing make at least one replacement each before they fall apart.",
+    "Nothing is stored, nothing changes, and the food is spent all the same.",
+    "$L$ is the many-body problem, and $K$ is its mean field.",
+    "Growth in fixed proportions makes the membrane of the next cell, and division is the shape in which the proportions fit again.",
+    "the cell is the state, bounded by a membrane that it keeps up, in which every part on the list is replaced at least as fast as it is lost."
+   ],
+   "problems": [
+    {
+     "number": "1.1",
+     "title": "Alone together",
+     "text": "Two parts each make only themselves, at rates $k_{1} > k_{2}$, and are lost at the same rate. Find all solutions of (1.4) and show that none has both parts. Now let a common machine build both in fixed shares. What has changed?"
+    },
+    {
+     "number": "1.2",
+     "title": "A longer chain",
+     "text": "Building requires $n$ parts in series, so that $1/J$ is the sum of $1/(k_{i}z_{i})$. Show that the best list has shares proportional to $1/\\sqrt{k_{i}}$, and that then $\\lambda^{*} + d = (\\Sigma 1/\\sqrt{k_{i}})^{-2}$. What does each further part cost?"
+    },
+    {
+     "number": "1.3",
+     "title": "Membrane from the bath",
+     "text": "Let the membrane take up its own material from the bath at the rate $q$ per unit of membrane, and let machines build only machines. Show that the cell has a growing state with both parts only if $q < k$, and find its composition. What becomes of the shape when $q > k$?"
+    },
+    {
+     "number": "1.4",
+     "title": "The crystal",
+     "text": "A crystal grows at a rate proportional to its surface. Show that it has no growing state in the sense of (1.4). In what sense does it still make more of itself?"
+    },
+    {
+     "number": "1.5",
+     "title": "Two tables",
+     "text": "In the least cell one may also write $F = K'z$, with $K'$ the table $M_{ij}$ of who makes what, less the losses. Show that $K'$ and $K$ have the same right eigenvector in the growing state, and that in general only $K$ has $\\nabla V$ for its left one."
+    }
+   ],
+   "sources": [
+    {
+     "cited_as": "Lin, Kussell, Young and Jacobs-Wagner",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7668091"
+    },
+    {
+     "cited_as": "here",
+     "url": "https://arxiv.org/html/2510.05675v2"
+    },
+    {
+     "cited_as": "a rule-of-thumb estimate",
+     "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=107063"
+    },
+    {
+     "cited_as": "this entry",
+     "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=109924"
+    }
+   ],
+   "file": "text/01-growing-state.md"
+  },
+  {
+   "number": 2,
+   "title": "Methods",
+   "sections": [
+    {
+     "number": "2.1",
+     "title": "States and events"
+    },
+    {
+     "number": "2.2",
+     "title": "What thermodynamics says about rates"
+    },
+    {
+     "number": "2.3",
+     "title": "Cells that multiply"
+    },
+    {
+     "number": "2.4",
+     "title": "What is dissipated, and what is seen of it"
+    },
+    {
+     "number": "2.5",
+     "title": "Fast and slow"
+    },
+    {
+     "number": "2.6",
+     "title": "The mean field"
+    },
+    {
+     "number": "2.7",
+     "title": "Where counts can’t be avoided"
+    },
+    {
+     "number": "2.8",
+     "title": "Distance"
+    },
+    {
+     "number": "2.9",
+     "title": "Crowding"
+    },
+    {
+     "number": "2.10",
+     "title": "Choosing"
+    },
+    {
+     "number": "2.11",
+     "title": "The chapter’s answers"
+    }
+   ],
+   "equations": [
+    {
+     "number": "2.1",
+     "latex": "\\text{rate} = k\\,\\frac{n_A\\,n_B}{V}"
+    },
+    {
+     "number": "2.2",
+     "latex": "\\frac{L_{yx}}{L_{xy}} = e^{\\sigma_{yx}}, \\qquad \\sigma_{yx} = w_{yx} - (G_y - G_x)"
+    },
+    {
+     "number": "2.3",
+     "latex": "G(n) = \\sum_i \\Big[\\, n_i\\,\\mu_i^\\circ + \\ln n_i! - n_i \\ln\\frac{V}{v_0} \\Big]"
+    },
+    {
+     "number": "2.4",
+     "latex": "\\prod_{\\text{cycle}} \\frac{L_{yx}}{L_{xy}} = e^{A}, \\qquad A = \\sum_{\\text{cycle}} w_{yx}"
+    },
+    {
+     "number": "2.5",
+     "latex": "\\frac{dn}{dt} = L\\,n, \\qquad \\sum_y L_{yx} = b_x - \\delta_x"
+    },
+    {
+     "number": "2.6",
+     "latex": "D = \\sum_{\\text{events}} (a-b)\\,\\ln\\frac{a}{b} \\;\\ge\\; 0"
+    },
+    {
+     "number": "2.7",
+     "latex": "\\Big(\\sum_i a_i-\\sum_i b_i\\Big)\\ln\\frac{\\sum_i a_i}{\\sum_i b_i} \\;\\le\\; \\sum_i (a_i-b_i)\\ln\\frac{a_i}{b_i}"
+    },
+    {
+     "number": "2.8",
+     "latex": "\\bar k = \\sum_u \\pi(u)\\,k(u)"
+    },
+    {
+     "number": "2.9",
+     "latex": "\\frac{2\\tau}{n\\,T}"
+    },
+    {
+     "number": "2.10",
+     "latex": "\\lambda\\,\\langle z\\rangle = \\langle F(z)\\rangle"
+    },
+    {
+     "number": "2.11",
+     "latex": "\\lambda \\;\\le\\; \\lambda_K"
+    },
+    {
+     "number": "2.12",
+     "latex": "\\big\\langle (M - f s)^2 \\big\\rangle = f(1-f)\\,s"
+    },
+    {
+     "number": "2.13",
+     "latex": "\\lambda = \\lambda_K + \\frac{f(1-f)\\,j''(f)}{2\\,\\langle s\\rangle} + \\dots"
+    },
+    {
+     "number": "2.14",
+     "latex": "\\lambda\\,T = \\ln\\big[\\,2\\,(1-2^{-N})\\,\\big]"
+    },
+    {
+     "number": "2.15",
+     "latex": "\\ell = \\sqrt{D_A\\,\\tau}"
+    },
+    {
+     "number": "2.16",
+     "latex": "k \\;\\le\\; 4\\pi\\,(D_A + D_B)\\,r"
+    },
+    {
+     "number": "2.17",
+     "latex": "\\ln\\gamma = \\frac{8\\varphi - 9\\varphi^2 + 3\\varphi^3}{(1-\\varphi)^3}"
+    }
+   ],
+   "figures": [
+    {
+     "number": "2.1",
+     "caption": "The least cell, counted. Left: growth rate against the mean number of parts, for $p = k = 1$, $f = \\tfrac12$, $d = 0.05$. Right: the prospects of a cell with 60 parts, by its number of machines, for $p = 4$, $k = 1$, $f = \\tfrac12$. The curve is equation (1.13).",
+     "file": "figures/counted-cell.png"
+    }
+   ],
+   "tables": [
+    {
+     "number": "2.1",
+     "caption": "How to choose a description.",
+     "markdown": "| Compare | If large | If small |\n| --- | --- | --- |\n| Time of interest against turnover time of a variable | Remove the variable by (2.8) | Keep it in the state |\n| Molecules that pass during that time, $nT/\\tau$ | Use its amount | Count events |\n| Copies at division of a part that can’t be remade | Treat as dealt evenly | Count, and ask how it is handed on |\n| Distance $\\ell$ against the size of the cell | Use one value for the cell | Use a map |\n| Time to cross between stable states against time of interest | Treat them as separate kinds | Use the master equation |\n| Change of $\\varphi$ during the process | Use the true $G$ | Absorb $\\gamma$ into the constants |"
+    },
+    {
+     "number": "2.2",
+     "caption": "The questions, put in the language of states and events.",
+     "markdown": "| Question | How it is put in this language |\n| --- | --- |\n| What grows? | The leading eigenvector of $L$ |\n| What dissipates? | Every event, by (2.2). A simplified description shows only part, by (2.7) |\n| What decays? | Any part, by events whose reverse is rare but not absent |\n| What crosses the boundary? | Events with $w \\ne 0$. They are the only place where the bath enters |\n| What could kill it? | Chance, when a needed part is present in few copies, (2.14) |\n| What is inherited? | The state, dealt between two daughters by the columns of $L$ |"
+    }
+   ],
+   "statements": [
+    "They are one description, taken with more or less detail, and the detail to keep is fixed by times, numbers and distances.",
+    "Each event is more frequent than its reverse by the exponential of what it dissipates.",
+    "Probability is the special case of number in which nothing multiplies.",
+    "What is left out of a description goes on dissipating unseen.",
+    "What makes a quantity definite is not how many molecules are present but how many come and go while it is being read.",
+    "The mean field is exact in size. It errs only through differences of composition.",
+    "It can’t be left to chance, and it is the one part that a cell must hand over by a mechanism.",
+    "The mean field is at its weakest in the membrane.",
+    "In steady growth crowding is constant, and is absorbed into the constants."
+   ],
+   "problems": [
+    {
+     "number": "2.1",
+     "title": "A line that dies",
+     "text": "Cells divide at the rate $b$ and die at the rate $\\delta < b$, whatever their state. Show that a single cell founds a lasting line with probability $1 - \\delta/b$. What does (2.5) give for the mean number of its descendants, and how large are the lines that do last?"
+    },
+    {
+     "number": "2.2",
+     "title": "Mass action from entropy",
+     "text": "Derive the factors of $n$ in the forward and reverse rates of $A + B \\rightleftharpoons C$ from (2.2) and (2.3). Which factor is $n + 1$, and why?"
+    },
+    {
+     "number": "2.3",
+     "title": "An invisible motor",
+     "text": "Three states in a ring are driven round by $A$ units of $kT$ per turn. Two of them look alike. Show that the steady state of the merged system has no net flow and appears to dissipate nothing."
+    },
+    {
+     "number": "2.4",
+     "title": "A binomial cell",
+     "text": "Show that if parts are added by drawing machines with probability $f$, lost at random and dealt at random, a composition that is binomial at birth stays binomial. Where was it assumed that building does not depend on composition? Why does this not matter in (2.13) to the order given?"
+    },
+    {
+     "number": "2.5",
+     "title": "Pairs",
+     "text": "Two copies of a chromosome are joined and pulled apart, but the pulling fails with probability $q$, and then both go to one daughter. Find $\\lambda T$. Compare $q = \\tfrac12$ with (2.14)."
+    }
+   ],
+   "sources": [
+    {
+     "cited_as": "Rao and Esposito",
+     "url": "https://arxiv.org/pdf/1807.09242"
+    },
+    {
+     "cited_as": "Esposito",
+     "url": "https://arxiv.org/pdf/1112.5410"
+    },
+    {
+     "cited_as": "Lin and co-workers",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7668091"
+    },
+    {
+     "cited_as": "here",
+     "url": "https://arxiv.org/pdf/2609.30970"
+    },
+    {
+     "cited_as": "Huh and Paulsson",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3208402"
+    },
+    {
+     "cited_as": "At least a tenth of the kinds of protein in *E. coli*",
+     "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=114115"
+    },
+    {
+     "cited_as": "2 to 4 million per cubic micrometre",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3910158/"
+    },
+    {
+     "cited_as": "34 to 44%",
+     "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=105814"
+    }
+   ],
+   "file": "text/02-methods.md"
+  },
+  {
+   "number": 3,
+   "title": "Time-translation invariance and entropy production in replication",
+   "sections": [
+    {
+     "number": "3.1",
+     "title": "The symmetry of steady growth"
+    },
+    {
+     "number": "3.2",
+     "title": "Histories and their reverses"
+    },
+    {
+     "number": "3.3",
+     "title": "The symmetry of the growth rate"
+    },
+    {
+     "number": "3.4",
+     "title": "Division turns scale into number"
+    },
+    {
+     "number": "3.5",
+     "title": "The dividing step"
+    },
+    {
+     "number": "3.6",
+     "title": "Where the membrane enters"
+    },
+    {
+     "number": "3.7",
+     "title": "Magnitudes"
+    }
+   ],
+   "equations": [
+    {
+     "number": "3.1",
+     "latex": "\\frac{dn}{dt} = L\\,n"
+    },
+    {
+     "number": "3.2",
+     "latex": "n(t+\\tau) = e^{\\lambda\\tau}\\, n(t)"
+    },
+    {
+     "number": "3.3",
+     "latex": "\\frac{L_{yx}}{L_{xy}} = e^{\\sigma_{yx}}"
+    },
+    {
+     "number": "3.4",
+     "latex": "\\sigma = G_x - G_y - \\mu_z, \\qquad \\mu_z = G_z + \\ln(c_z v_0)"
+    },
+    {
+     "number": "3.5",
+     "latex": "N[\\gamma] = e^{\\sum_i L_{x_i x_i}\\tau_i}\\,\\prod_i L_{x_{i+1}x_i}"
+    },
+    {
+     "number": "3.6",
+     "latex": "\\frac{N[\\gamma]}{N[\\tilde\\gamma]} = e^{\\sigma[\\gamma]}"
+    },
+    {
+     "number": "3.7",
+     "latex": "L_{yx}(\\chi) = L_{yx}\\,e^{-\\chi\\sigma_{yx}}"
+    },
+    {
+     "number": "3.8",
+     "latex": "\\Lambda(\\chi) = \\Lambda(1-\\chi)"
+    },
+    {
+     "number": "3.9",
+     "latex": "\\sum_{\\text{descendants}} e^{-\\sigma} \\;\\sim\\; e^{\\lambda t}"
+    },
+    {
+     "number": "3.10",
+     "latex": "\\dot\\sigma = -\\Lambda'(0) \\;\\ge\\; 0"
+    },
+    {
+     "number": "3.11",
+     "latex": "\\sigma = W - K\\mu + (\\text{bounded})"
+    },
+    {
+     "number": "3.12",
+     "latex": "\\langle W\\rangle \\;\\ge\\; \\mu\\,\\langle K\\rangle"
+    },
+    {
+     "number": "3.13",
+     "latex": "\\langle \\sigma_{\\text{div}}\\rangle \\;\\ge\\; \\ln\\frac{\\text{rate of dividing}}{\\text{rate of fusing back}}"
+    },
+    {
+     "number": "3.14",
+     "latex": "\\Delta G = 4\\pi(2\\kappa + \\bar\\kappa)"
+    }
+   ],
+   "figures": [
+    {
+     "number": "3.1",
+     "caption": "$\\Lambda(\\chi)$ for the simplest dividing cell, which dissipates 2, 4 or $6\\,kT$ per division. Dots mark the growth rate $\\lambda$, at $\\chi = 0$ and again at $\\chi = 1$.",
+     "file": "figures/growth-symmetry.png"
+    }
+   ],
+   "tables": [
+    {
+     "number": "3.1",
+     "caption": "The push of one elementary charge on the next, for spheres of different radius.",
+     "markdown": "| Radius | $e^{2}/C$ |\n| --- | --- |\n| 5 nm | $2.0\\,kT$ |\n| 10 nm | $0.50\\,kT$ |\n| 50 nm | $0.020\\,kT$ |\n| 1 µm | $0.00005\\,kT$ |"
+    }
+   ],
+   "statements": [
+    "a shift in time is the same as a change of scale.",
+    "The fluctuation theorem holds for expected numbers of descendants, exactly as it does for probabilities.",
+    "Each tenfold dilution raises the least dissipation per division by $2.3\\,kT$."
+   ],
+   "problems": [
+    {
+     "number": "3.1",
+     "title": "A lump that never divides",
+     "text": "Matter made of $M$ parts gains one at rate $kM$, and a lump of $M + 1$ parts loses one at rate $kMe^{-x}$. Show that the probability of going from $M$ to $M'$ in time $t$, divided by that of going from $M'$ to $M$, is $e^{x(M' - M)}$. Then argue that gains and losses of equal size, both starting from $M$, do not have this ratio, and that what they give instead changes with time."
+    },
+    {
+     "number": "3.2",
+     "title": "A pump with no fuel",
+     "text": "A pump and a leak move ions across a membrane of capacitance $C$. Suppose each crossing feels only the voltage before it, and the pump and leak have their barriers at fractions $\\alpha_{1}$ and $\\alpha_{2}$ of the way across. Show that with no fuel at all the pump feels a false push of $(\\alpha_{1} - \\alpha_{2})e^{2}/C$. At what radius does it fall below $0.01\\,kT$ when $\\alpha_{1} - \\alpha_{2} = \\tfrac12$?"
+    },
+    {
+     "number": "3.3",
+     "title": "Dilution",
+     "text": "A culture is diluted a millionfold. By how much does the least dissipation of the dividing step rise? Compare it with the topological term in equation (3.14)."
+    }
+   ],
+   "sources": [
+    {
+     "cited_as": "Rao and Esposito",
+     "url": "https://arxiv.org/pdf/1807.09242"
+    },
+    {
+     "cited_as": "Genthon and Lacoste",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7367869"
+    },
+    {
+     "cited_as": "England",
+     "url": "https://www.englandlab.com/uploads/7/8/0/3/7803054/2013jcpsrep.pdf"
+    },
+    {
+     "cited_as": "Kolchinsky",
+     "url": "https://arxiv.org/html/2404.01130v3"
+    },
+    {
+     "cited_as": "Sughiyama and co-workers",
+     "url": "https://arxiv.org/html/2201.09417"
+    },
+    {
+     "cited_as": "the second law sets a maximum yield of biomass from food",
+     "url": "https://infoscience.epfl.ch/record/172092/files/jnetdy.2010.024.pdf?version=1"
+    },
+    {
+     "cited_as": "Freitas, Delvenne and Esposito",
+     "url": "https://arxiv.org/pdf/2008.10578"
+    },
+    {
+     "cited_as": "this simulation study",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3309410"
+    },
+    {
+     "cited_as": "measured yield",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1392909"
+    },
+    {
+     "cited_as": "a published formation energy",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6587057"
+    }
+   ],
+   "file": "text/03-time-translation.md"
+  },
+  {
+   "number": 4,
+   "title": "Flows",
+   "sections": [
+    {
+     "number": "4.1",
+     "title": "Growth is a sink"
+    },
+    {
+     "number": "4.2",
+     "title": "The expanding medium"
+    },
+    {
+     "number": "4.3",
+     "title": "Source and sink"
+    },
+    {
+     "number": "4.4",
+     "title": "What the network dissipates"
+    },
+    {
+     "number": "4.5",
+     "title": "Charge"
+    },
+    {
+     "number": "4.6",
+     "title": "pH"
+    },
+    {
+     "number": "4.7",
+     "title": "Distance"
+    },
+    {
+     "number": "4.8",
+     "title": "The chapter’s answers"
+    }
+   ],
+   "equations": [
+    {
+     "number": "4.1",
+     "latex": "I_X = \\lambda\\,X"
+    },
+    {
+     "number": "4.2",
+     "latex": "\\langle I_X\\rangle = \\lambda\\,\\langle X\\rangle + \\langle \\delta\\,X\\rangle"
+    },
+    {
+     "number": "4.3",
+     "latex": "\\lambda\\,z = \\sum_r S_r\\,f_r"
+    },
+    {
+     "number": "4.4",
+     "latex": "\\frac{\\partial c}{\\partial t} + u\\cdot\\nabla c = D_c\\nabla^2 c + h - \\lambda c, \\qquad \\nabla\\cdot u = \\lambda"
+    },
+    {
+     "number": "4.5",
+     "latex": "\\int_0^\\infty 2dD_c\\,e^{-2Ht}\\,dt = \\frac{dD_c}{H}"
+    },
+    {
+     "number": "4.6",
+     "latex": "\\sum_\\alpha E_{e\\alpha}\\,I_\\alpha = \\lambda\\,Z_e, \\qquad e = 1,\\dots,C"
+    },
+    {
+     "number": "4.7",
+     "latex": "D = \\lambda\\,A_{\\mathrm{grow}} + \\sum_{k=1}^{N-C} I_k\\,A_k"
+    },
+    {
+     "number": "4.8",
+     "latex": "I_{\\mathrm{glc}} = \\frac{\\lambda}{Y} + m, \\qquad Y \\approx 76\\ \\mathrm{g/mol}, \\qquad m \\approx 0.37\\ \\mathrm{mmol\\ g^{-1}\\,h^{-1}}"
+    },
+    {
+     "number": "4.9",
+     "latex": "\\sum_i q_i\\,I_i = \\lambda\\,Q"
+    },
+    {
+     "number": "4.10",
+     "latex": "\\sum_i q_i\\,I_i = 0"
+    },
+    {
+     "number": "4.11",
+     "latex": "I_{\\mathrm{H}} = -\\sum_{i\\neq \\mathrm{H}} q_i\\,I_i"
+    },
+    {
+     "number": "4.12",
+     "latex": "\\beta V\\,\\frac{d\\,\\mathrm{pH}}{dt} = -J, \\qquad C_m A\\,\\frac{d\\,\\Delta\\varphi}{dt} = e\\,J"
+    },
+    {
+     "number": "4.13",
+     "latex": "\\frac{\\Delta c}{c} = \\frac{R^2}{6D_c\\tau}"
+    },
+    {
+     "number": "4.14",
+     "latex": "\\frac{c}{c_\\infty} \\;\\le\\; \\frac{3D_c}{\\lambda R^2}"
+    }
+   ],
+   "figures": [
+    {
+     "number": "4.1",
+     "caption": "Dissipation of two model cells as the supply of building material is lowered until growth stops. The lower cell takes in one form of matter and gives nothing back. The upper one also turns a food into a waste. Rates and units are invented.",
+     "file": "figures/source-and-sink.png"
+    }
+   ],
+   "tables": [
+    {
+     "number": "4.1",
+     "caption": "How long the flows take to change what they flow into.",
+     "markdown": "| Quantity | Capacity behind it | Time to change |\n| --- | --- | --- |\n| Membrane potential | $3 \\times 10^{4}$ charges for 100 mV | 3 milliseconds |\n| pH | $3 \\times 10^{7}$ protons for one unit | 3 seconds |\n| Contents | the whole cell | 1 hour, by growth |"
+    },
+    {
+     "number": "4.2",
+     "caption": "The questions, put to the flows.",
+     "markdown": "| Question | Answer from the flows |\n| --- | --- |\n| What grows? | Every conserved quantity, at the rate $\\lambda$, by its net inflow |\n| What dissipates? | Growth, and $N - C$ through-flows, equation (4.7) |\n| What decays? | The parts, which is why the flow through a cell at rest cannot be zero |\n| What crosses the boundary? | At least one form for each conserved quantity, and one more if the cell is to rest |\n| What could kill it? | Loss of the sink, which starves a cell as surely as loss of the source. Loss of any one conserved inflow. Growth beyond (4.14) |\n| What is inherited? | Contents, in proportion. A flow is not inherited; it has to be kept up |"
+    }
+   ],
+   "statements": [
+    "A growing thing is made of its net inflows, in proportion.",
+    "Growing matter has a horizon, and what lies well beyond it is never mixed in.",
+    "A state at rest is out of equilibrium only if something enters in one form and leaves in another. A growing state needs no outlet, because it is its own sink.",
+    "Waste is the price of standing still, not of growth.",
+    "All the dissipation of a growing cell, whatever its inner complexity, is read from the growth rate and $N - C$ flows.",
+    "The first turns its medium acid and the second alkaline, whatever kind of cell it is and whatever the pathway.",
+    "a cell cannot change its pH by moving protons. It must move another ion as well.",
+    "The interior is well mixed when a substance diffuses across it many times during its stay."
+   ],
+   "problems": [
+    {
+     "number": "4.1",
+     "title": "Young matter",
+     "text": "Derive the distribution of ages in Section 4.1. A quantity also leaks out, each unit with probability $k$ per unit time. Show that its mean age is $1/(\\lambda + k)$, and that its inflow measured by a label exceeds its net inflow by the factor $1 + k/\\lambda$."
+    },
+    {
+     "number": "4.2",
+     "title": "One food",
+     "text": "A bath offers carbon and nitrogen only as glycine, which has two carbon atoms and one nitrogen, and the cell gives nothing back. Which compositions can grow? Show that a cell with any other composition must excrete, even if it never rests."
+    },
+    {
+     "number": "4.3",
+     "title": "Mixed nitrogen",
+     "text": "Neglect every ion but ammonium, nitrate and the proton. What fraction of the nitrogen should be given as ammonium for a culture to keep its pH? In which direction does the uptake of phosphate shift the answer?"
+    },
+    {
+     "number": "4.4",
+     "title": "Protons alone",
+     "text": "Show that protons moved without any other ion change the pH of a sphere by at most $3C_{m}\\Delta\\varphi/(\\beta FR)$, where $F$ is the charge of a mole of protons. With $\\beta = 50$ mM per unit and $\\Delta\\varphi = 100$ mV, find the radius at which this reaches one unit, and comment."
+    },
+    {
+     "number": "4.5",
+     "title": "Losing the sink",
+     "text": "In (4.7), let the bath fill with waste until $A_{k} = 0$ for every through-flow. Show that growth is still possible, but rest away from equilibrium is not."
+    }
+   ],
+   "sources": [
+    {
+     "cited_as": "Polettini and Esposito",
+     "url": "https://arxiv.org/pdf/1404.1181"
+    },
+    {
+     "cited_as": "this paper",
+     "url": "https://arxiv.org/pdf/2310.08336"
+    },
+    {
+     "cited_as": "Yuste, Abad and Escudero",
+     "url": "https://arxiv.org/pdf/1604.03599"
+    },
+    {
+     "cited_as": "Coquel and co-workers",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3636022"
+    },
+    {
+     "cited_as": "glucose-limited cultures of *E. coli*",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1392909"
+    },
+    {
+     "cited_as": "Wolf-Gladrow and co-workers",
+     "url": "https://www.soest.hawaii.edu/oceanography/faculty/zeebe_files/Publications/WolfGladrowMarChem07.pdf"
+    },
+    {
+     "cited_as": "here",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1152566"
+    },
+    {
+     "cited_as": "Bakker and Mangerich",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC216117"
+    },
+    {
+     "cited_as": "470 nmol per mg of protein per pH unit",
+     "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=107129"
+    }
+   ],
+   "file": "text/04-flows.md"
+  },
+  {
+   "number": 5,
+   "title": "The control of growth",
+   "sections": [
+    {
+     "number": "5.1",
+     "title": "The sum rule is a change of clock"
+    },
+    {
+     "number": "5.2",
+     "title": "Control is surplus in the ancestry"
+    },
+    {
+     "number": "5.3",
+     "title": "The classical theorems as limits"
+    },
+    {
+     "number": "5.4",
+     "title": "Changes of any size"
+    },
+    {
+     "number": "5.5",
+     "title": "The least effect of a large change"
+    },
+    {
+     "number": "5.6",
+     "title": "Where locality returns"
+    },
+    {
+     "number": "5.7",
+     "title": "Magnitudes"
+    }
+   ],
+   "equations": [
+    {
+     "number": "5.1",
+     "latex": "L\\,n = \\lambda\\,n, \\qquad v\\,L = \\lambda\\,v, \\qquad v\\cdot n = 1"
+    },
+    {
+     "number": "5.2",
+     "latex": "L = \\sum_r k_r\\,(B_r - D_r)"
+    },
+    {
+     "number": "5.3",
+     "latex": "\\lambda(s\\,k) = s\\,\\lambda(k)"
+    },
+    {
+     "number": "5.4",
+     "latex": "c_r \\equiv \\frac{\\partial\\lambda}{\\partial\\ln k_r} = k_r\\,v\\,(B_r - D_r)\\,n"
+    },
+    {
+     "number": "5.5",
+     "latex": "\\sum_r c_r = \\lambda"
+    },
+    {
+     "number": "5.6",
+     "latex": "J_r = k_r\\,v\\,B_r\\,n, \\qquad T_r = v\\,D_r\\,n, \\qquad c_r = J_r - k_r T_r"
+    },
+    {
+     "number": "5.7",
+     "latex": "\\lambda\\,z = \\sum_r S_r f_r(z), \\qquad c_r = (\\nabla V\\cdot S_r)\\,f_r, \\qquad \\nabla V\\cdot z = 1"
+    },
+    {
+     "number": "5.8",
+     "latex": "\\sum_r C_r\\,\\varepsilon^r_i = z_i\\,\\frac{\\partial V}{\\partial z_i}"
+    },
+    {
+     "number": "5.9",
+     "latex": "\\lambda = \\eta\\,j + O(\\eta^2)"
+    },
+    {
+     "number": "5.10",
+     "latex": "\\lambda' - \\lambda = \\frac{v\\,(L'-L)\\,n'}{v\\cdot n'}"
+    },
+    {
+     "number": "5.11",
+     "latex": "\\lambda' - \\lambda = \\sum_r \\big[f'_r(z') - f_r(z')\\big]\\; S_r\\cdot\\nabla\\ln V(z')"
+    },
+    {
+     "number": "5.12",
+     "latex": "\\lambda' \\;\\ge\\; J\\,\\prod_r\\Big(\\frac{k'_r}{k_r}\\Big)^{J_r/J} \\;-\\; \\sum_r k'_r\\,T_r"
+    },
+    {
+     "number": "5.13",
+     "latex": "\\lambda' - \\lambda = \\lim_{t\\to\\infty}\\frac{1}{t}\\,\\ln\\Big\\langle \\prod_r \\Big(\\frac{k'_r}{k_r}\\Big)^{N_r} e^{-(k'_r-k_r)A_r} \\Big\\rangle"
+    },
+    {
+     "number": "5.14",
+     "latex": "\\delta \\;\\ll\\; \\sqrt{\\frac{2\\ln 2}{N}}"
+    }
+   ],
+   "figures": [
+    {
+     "number": "5.1",
+     "caption": "The growth rate of a small cell when only its rate of dividing is changed. All three curves touch at the original cell. The control coefficient misses that dividing too readily slows growth. The bound uses only the ancestry of the original cell. This cell has about 29 events per generation.",
+     "file": "figures/large-change.png"
+    }
+   ],
+   "tables": [
+    {
+     "number": "5.1",
+     "caption": "Three meanings of locality.",
+     "markdown": "| Meaning | What becomes of it |\n| --- | --- |\n| Changes are small | Not needed. (5.10) to (5.13) hold for any size |\n| A part acts only on its own step, in proportion to its amount | Not needed. (5.10) holds for any $L'$, and (5.12) with the ratio $L'_{ji}/L_{ji}$ for each event |\n| Contents are well mixed | Not needed in (5.1) to (5.6), if positions are counted in the state |"
+    },
+    {
+     "number": "5.2",
+     "caption": "Magnitudes for the control of growth.",
+     "markdown": "| Quantity, *E. coli* | Size |\n| --- | --- |\n| ATP used to make a cell | about $10^{10}$ |\n| Change in ATP turnover for which (5.12) is useful | below about $10^{-5}$ |\n| Time for the ATP pool to turn over | about 0.3 s |\n| Departure from classical connectivity for ATP, $\\lambda\\tau$, at one division per hour | about $6 \\times 10^{-5}$ |"
+    }
+   ],
+   "statements": [
+    "The control of a step is the number of times it occurs in the ancestry of living cells, less the number of times it would occur there by chance.",
+    "A cell that stands still is controlled as much by its losses as by its making.",
+    "The right side is the fraction of the cell’s worth held in substance $i$.",
+    "The effect of a large change is the change in the rates, valued by the prospects of the old cell, in the population of the new one.",
+    "The response to every large change is already written in the histories of the cell before the change."
+   ],
+   "problems": [
+    {
+     "number": "5.1",
+     "title": "Two parts that make each other",
+     "text": "Part 1 makes part 2 at rate $a$, and part 2 makes part 1 at rate $b$, without loss. Count each event as adding the new part and taking nothing away. Show that $\\lambda = \\sqrt{ab}$, that each step has half the control, and that (5.12) is an equality for every change."
+    },
+    {
+     "number": "5.2",
+     "title": "A step to remove",
+     "text": "Show from (5.12) that abolishing a step that never occurs in the ancestry can’t slow growth. Why does the bound say nothing useful about abolishing one that does occur?"
+    },
+    {
+     "number": "5.3",
+     "title": "Le Chatelier",
+     "text": "Write (5.12) in its simpler form $\\lambda' - \\lambda \\ge \\Sigma[J_{r}\\,\\ln(k'_{r}/k_{r}) - (k'_{r} - k_{r})T_{r}]$, and again with the two cells exchanged. Add them. What does the result say about how $J$ and $T$ must respond when one rate is raised?"
+    },
+    {
+     "number": "5.4",
+     "title": "Resting cells",
+     "text": "A cell at $\\lambda = 0$ has one productive step and one loss. Show that a 1% gain in the first is cancelled by a 1% rise in the second, whatever the cell’s inner workings."
+    }
+   ],
+   "sources": [
+    {
+     "cited_as": "Liu",
+     "url": "https://ar5iv.labs.arxiv.org/html/2501.12519"
+    },
+    {
+     "cited_as": "Peletier, Westerhoff and Kholodenko",
+     "url": "https://arxiv.org/html/math/0211111"
+    },
+    {
+     "cited_as": "Small and Kacser",
+     "url": "https://scilit.com/publications/85e16420ae1f2a49b8483eab09889b57"
+    },
+    {
+     "cited_as": "Bagheri-Chaichian and co-workers",
+     "url": "https://arxiv.org/pdf/physics/0202026"
+    },
+    {
+     "cited_as": "Bao and Liang",
+     "url": "https://arxiv.org/html/2412.19602v5"
+    },
+    {
+     "cited_as": "Sughiyama and co-workers",
+     "url": "https://arxiv.org/pdf/1806.00213"
+    },
+    {
+     "cited_as": "Dourado and Lercher",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7060212"
+    },
+    {
+     "cited_as": "BioNumbers",
+     "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=100178"
+    },
+    {
+     "cited_as": "Deng and co-workers",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8130387"
+    }
+   ],
+   "file": "text/05-control-of-growth.md"
+  },
+  {
+   "number": 6,
+   "title": "The membrane",
+   "sections": [
+    {
+     "number": "6.1",
+     "title": "A boundary at rest"
+    },
+    {
+     "number": "6.2",
+     "title": "Two symmetries"
+    },
+    {
+     "number": "6.3",
+     "title": "Source outside, sink inside"
+    },
+    {
+     "number": "6.4",
+     "title": "Growth is an outflow"
+    },
+    {
+     "number": "6.5",
+     "title": "The inside is slow"
+    },
+    {
+     "number": "6.6",
+     "title": "The potential"
+    },
+    {
+     "number": "6.7",
+     "title": "The price of a difference"
+    },
+    {
+     "number": "6.8",
+     "title": "What the membrane answers"
+    },
+    {
+     "number": "6.9",
+     "title": "Magnitudes"
+    }
+   ],
+   "equations": [
+    {
+     "number": "6.1",
+     "latex": "\\ln c^{\\rm in}_i + q_i\\psi = \\ln c^{\\rm out}_i, \\qquad \\psi = \\frac{e(\\varphi_{\\rm in}-\\varphi_{\\rm out})}{kT}"
+    },
+    {
+     "number": "6.2",
+     "latex": "\\sinh\\psi = -\\frac{qX}{2c_0}"
+    },
+    {
+     "number": "6.3",
+     "latex": "X + 2c_0(\\cosh\\psi - 1) \\;>\\; 0"
+    },
+    {
+     "number": "6.4",
+     "latex": "J = \\mathcal L_{11}\\,\\Delta\\mu + \\mathcal L_{12}\\,A, \\qquad r = \\mathcal L_{12}\\,\\Delta\\mu + \\mathcal L_{22}\\,A"
+    },
+    {
+     "number": "6.5",
+     "latex": "\\lambda\\,(m + c) = s\\,\\big[P_f\\,(c_0 - c) - P_p\\,m\\big]"
+    },
+    {
+     "number": "6.6",
+     "latex": "\\frac{P_f}{P_p} \\;>\\; \\frac{m}{c_0}"
+    },
+    {
+     "number": "6.7",
+     "latex": "\\lambda \\;<\\; \\frac{s\\,P_f\\,c_0}{m}, \\qquad\\text{or for a sphere}\\qquad R \\;<\\; \\frac{3P_f\\,c_0}{\\lambda\\, m}"
+    },
+    {
+     "number": "6.8",
+     "latex": "\\frac{dc}{dt} = Ps\\,(c_0 - c) - \\lambda c, \\qquad c = \\frac{c_0}{1 + \\lambda/Ps}"
+    },
+    {
+     "number": "6.9",
+     "latex": "X = c_0\\,\\frac{\\lambda}{\\lambda + Ps}"
+    },
+    {
+     "number": "6.10",
+     "latex": "t = \\frac{\\xi^2 - 1}{2}\\left(\\frac{1}{\\lambda} + \\frac{1}{Ps}\\right)"
+    },
+    {
+     "number": "6.11",
+     "latex": "k = Ps + \\lambda"
+    },
+    {
+     "number": "6.12",
+     "latex": "\\frac{k\\tau}{1 + k\\tau}"
+    },
+    {
+     "number": "6.13",
+     "latex": "J = g(c_0) - g(c)"
+    },
+    {
+     "number": "6.14",
+     "latex": "g(c) = \\big\\langle g(c_0)\\big\\rangle"
+    },
+    {
+     "number": "6.15",
+     "latex": "\\frac{\\tau_{\\rm voltage}}{\\tau_{\\rm composition}} = \\frac{s\\,C\\,kT}{e^2 c}"
+    },
+    {
+     "number": "6.16",
+     "latex": "J_i = P_i\\, q_i\\psi\\;\\frac{c^{\\rm out}_i - c^{\\rm in}_i\\,e^{q_i\\psi}}{e^{q_i\\psi} - 1}"
+    },
+    {
+     "number": "6.17",
+     "latex": "\\psi = \\ln\\frac{\\sum_+ P_i\\,c^{\\rm out}_i + \\sum_- P_i\\,c^{\\rm in}_i}{\\sum_+ P_i\\,c^{\\rm in}_i + \\sum_- P_i\\,c^{\\rm out}_i}"
+    },
+    {
+     "number": "6.18",
+     "latex": "i = \\lambda\\, C\\,\\Delta\\varphi"
+    },
+    {
+     "number": "6.19",
+     "latex": "\\dot w = \\big[\\,Ps\\,(c - c_0) + \\lambda\\,c\\,\\big]\\,\\ln\\frac{c}{c_0}"
+    }
+   ],
+   "figures": [
+    {
+     "number": "6.1",
+     "caption": "Left: the contents of a bare growing cell, set by growth against leak. Charged contents bring other ions with them and are more dilute. Right: the mean level inside a resting cell whose bath swings by 90% about its mean. The membrane is symmetric and has no fuel. It acts only when the bath changes faster than the inside can follow.",
+     "file": "figures/membrane-means.png"
+    }
+   ],
+   "tables": [
+    {
+     "number": "6.1",
+     "caption": "The questions, put to the membrane.",
+     "markdown": "| Question | Answer in this chapter |\n| --- | --- |\n| What grows? | Volume and surface together. New volume dilutes everything, (6.8) |\n| What dissipates? | The leaks, in proportion to $P$, (6.19) |\n| What decays? | Every difference across the membrane, at the rate $Ps + \\lambda$, (6.11) |\n| What crosses? | Food in, waste out, and water always. The voltage weights every charged crossing, (6.16) |\n| What could kill it? | Too little selectivity, (6.6). For a bare cell, ceasing to grow, (6.10) |\n| What is inherited? | Half the membrane at each division, with its permeabilities, its voltage and the way its machines face |"
+    },
+    {
+     "number": "6.2",
+     "caption": "Permeability of bare lipid membranes, in absolute units and against the growth rate.",
+     "markdown": "| Substance, bare lipid membrane | $P$ (cm/s) | $Ps/\\lambda$ |\n| --- | --- | --- |\n| Water | $1.6 \\times 10^{-2}$ | $5 \\times 10^{6}$ |\n| Glycerol | $2 \\times 10^{-6}$ to $2 \\times 10^{-5}$ | $7 \\times 10^{2}$ to $7 \\times 10^{3}$ |\n| Glycine, serine, lysine | about $10^{-11}$ | $3 \\times 10^{-3}$ |\n| Sodium, potassium | $10^{-12}$ to $10^{-13}$ | $3 \\times 10^{-4}$ or less |"
+    }
+   ],
+   "statements": [
+    "A membrane makes two places out of one, so that a source and a sink can be kept apart.",
+    "A soft bag of contents in a bath whose solutes all cross has no equilibrium short of bursting.",
+    "To move something, a membrane must be both driven and lopsided, and either one alone gives nothing.",
+    "A membrane must be at least as selective as the cell is concentrated.",
+    "Growth acts as a pump that drives everything outwards at the rate $\\lambda$, whatever it is.",
+    "A bare cell that stops growing swells until it bursts.",
+    "The inside is a mean of the outside, and the membrane decides which mean.",
+    "It is that the inside changes more slowly than the outside.",
+    "Voltage is fast and composition is slow, however leaky or tight the membrane.",
+    "Leaks are dear to a slow cell and cheap to a fast one."
+   ],
+   "problems": [
+    {
+     "number": "6.1",
+     "title": "Waste",
+     "text": "Each unit of food used yields one unit of waste, which leaves with permeability $P_{w}$ into a bath that has none. Find the level of waste inside a growing cell. Show that if the reaction stops when waste reaches the level $c_{w}$, there is a largest rate of burning per unit volume, and that a smaller cell can burn faster."
+    },
+    {
+     "number": "6.2",
+     "title": "A brake outside",
+     "text": "Add to the bath of equation (6.9) a solute at concentration $b$ that can’t cross. Show that $X$ now tends to $b$ as growth stops, and that the cell survives if its membrane has room for the last swelling. Why can the same solute kill a cell with too few contents?"
+    },
+    {
+     "number": "6.3",
+     "title": "Tide",
+     "text": "The bath alternates quickly between $c_{h}$ for a fraction $f$ of the time and zero for the rest. The substance crosses $n$ at a time, so that $g$ is proportional to $c^{n}$. Show that the inside settles at $c_{h}f^{1/n}$. By what factor does it exceed the mean of the bath, and what is the free energy stored per particle relative to that mean?"
+    },
+    {
+     "number": "6.4",
+     "title": "Many small pumps",
+     "text": "Pumps are inserted facing in or out at random, $N$ in all. How does the net flow of a typical cell grow with $N$? What does this say about the need to control the direction of insertion?"
+    },
+    {
+     "number": "6.5",
+     "title": "Curvature",
+     "text": "The two faces of a membrane of thickness $d$, wrapped on a sphere of radius $R$, are not quite alike. Estimate the size of $\\mathcal{L}_{12}$ in (6.4) relative to $\\mathcal{L}_{11}$ and $\\mathcal{L}_{22}$ for a fuelled but otherwise symmetric membrane. For which cells might it matter?"
+    }
+   ],
+   "sources": [
+    {
+     "cited_as": "Blumenthal, Caplan and Kedem",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1368190"
+    },
+    {
+     "cited_as": "Kay and Blaustein",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6445581"
+    },
+    {
+     "cited_as": "Rollin and co-workers",
+     "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10266764/"
+    },
+    {
+     "cited_as": "Adar",
+     "url": "https://arxiv.org/html/2411.01536v2"
+    },
+    {
+     "cited_as": "sodium pump of red cells",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1184448"
+    },
+    {
+     "cited_as": "Frallicciardi and co-workers",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8956743"
+    },
+    {
+     "cited_as": "Chakrabarti and Deamer",
+     "url": "https://data.zhenzhi.com/details/1/999320097"
+    }
+   ],
+   "file": "text/06-membrane.md"
+  },
+  {
+   "number": 7,
+   "title": "Heredity and entropy production",
+   "sections": [
+    {
+     "number": "7.1",
+     "title": "The symmetry of copying"
+    },
+    {
+     "number": "7.2",
+     "title": "The theorem with many kinds"
+    },
+    {
+     "number": "7.3",
+     "title": "The least dissipation of heredity"
+    },
+    {
+     "number": "7.4",
+     "title": "Diversity costs, copying does not"
+    },
+    {
+     "number": "7.5",
+     "title": "What the food must supply"
+    },
+    {
+     "number": "7.6",
+     "title": "Accuracy is a separate price"
+    },
+    {
+     "number": "7.7",
+     "title": "Magnitudes"
+    }
+   ],
+   "equations": [
+    {
+     "number": "7.1",
+     "latex": "G_s = G \\quad \\text{for every list } s"
+    },
+    {
+     "number": "7.2",
+     "latex": "G = G_0 + n\\ln m"
+    },
+    {
+     "number": "7.3",
+     "latex": "\\mu_s = G + \\ln(c\\,v_0) + \\ln p_s"
+    },
+    {
+     "number": "7.4",
+     "latex": "\\sigma = W - \\sum_s K_s\\,\\mu_s + (\\text{bounded})"
+    },
+    {
+     "number": "7.5",
+     "latex": "\\frac{N[\\gamma]}{N[\\tilde\\gamma]} = \\exp\\Big( W - K\\mu + \\sum_{\\text{sisters}} \\ln\\frac{1}{p_s} \\Big)"
+    },
+    {
+     "number": "7.6",
+     "latex": "\\langle\\sigma\\rangle_s \\;\\ge\\; \\ln\\frac{a}{\\beta c} + \\sum_t q(t|s)\\ln\\frac{q(t|s)}{p_t}"
+    },
+    {
+     "number": "7.7",
+     "latex": "\\langle\\sigma\\rangle \\;\\ge\\; \\ln\\frac{a}{\\beta c} + I(s;t)"
+    },
+    {
+     "number": "7.8",
+     "latex": "I(s;t) \\;\\le\\; \\langle\\sigma\\rangle"
+    },
+    {
+     "number": "7.9",
+     "latex": "0 \\;\\le\\; I(s;t) \\;\\le\\; H(p) = -\\sum_s p_s \\ln p_s"
+    },
+    {
+     "number": "7.10",
+     "latex": "I(s;t) \\;\\le\\; \\ln N"
+    },
+    {
+     "number": "7.11",
+     "latex": "\\langle w\\rangle \\;\\ge\\; G_0 + \\ln\\frac{a v_0}{\\beta} + \\big[\\,n\\ln m - H(t|s)\\,\\big]"
+    },
+    {
+     "number": "7.12",
+     "latex": "n\\ln m - H(t|s) \\;=\\; \\underbrace{\\big[\\,n\\ln m - H(t)\\,\\big]}_{\\text{stored in the population}} \\;+\\; \\underbrace{I(s;t)}_{\\text{dissipated by scattering}}"
+    },
+    {
+     "number": "7.13",
+     "latex": "H(t|s) = n\\,\\big[\\, -\\varepsilon\\ln\\varepsilon - (1-\\varepsilon)\\ln(1-\\varepsilon) + \\varepsilon\\ln(m-1) \\,\\big]"
+    }
+   ],
+   "figures": [
+    {
+     "number": "7.1",
+     "caption": "The growth rate $\\Lambda(\\chi)$ of descendants weighted by $e^{-\\chi\\sigma}$, for the same cell in three baths. Its list is carried by every cell in the bath, by one in 10, or by one in 1,000. Each curve is symmetric about $\\chi = \\tfrac12$. The growth rate $\\lambda$, marked by dots, hardly changes, but the dissipation per division, 4.9, 7.2 and $11.8\\,kT$, does.",
+     "file": "figures/heredity-symmetry.png"
+    }
+   ],
+   "tables": [
+    {
+     "number": "7.1",
+     "caption": "Where the cost of a rare list goes.",
+     "markdown": "| Bath | Stored | Dissipated |\n| --- | --- | --- |\n| One kind | $n\\,\\ln m$ | 0 |\n| $M$ kinds, equally common | $n\\,\\ln m - \\ln M$ | $\\ln M$ |\n| Every possible list, equally common | 0 | $n\\,\\ln m$ |"
+    },
+    {
+     "number": "7.2",
+     "caption": "Magnitudes for heredity, per division.",
+     "markdown": "| Quantity | Size |\n| --- | --- |\n| Total dissipation | about $10^{12}$ |\n| Least price of the list, $n\\,\\ln 4$ | $6.4 \\times 10^{6}$ |\n| Bending cost of closing a second membrane | about 280 |\n| Most that heredity need dissipate, on Earth | about 70 |\n| The same, in a culture of one kind | 0 |"
+    }
+   ],
+   "statements": [
+    "To run a division backwards, a cell must find a partner with a matching list.",
+    "A dilute line of cells can’t pass on more information than it dissipates.",
+    "However long the genome, heredity adds no more than about $70\\,kT$ to the least dissipation of a division."
+   ],
+   "problems": [
+    {
+     "number": "7.1",
+     "title": "Two kinds",
+     "text": "A bath holds 90% of kind $A$ and 10% of kind $B$. The two take the same food and divide at the same rate. Show that a line of $B$ dissipates $\\ln 9$ more per division than a line of $A$. What dilution of a bath of pure $A$ would have the same effect?"
+    },
+    {
+     "number": "7.2",
+     "title": "A mutant",
+     "text": "One new list appears in a culture of $10^{9}$ cells and in time replaces the old one. How large is the last term of (7.5) at its first division, and at the end?"
+    },
+    {
+     "number": "7.3",
+     "title": "Reaching the bound",
+     "text": "Let copying be free of errors, let every route take the same free energy from food, and let a finished pair divide much more slowly than it is undone. Show that (7.6) becomes an equality. Which step makes it an inequality when division is fast?"
+    },
+    {
+     "number": "7.4",
+     "title": "Sisters that stay",
+     "text": "Suppose sisters remain near each other, so that each meets the other a hundred times as often as chance would have it in a bath of $10^{6}$ equally common kinds. What is the heredity term of the least dissipation now?"
+    }
+   ],
+   "sources": [
+    {
+     "cited_as": "Polanyi",
+     "url": "https://inters.org/node/423"
+    },
+    {
+     "cited_as": "Ouldridge and ten Wolde",
+     "url": "https://arxiv.org/pdf/1609.05554"
+    },
+    {
+     "cited_as": "Andrieux and Gaspard",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2474480"
+    },
+    {
+     "cited_as": "Sartori and Pigolotti",
+     "url": "https://ar5iv.arxiv.org/html/1504.06407"
+    },
+    {
+     "cited_as": "Kobayashi and Sughiyama",
+     "url": "https://arxiv.org/pdf/1505.02201"
+    },
+    {
+     "cited_as": "this comparison of estimates",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7148134/table/T1"
+    }
+   ],
+   "file": "text/07-heredity.md"
+  },
+  {
+   "number": 8,
+   "title": "The rent on information",
+   "sections": [
+    {
+     "number": "8.1",
+     "title": "A line that nothing selects"
+    },
+    {
+     "number": "8.2",
+     "title": "The rent"
+    },
+    {
+     "number": "8.3",
+     "title": "Three bounds"
+    },
+    {
+     "number": "8.4",
+     "title": "The excess"
+    },
+    {
+     "number": "8.5",
+     "title": "The search potential"
+    },
+    {
+     "number": "8.6",
+     "title": "What the rent is not"
+    },
+    {
+     "number": "8.7",
+     "title": "The generation as a clock"
+    },
+    {
+     "number": "8.8",
+     "title": "The rent on a sequence"
+    },
+    {
+     "number": "8.9",
+     "title": "Magnitudes"
+    }
+   ],
+   "equations": [
+    {
+     "number": "8.1",
+     "latex": "\\frac{dn_s}{dt} = g_s n_s + \\sum_{t\\neq s}\\big(k_{st}\\,n_t - k_{ts}\\,n_s\\big)"
+    },
+    {
+     "number": "8.2",
+     "latex": "N[\\gamma] = N_0\\,p_0[\\gamma]\\,\\exp\\!\\int_0^T g\\,dt"
+    },
+    {
+     "number": "8.3",
+     "latex": "\\ln\\frac{p[\\gamma]}{p_0[\\gamma]} = \\int_0^T g\\,dt \\;-\\; \\ln\\frac{N_T}{N_0}"
+    },
+    {
+     "number": "8.4",
+     "latex": "\\lambda = \\langle g\\rangle_a - \\rho, \\qquad \\rho = \\lim_{T\\to\\infty}\\frac{1}{T}\\,D\\big(p\\,\\|\\,p_0\\big)\\;\\ge\\;0"
+    },
+    {
+     "number": "8.5",
+     "latex": "\\lambda = \\max_b\\,\\big(\\langle g\\rangle_b - \\rho[b]\\big)"
+    },
+    {
+     "number": "8.6",
+     "latex": "\\rho = \\tfrac12\\sum_{s\\neq t}\\Big(\\sqrt{a_s\\,k_{ts}}-\\sqrt{a_t\\,k_{st}}\\Big)^2"
+    },
+    {
+     "number": "8.7",
+     "latex": "0 \\;\\le\\; \\rho \\;\\le\\; g_{\\max}-\\lambda \\;\\le\\; u"
+    },
+    {
+     "number": "8.8",
+     "latex": "\\rho \\;\\le\\; \\langle g\\rangle_a - \\langle g\\rangle_q"
+    },
+    {
+     "number": "8.9",
+     "latex": "\\Delta > n\\,\\varepsilon"
+    },
+    {
+     "number": "8.10",
+     "latex": "X = \\int_0^T \\lambda(t)\\,dt \\;-\\; \\ln\\frac{N_T}{N_0}"
+    },
+    {
+     "number": "8.11",
+     "latex": "I_2 = \\ln\\sum_s \\frac{p_s^2}{q_s}"
+    },
+    {
+     "number": "8.12",
+     "latex": "X \\;\\ge\\; \\tfrac12\\,\\Delta I_2"
+    },
+    {
+     "number": "8.13",
+     "latex": "X = \\ln\\frac1f"
+    },
+    {
+     "number": "8.14",
+     "latex": "\\ln N_T = \\Phi - X, \\qquad \\Phi = \\ln N_0 + \\int_0^T\\big(\\langle g\\rangle_a - \\rho\\big)\\,dt"
+    },
+    {
+     "number": "8.15",
+     "latex": "\\Pr(\\text{survival}) \\;\\le\\; e^{\\,\\Phi - X}"
+    },
+    {
+     "number": "8.16",
+     "latex": "\\frac{p_{\\text{up}}}{p_{\\text{down}}} = \\frac{2^K}{N} = e^{K\\ln 2-\\lambda T}"
+    },
+    {
+     "number": "8.17",
+     "latex": "\\ln 2 - \\lambda\\langle\\tau\\rangle = r + r_\\tau + r_d"
+    },
+    {
+     "number": "8.18",
+     "latex": "r = \\ln 2 - \\lambda\\langle\\tau\\rangle, \\qquad \\rho = \\frac{r}{\\langle\\tau\\rangle}"
+    },
+    {
+     "number": "8.19",
+     "latex": "r \\;\\le\\; \\ln 2"
+    },
+    {
+     "number": "8.20",
+     "latex": "r = n_*\\ln\\frac{1}{1-\\varepsilon} \\;\\approx\\; n_*\\,\\varepsilon"
+    },
+    {
+     "number": "8.21",
+     "latex": "r \\;\\le\\; \\ln M - \\lambda\\langle\\tau\\rangle"
+    },
+    {
+     "number": "8.22",
+     "latex": "n_* \\;\\le\\; \\frac{\\ln M}{\\varepsilon}"
+    },
+    {
+     "number": "8.23",
+     "latex": "\\frac{r}{n_*\\ln m} \\;\\approx\\; \\frac{\\varepsilon}{\\ln m}"
+    },
+    {
+     "number": "8.24",
+     "latex": "r \\;\\approx\\; n\\,\\varepsilon\\,(1-\\nu)"
+    }
+   ],
+   "figures": [
+    {
+     "number": "8.1",
+     "caption": "A family of cells that divide and die at random, simulated. Every branching is a division, and a dot marks a death. Read from left to right, most lines are lost. Read from right to left, only the lines in red are met.",
+     "file": "figures/two-readings.png"
+    },
+    {
+     "number": "8.2",
+     "caption": "One good kind among 1,024. Left: the growth that information earns, and its rent, as errors become more frequent. The two meet where the error rate equals the advantage, and beyond it the information is lost. Right: the excess when selection is brought on gradually, with errors at 0.3 of the advantage.",
+     "file": "figures/rent-and-excess.png"
+    },
+    {
+     "number": "8.3",
+     "caption": "The most essential letters a sequence can keep, from (8.22), when each working sequence leaves two copies a turn and when it leaves a thousand. The points take every letter to be essential.",
+     "file": "figures/sequence-limit.png"
+    }
+   ],
+   "tables": [
+    {
+     "number": "8.1",
+     "caption": "The rent on three sequences.",
+     "markdown": "| Quantity | Copying RNA | Measles virus | *E. coli* |\n| --- | --- | --- | --- |\n| Letters | 45 | 15,900 | 4.6 million |\n| Chance of a wrong letter | 0.059 | $4.4 \\times 10^{-5}$ | $2.2 \\times 10^{-10}$ |\n| Greatest rent per turn, in nats | 2.7 | 0.70 | 0.001 |\n| Copies made for each that works | 15 | 2.0 | 1.001 |\n| Most essential letters with two copies a turn | 11 | 16,000 | $3 \\times 10^{9}$ |"
+    }
+   ],
+   "statements": [
+    "The information a surviving line must be given to stay as it is, per unit time, is exactly the growth rate it gives up.",
+    "The difference is the rent $\\rho$, and one nat of information costs one nat of growth.",
+    "The rent is the zero-point energy of a lineage.",
+    "No program of selection gains information for less than half a nat of growth per nat of $I_{2}$.",
+    "A population can’t expect to find what costs more than its search potential.",
+    "The rent is then the whole difference between reading a family tree up and reading it down.",
+    "A cell that divides in two can pay at most one bit of rent per generation.",
+    "The cycle makes rent possible. Errors and selection set its size.",
+    "The one bit of Section 8.7 has become a length: with two copies a turn, no more than $0.7/\\varepsilon$ essential letters can be kept.",
+    "The rent is charged to the line, not to the copy.",
+    "For a cell of today the rent is slight. For a sequence copied as poorly as the RNA, it decides whether a function can be kept at all."
+   ],
+   "problems": [
+    {
+     "number": "8.1",
+     "title": "A box",
+     "text": "Kinds lie along a line and errors act as diffusion with coefficient $D_{k}$. All kinds within a stretch of length $\\ell$ multiply at the same rate, and all others die at once. Show that the rent is $\\pi^{2}D_{k}/\\ell^{2}$. Why does it fall as more kinds will do?"
+    },
+    {
+     "number": "8.2",
+     "title": "Weak selection",
+     "text": "Let $g = g_{0} + \\eta h$ with $\\eta$ small. Show from (8.5) that the growth gained by selection is second order in $\\eta$, and that the information earns twice its rent."
+    },
+    {
+     "number": "8.3",
+     "title": "Seasons in reverse",
+     "text": "A population that nothing has selected lives through a series of seasons. Show that, if errors obey detailed balance, it would have grown by exactly the same factor had the seasons come in the opposite order."
+    },
+    {
+     "number": "8.4",
+     "title": "Unfinished copies",
+     "text": "Half of all copies are never finished. Count them first as births of a dead kind, then as births that did not happen. Show that $\\lambda$ is the same and that the rent differs by the rate at which they occur. What fixes the choice?"
+    },
+    {
+     "number": "8.5",
+     "title": "Errors that circulate",
+     "text": "Three kinds in a ring turn into one another in one direction only. The best kind moves slowly around the ring. Show that the excess of a cycle needn’t vanish, and that it is negative when the best kind moves with the errors."
+    },
+    {
+     "number": "8.6",
+     "title": "The old sequence",
+     "text": "Let a working sequence survive a turn with chance $S$ and leave $C$ new copies, each of which works with chance $f$. When can it be kept in cells that only hold their number, and when in cells that double every turn? Why does an old sequence that never falls apart not remove the limit on length?"
+    },
+    {
+     "number": "8.7",
+     "title": "One error allowed",
+     "text": "A sequence of $n$ letters from an alphabet of $m$ works if at most one letter is wrong. For small $\\varepsilon$, find the rent and the share of the living that carry an error. Check the numbers given in Section 8.8 for $n = 100$ and $m = 4$."
+    }
+   ],
+   "sources": [
+    {
+     "cited_as": "several splits are in use",
+     "url": "https://arxiv.org/pdf/2206.14599"
+    },
+    {
+     "cited_as": "Hermisson, Redner, Wagner and Baake",
+     "url": "https://arxiv.org/pdf/cond-mat/0202432"
+    },
+    {
+     "cited_as": "Baake and Georgii",
+     "url": "https://arxiv.org/pdf/q-bio/0611018"
+    },
+    {
+     "cited_as": "older",
+     "url": "https://arxiv.org/abs/cond-mat/0008123"
+    },
+    {
+     "cited_as": "Genthon and Lacoste",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7367869"
+    },
+    {
+     "cited_as": "Eigen’s",
+     "url": "https://doi.org/10.1007/BF00623322"
+    },
+    {
+     "cited_as": "van Nimwegen, Crutchfield and Huynen",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC22276"
+    },
+    {
+     "cited_as": "Sughiyama and Kobayashi",
+     "url": "https://ar5iv.arxiv.org/html/1509.06448"
+    },
+    {
+     "cited_as": "Kimura",
+     "url": "https://www.cambridge.org/core/journals/genetics-research/article/natural-selection-as-the-process-of-accumulating-genetic-information-in-adaptive-evolution/0E0FA00558C5878B18C16800F58A24E5"
+    },
+    {
+     "cited_as": "Hledik, Barton and Tkačik",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9457054"
+    },
+    {
+     "cited_as": "Mustonen and Lässig",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2840135"
+    },
+    {
+     "cited_as": "Lee and others",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3478608"
+    },
+    {
+     "cited_as": "Gianni and others",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7618777"
+    },
+    {
+     "cited_as": "this table",
+     "url": "https://www.uv.es/rasanve2/Viral_mutation_rates_snr.htm"
+    },
+    {
+     "cited_as": "Making the origin of life a solvable problem",
+     "url": "https://josephbrisendine.com/origin-of-life-solvable.html"
+    }
+   ],
+   "file": "text/08-rent-on-information.md"
+  },
+  {
+   "number": 9,
+   "title": "The cycle",
+   "sections": [
+    {
+     "number": "9.1",
+     "title": "What a machine returns to"
+    },
+    {
+     "number": "9.2",
+     "title": "A coin and a clock"
+    },
+    {
+     "number": "9.3",
+     "title": "The symmetry of the count"
+    },
+    {
+     "number": "9.4",
+     "title": "The rate of turning"
+    },
+    {
+     "number": "9.5",
+     "title": "A good clock must be paid for"
+    },
+    {
+     "number": "9.6",
+     "title": "Sharing out the push"
+    },
+    {
+     "number": "9.7",
+     "title": "What else a drive can buy"
+    },
+    {
+     "number": "9.8",
+     "title": "What a turn is worth"
+    },
+    {
+     "number": "9.9",
+     "title": "Where the return is not perfect"
+    },
+    {
+     "number": "9.10",
+     "title": "Cell and machine"
+    },
+    {
+     "number": "9.11",
+     "title": "Magnitudes"
+    }
+   ],
+   "equations": [
+    {
+     "number": "9.1",
+     "latex": "G(i,n) = G_i - n\\,A"
+    },
+    {
+     "number": "9.2",
+     "latex": "A = \\ln\\frac{\\Pi_+}{\\Pi_-}, \\qquad \\Pi_\\pm = \\prod_{i=1}^{N} k_i^{\\pm}"
+    },
+    {
+     "number": "9.3",
+     "latex": "\\frac{f_+(t)}{f_-(t)} = e^{A}"
+    },
+    {
+     "number": "9.4",
+     "latex": "p_\\pm = \\frac{e^{\\pm A/2}}{2\\cosh(A/2)}"
+    },
+    {
+     "number": "9.5",
+     "latex": "\\frac{P(n,t)}{P(-n,t)} = e^{\\,nA}"
+    },
+    {
+     "number": "9.6",
+     "latex": "Q(\\Lambda) = \\Pi_+e^{-\\chi A} + \\Pi_-e^{\\chi A} = 2\\sqrt{\\Pi_+\\Pi_-}\\,\\cosh\\!\\big[A(\\chi-\\tfrac12)\\big]"
+    },
+    {
+     "number": "9.7",
+     "latex": "\\Lambda(\\chi) = \\Lambda(1-\\chi), \\qquad \\Lambda(0) = 0"
+    },
+    {
+     "number": "9.8",
+     "latex": "J = \\frac{\\Pi_+ - \\Pi_-}{\\Sigma} = \\frac{\\tanh(A/2)}{\\tau}, \\qquad \\Sigma = Q'(0)"
+    },
+    {
+     "number": "9.9",
+     "latex": "J = \\frac{k_S\\,c_S/K_S \\;-\\; k_P\\,c_P/K_P}{1 + c_S/K_S + c_P/K_P}"
+    },
+    {
+     "number": "9.10",
+     "latex": "\\frac{k_S\\,K_P}{k_P\\,K_S} = K_{\\rm eq}"
+    },
+    {
+     "number": "9.11",
+     "latex": "J = k_S \\;\\times\\; \\frac{c_S/K_S}{1 + c_S/K_S + c_P/K_P} \\;\\times\\; \\big(1-e^{-A}\\big)"
+    },
+    {
+     "number": "9.12",
+     "latex": "F = \\coth\\frac A2 - (1-c^2)\\tanh\\frac A2"
+    },
+    {
+     "number": "9.13",
+     "latex": "F \\;\\ge\\; \\frac1N\\coth\\frac{A}{2N} \\;\\ge\\; \\frac2A"
+    },
+    {
+     "number": "9.14",
+     "latex": "n\\,A \\;\\ge\\; \\frac{2}{\\varepsilon^2}"
+    },
+    {
+     "number": "9.15",
+     "latex": "\\frac1J = \\sum_i \\frac{1}{k_i^+\\,\\big(1-e^{-x_i}\\big)}, \\qquad \\sum_i x_i = A"
+    },
+    {
+     "number": "9.16",
+     "latex": "\\sinh\\frac{x_i}{2} \\;\\propto\\; \\frac{1}{\\sqrt{k_i^+}}, \\qquad\\text{and for small } A \\qquad J = \\frac{A}{\\big(\\sum_i 1/\\sqrt{k_i^+}\\big)^2}"
+    },
+    {
+     "number": "9.17",
+     "latex": "R = \\frac{a\\,k_1 + b\\,k_2'}{a\\,k_1' + b\\,k_2}"
+    },
+    {
+     "number": "9.18",
+     "latex": "\\frac{R_{\\max}}{R_{\\min}} = \\frac{k_1k_2}{k_1'k_2'} = e^{A}, \\qquad \\frac{\\partial\\ln R}{\\partial\\ln a} \\;\\le\\; \\tanh\\frac A4"
+    },
+    {
+     "number": "9.19",
+     "latex": "v = (1, 1, \\dots, 1)"
+    },
+    {
+     "number": "9.20",
+     "latex": "(\\lambda + d)\\,\\frac{\\partial V}{\\partial z_E} = J\\,u"
+    },
+    {
+     "number": "9.21",
+     "latex": "C = \\frac{\\lambda + d}{\\lambda}\\;z_E\\frac{\\partial V}{\\partial z_E}"
+    },
+    {
+     "number": "9.22",
+     "latex": "\\frac{P(n_1, n_2, \\dots)}{P(-n_1, -n_2, \\dots)} \\;\\sim\\; e^{\\,n_1A_1 + n_2A_2 + \\dots}"
+    }
+   ],
+   "figures": [
+    {
+     "number": "9.1",
+     "caption": "Left: the ring of states of a machine that turns $S$ into $P$. Right: the free energy of the machine and its bath together over three turns, with the barriers between states drawn in. Each flight is like the last and lower by $A$.",
+     "file": "figures/staircase.png"
+    },
+    {
+     "number": "9.2",
+     "caption": "Left: three machines with the same mean time per turn and drives of 0, 1 and $4\\,kT$. Right: how long the turns take, for a drive of $2\\,kT$. Curves are exact and points are 200,000 simulated turns. The two curves differ by the factor $e^{2}$ at every time.",
+     "file": "figures/clock-and-coin.png"
+    }
+   ],
+   "tables": [
+    {
+     "number": "9.1",
+     "caption": "Cell and machine compared.",
+     "markdown": "|  | Cell | Machine |\n| --- | --- | --- |\n| Returns to itself | Enlarged | Single, with its bath changed |\n| Symmetry | A shift in time is a change of scale | A shift by one turn is a fall $A$ in the free energy of the bath |\n| Leading eigenvalue | $\\lambda$ | 0 |\n| Right eigenvector | The population, or the contents | The share of time in each state |\n| Left eigenvector | Prospects | 1 for every state |\n| Fluctuation theorem | For counts of descendants | For counts of turns, also in the form (9.5) |\n| Second law, per return | Food worth at least one new cell | $A \\ge 0$ in the direction of turning |\n| Worth | Its own descendants | What its turns bring the cell |"
+    },
+    {
+     "number": "9.2",
+     "caption": "The questions, put to a machine.",
+     "markdown": "| Question | Answer in this chapter |\n| --- | --- |\n| What grows? | Not the machine. The count of its turns does, at the rate (9.8) |\n| What dissipates? | Each turn, by $A$ |\n| What decays? | The machine as a whole, at the rate $d$ |\n| What crosses the boundary? | Substrate and product, between the bath and the machine's grip |\n| What could kill it? | Breaking. Loss of the drive only brings it to rest |\n| What is inherited? | Nothing, by the machine itself. Its design is inherited by the cell, as a sequence |"
+    },
+    {
+     "number": "9.3",
+     "caption": "Magnitudes for the cycle.",
+     "markdown": "| Quantity | Size |\n| --- | --- |\n| Turns of a typical enzyme at its greatest speed | about 10 per second |\n| Turns of carbonic anhydrase | $6 \\times 10^{5}$ per second |\n| Mean stay of a lasting machine in a cell dividing once an hour, $1/\\lambda$ | 5,200 s |\n| Turns of the typical enzyme in its stay | up to $5 \\times 10^{4}$ |\n| Drive from ATP, *E. coli* growing without oxygen | 46.5 kJ/mol, or $18\\,kT$ |\n| Chance that a turn driven by it goes backward | $1.5 \\times 10^{-8}$ |\n| Range of a switch driven by it, $e^{A}$ | $7 \\times 10^{7}$ |\n| Time for a ribosome to add as many amino acids as it contains | about 8 minutes |"
+    }
+   ],
+   "statements": [
+    "A cell comes back to itself doubled. A machine comes back to itself single, and it is the world around it that has moved on.",
+    "The symmetry of a machine is that nothing about it changes when $n$ goes up by one.",
+    "A turn against the drive takes no longer than a turn with it. It is only rarer.",
+    "The first few $kT$ buy nearly all the speed that can be bought.",
+    "Precision has a price, and the price doesn't depend on the mechanism.",
+    "The slowest step should be given the most push.",
+    "An enzyme shares its time among its states as a cell shares its protein among its enzymes, and both solve the same equation.",
+    "The range of the switch is the exponential of the drive.",
+    "To the machine, no state is better than another.",
+    "A machine is worth what its turns are worth, summed over its stay.",
+    "The second exists only when the molecule is in a cell.",
+    "When a cell dies its drives run down to zero one after another, and its enzymes, all still perfect, turn as often one way as the other."
+   ],
+   "problems": [
+    {
+     "number": "9.1",
+     "title": "Two states",
+     "text": "An enzyme is either empty or occupied. An empty one becomes occupied by binding $S$, at the rate $k_{1}c_{S}$, or by binding $P$, at the rate $k_{2}'c_{P}$. An occupied one becomes empty by releasing $S$, at the rate $k_{1}'$, or $P$, at the rate $k_{2}$. Find the share of its time that it is occupied, and from it the net rate $J$ at which $P$ is made. Read off the four constants of (9.9) and check (9.10)."
+    },
+    {
+     "number": "9.2",
+     "title": "Losing ground",
+     "text": "Treat a machine as the coin of (9.4): each turn is forward with probability $p_{+}$ or backward with probability $p_{-}$, whatever came before. Show that it is ever one turn behind its starting point with probability $e^{-A}$, and ever $m$ turns behind with probability $e^{-mA}$. Find the mean of its greatest retreat, and show that the free energy given back to the bath in that retreat, $A$ for each turn, is on average less than one $kT$."
+    },
+    {
+     "number": "9.3",
+     "title": "Counting hidden states",
+     "text": "In each turn a machine passes through $N$ steps in a fixed order. No step is ever reversed, and step $i$ takes a random time with mean $1/k_{i}$ and variance $1/k_{i}^{2}$, independently of the others. Then $F = c^{2}$. Show that $F \\ge 1/N$, with equality when all the rates are equal. An enzyme of this kind is found to have $F = 0.22$. At least how many steps does it have?"
+    },
+    {
+     "number": "9.4",
+     "title": "An hourglass",
+     "text": "A cell measures a time by counting the turns of a machine whose drive is $A = 18$, that of ATP. The count is to have a relative error of 1%. Use (9.14) to find the least number of turns. How many are needed if the machine is a ring of three states, for which (9.13) gives a stronger bound on $F$?"
+    },
+    {
+     "number": "9.5",
+     "title": "A machine that makes itself",
+     "text": "A machine is built of $m$ units. Each of its turns adds one unit to a new machine of the same kind, so a turn is worth $1/m$ of a machine. Units come from food, which has no worth of its own. Show from (9.20) that $\\lambda + d = J/m$. How many copies of itself does a machine make during its mean stay, $1/(\\lambda + d)$? How many does it make before it breaks, if dilution is left out and the stay is $1/d$?"
+    }
+   ],
+   "sources": [
+    {
+     "cited_as": "review of cycle kinetics and motors",
+     "url": "https://scilit.com/publications/3bc4864adc3911d88ae21e23f062cfa8"
+    },
+    {
+     "cited_as": "Qian and Xie",
+     "url": "https://arxiv.org/abs/cond-mat/0507659"
+    },
+    {
+     "cited_as": "Ge",
+     "url": "https://ar5iv.arxiv.org/html/0904.2255"
+    },
+    {
+     "cited_as": "Jia, Jiang and Qian",
+     "url": "https://arxiv.org/pdf/1407.1263"
+    },
+    {
+     "cited_as": "Noor and co-workers",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3930492/"
+    },
+    {
+     "cited_as": "Pietzonka, Barato and Seifert",
+     "url": "https://arxiv.org/pdf/1605.07542"
+    },
+    {
+     "cited_as": "Noor and co-workers",
+     "url": "https://arxiv.org/pdf/1604.00167"
+    },
+    {
+     "cited_as": "a study of unbranched pathways",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10853694/"
+    },
+    {
+     "cited_as": "Brown and Sivak",
+     "url": "https://arxiv.org/pdf/1703.05283"
+    },
+    {
+     "cited_as": "applied to one enzyme",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/7947961/"
+    },
+    {
+     "cited_as": "Qian",
+     "url": "https://arxiv.org/abs/physics/0207049"
+    },
+    {
+     "cited_as": "Owen, Gingrich and Horowitz",
+     "url": "https://arxiv.org/pdf/1905.07449"
+    },
+    {
+     "cited_as": "Neri, Roldán and Jülicher",
+     "url": "https://ar5iv.labs.arxiv.org/html/1604.04159"
+    },
+    {
+     "cited_as": "median of all enzymes",
+     "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=111411"
+    },
+    {
+     "cited_as": "carbonic anhydrase",
+     "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=105086"
+    },
+    {
+     "cited_as": "drive from ATP",
+     "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=101964"
+    },
+    {
+     "cited_as": "Park and co-workers",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4912430"
+    },
+    {
+     "cited_as": "7,459 amino acids",
+     "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=101175"
+    }
+   ],
+   "file": "text/09-cycle.md"
+  },
+  {
+   "number": 10,
+   "title": "Machines",
+   "sections": [
+    {
+     "number": "10.1",
+     "title": "What cancels"
+    },
+    {
+     "number": "10.2",
+     "title": "Two flows"
+    },
+    {
+     "number": "10.3",
+     "title": "Load and speed"
+    },
+    {
+     "number": "10.4",
+     "title": "The change of grip"
+    },
+    {
+     "number": "10.5",
+     "title": "Holding and letting go"
+    },
+    {
+     "number": "10.6",
+     "title": "Choosing"
+    },
+    {
+     "number": "10.7",
+     "title": "The life of a machine"
+    },
+    {
+     "number": "10.8",
+     "title": "Three times"
+    },
+    {
+     "number": "10.9",
+     "title": "Undoing"
+    },
+    {
+     "number": "10.10",
+     "title": "What machines answer"
+    },
+    {
+     "number": "10.11",
+     "title": "Magnitudes"
+    }
+   ],
+   "equations": [
+    {
+     "number": "10.1",
+     "latex": "\\ln\\frac{\\text{forward turns}}{\\text{backward turns}} = A - w"
+    },
+    {
+     "number": "10.2",
+     "latex": "J_f = C + F, \\qquad J_l = C - S"
+    },
+    {
+     "number": "10.3",
+     "latex": "D = J_f\\,A - J_l\\,w = C\\,(A - w) + F\\,A + S\\,w \\;\\ge\\; 0"
+    },
+    {
+     "number": "10.4",
+     "latex": "J = k\\,\\big[e^{-\\theta w} - e^{-A + (1-\\theta)w}\\big]"
+    },
+    {
+     "number": "10.5",
+     "latex": "A - w = \\ln(1 + w)"
+    },
+    {
+     "number": "10.6",
+     "latex": "w \\simeq \\frac{1}{\\theta}"
+    },
+    {
+     "number": "10.7",
+     "latex": "\\Delta\\varepsilon = \\ln\\frac{K_2}{K_1}"
+    },
+    {
+     "number": "10.8",
+     "latex": "\\text{both binding steps:}\\;\\; \\ln\\frac{c_o}{K_1} + \\ln\\frac{K_2}{c_i} = \\Delta\\varepsilon - w, \\qquad \\text{both changes of shape:}\\;\\; A - \\Delta\\varepsilon"
+    },
+    {
+     "number": "10.9",
+     "latex": "w \\;<\\; \\Delta\\varepsilon \\;<\\; A"
+    },
+    {
+     "number": "10.10",
+     "latex": "r = r_0\\,e^{-\\varepsilon}"
+    },
+    {
+     "number": "10.11",
+     "latex": "\\frac1J = \\frac1a + \\frac1k + \\frac{r}{a k} + \\frac1r"
+    },
+    {
+     "number": "10.12",
+     "latex": "r = \\sqrt{a\\,k}, \\qquad \\frac{1}{J} = \\Big(\\frac{1}{\\sqrt a} + \\frac{1}{\\sqrt k}\\Big)^2"
+    },
+    {
+     "number": "10.13",
+     "latex": "\\sigma \\;\\ge\\; \\ln M"
+    },
+    {
+     "number": "10.14",
+     "latex": "\\ln M \\;\\le\\; m\\,\\ln\\Big(1 + \\frac PN\\Big)"
+    },
+    {
+     "number": "10.15",
+     "latex": "\\eta = \\frac{\\ln(1+\\rho)}{\\rho}, \\qquad \\rho = \\frac PN"
+    },
+    {
+     "number": "10.16",
+     "latex": "\\Delta G = \\ln\\frac{k_f}{k_u}"
+    },
+    {
+     "number": "10.17",
+     "latex": "z = \\frac{h\\,k_f/Q}{\\lambda + k_u\\,(d+\\lambda)/Q}, \\qquad Q = k_f + d + \\lambda"
+    },
+    {
+     "number": "10.18",
+     "latex": "z = \\frac{h}{\\lambda + d\\,e^{-\\Delta G}}"
+    },
+    {
+     "number": "10.19",
+     "latex": "\\Delta G_1 = \\ln\\frac d\\lambda"
+    },
+    {
+     "number": "10.20",
+     "latex": "\\Delta G > \\Delta G_2 = \\ln\\frac{k_f}\\lambda"
+    },
+    {
+     "number": "10.21",
+     "latex": "\\Delta G < \\ln\\frac{k_f}J"
+    },
+    {
+     "number": "10.22",
+     "latex": "k_f \\;>\\; \\frac{J\\,d}\\lambda"
+    },
+    {
+     "number": "10.23",
+     "latex": "u \\;\\ge\\; \\Delta G - \\ln\\frac{k_f}{r}"
+    },
+    {
+     "number": "10.24",
+     "latex": "\\Delta G < A + \\ln\\frac{k_f}{r}"
+    }
+   ],
+   "figures": [
+    {
+     "number": "10.1",
+     "caption": "Left: turnover against grip. If arrival and work are equally fast, the best grip is well defined, and half the machine’s speed is lost to its compromise. If one of them is the bottleneck, the optimum is a broad plateau. Right: the amount of a machine that a growing cell holds, against the stability of its fold, for a one-hour doubling and folding at $10^{3}$ per second. The curves are labelled with the time an open chain survives.",
+     "file": "figures/grip-and-stability.png"
+    }
+   ],
+   "tables": [
+    {
+     "number": "10.1",
+     "caption": "The questions, put to machines at work.",
+     "markdown": "| Question | Answer in this chapter |\n| --- | --- |\n| What grows? | Nothing in the machine. It returns to itself each turn, and the cell makes more of it |\n| What dissipates? | Each turn, $A - w$. Every slip, the whole of $A$ or of $w$, (10.3) |\n| What decays? | The fold, at the rate $k_{u}$, and with it the chain |\n| What crosses? | The load, held tightly on one side and loosely on the other, (10.9) |\n| What could kill it? | Opening more often than it can fold again in time, (10.22) |\n| What is inherited? | The machines present at division, and the list from which the rest are made |"
+    },
+    {
+     "number": "10.2",
+     "caption": "What machines lift, out of the 20 $kT$ of ATP.",
+     "markdown": "| Machine | Load per turn | Remark |\n| --- | --- | --- |\n| Kinesin, a motor that walks | $13.6\\,kT$ at a stall force of 7 pN | One step of 8 nm for each ATP |\n| Calcium pump of muscle | $13.8\\,kT$ | Two ions for each ATP, raised about a thousandfold. By (10.9) its grip on each must weaken at least a thousandfold and at most about $e^{10}$, or 22,000 |\n| EcoRI, which finds one site of 6 letters | A choice of 12 bits, or $8.3\\,kT$ | It dissipates $12\\,kT$, an efficiency of 69% |"
+    }
+   ],
+   "statements": [
+    "A machine is held together, and holds other things, only as firmly as the times it has to keep allow.",
+    "Coupling is a matter of what a machine refuses to do.",
+    "A machine working at its greatest power need waste only a logarithm.",
+    "The change of grip lies between the load and the fuel.",
+    "The best grip lets go at the geometric mean of the rate of arrival and the rate of work.",
+    "A machine that can tell its own two states apart chooses with an efficiency of at most $\\ln 2$, or 69%.",
+    "The turn is the cycle of the machine’s work, and folding is part of the cycle of its life.",
+    "No fold, however stable, lets a cell hold more than $h/\\lambda$.",
+    "Beyond $\\Delta G_{2}$ growth is blind to stability.",
+    "The price of undoing is the stability in excess of what time would undo for nothing.",
+    "What is held by many weak bonds can always be undone, and what is held by one strong bond may not be.",
+    "Marginal stability is not a defect of natural proteins. It is what a living state asks of its parts."
+   ],
+   "problems": [
+    {
+     "number": "10.1",
+     "title": "The myosin motor",
+     "text": "Myosin walks along an actin filament in steps of length $L$. Each step forward burns one ATP, and each step backward makes one. A force $F$ pulls against the walk. It slows the forward steps and hastens the backward ones, so that their rates are $\\alpha = \\alpha_{0}e^{-F\\delta/kT}$ and $\\gamma = \\gamma_{0}e^{F(L-\\delta)/kT}$, where $\\delta$ is the distance the motor has moved when it reaches the barrier. (a) Find the force $F_{m}$ at which the motor stands still, and show that it doesn’t depend on $\\delta$. (b) Find the velocity as a function of $F/F_{m}$ for $\\delta = L$ and for $\\delta = 0$. Which motor keeps its speed better under load?"
+    },
+    {
+     "number": "10.2",
+     "title": "Loose coupling",
+     "text": "A machine that slips a little has, near equilibrium, the flows $J_{f} = \\mathcal{L}(A - qw)$ of fuel and $J_{l} = \\mathcal{L}(qA - w)$ of load, where $q$ lies between 0 and 1 and measures how tightly the two are coupled. At what load does the lifting stop? Write the efficiency $J_{l}\\,w/(J_{f}\\,A)$ in terms of $x = w/A$, and show that at its greatest it equals $x^{2}$. What is it for $q = 0.9$?"
+    },
+    {
+     "number": "10.3",
+     "title": "How many at once",
+     "text": "A pump that never slips raises $n$ ions in each turn, from the concentration $c_{o}$ to $c_{i}$. What is the greatest ratio $c_{i}/c_{o}$ it can hold, and by how much must its grip on each ion change? With $A = 20$, how many ions can be raised a thousandfold in one turn?"
+    },
+    {
+     "number": "10.4",
+     "title": "A sticky product",
+     "text": "In Section 10.5 the machine held what arrives and what leaves with the same grip. Let it now lose its substrate at the rate $r$ and release its product at the faster rate $re^{\\eta}$, with arrival at the rate $a$ and work at the rate $k$ as before. Write $1/J$ as in (10.11), and find the best $r$. What limits $\\eta$?"
+    },
+    {
+     "number": "10.5",
+     "title": "Slow lives",
+     "text": "By how much do the limits $\\Delta G_{1}$ and $\\Delta G_{2}$ of Section 10.8 change if a cell divides once a day and not once an hour? A spore doesn’t divide at all. What stability do its proteins need, if they fold at $10^{3}$ per second and are to open less than once a year?"
+    },
+    {
+     "number": "10.6",
+     "title": "Blunt choice",
+     "text": "A machine with $m$ moving parts chooses one letter out of four, and spends on it the least energy $P$ that (10.14) allows. How many parts has it if $P$ is just equal to the thermal energy of the parts, so that $\\rho = 1$? Show that with more parts $P$ falls towards $\\ln 4$, and say what is lost."
+    }
+   ],
+   "sources": [
+    {
+     "cited_as": "Qian (1997)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/17029900"
+    },
+    {
+     "cited_as": "its continuation (2000)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/10631478/"
+    },
+    {
+     "cited_as": "his paper on muscle (2008)",
+     "url": "https://cdn.techscience.press/files/mcb/2008/v5n2/mcb.2008.005.107.pdf"
+    },
+    {
+     "cited_as": "Schmiedl and Seifert",
+     "url": "https://arxiv.org/abs/0801.3743"
+    },
+    {
+     "cited_as": "Inesi and Tadini-Buoninsegni",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3972395"
+    },
+    {
+     "cited_as": "Tran and co-workers",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2717298"
+    },
+    {
+     "cited_as": "parts I",
+     "url": "https://doi.org/10.1016/s0022-5193(05"
+    },
+    {
+     "cited_as": "and II",
+     "url": "https://doi.org/10.1016/s0022-5193(05"
+    },
+    {
+     "cited_as": "his account of the 70% efficiency",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2952855"
+    },
+    {
+     "cited_as": "Brisendine and Koder (2016)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4856154"
+    },
+    {
+     "cited_as": "Bershtein and co-workers",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3545112"
+    },
+    {
+     "cited_as": "Kepp and Dasmeh",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3938754"
+    },
+    {
+     "cited_as": "strengthens inhibition by the substrate and lowers fitness",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6561296"
+    },
+    {
+     "cited_as": "Shen and Zhang",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9117889"
+    },
+    {
+     "cited_as": "work on ClpXP",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC547888"
+    },
+    {
+     "cited_as": "Single-molecule experiments",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3108460"
+    }
+   ],
+   "file": "text/10-machines.md"
+  },
+  {
+   "number": 11,
+   "title": "Sequences",
+   "sections": [
+    {
+     "number": "11.1",
+     "title": "The share of sequences that will do"
+    },
+    {
+     "number": "11.2",
+     "title": "The reference is a choice"
+    },
+    {
+     "number": "11.3",
+     "title": "What the environment can tell apart"
+    },
+    {
+     "number": "11.4",
+     "title": "The first distinction"
+    },
+    {
+     "number": "11.5",
+     "title": "The landscape as a density of states"
+    },
+    {
+     "number": "11.6",
+     "title": "Measuring it"
+    },
+    {
+     "number": "11.7",
+     "title": "Finding"
+    },
+    {
+     "number": "11.8",
+     "title": "Tolerance"
+    },
+    {
+     "number": "11.9",
+     "title": "Keeping"
+    },
+    {
+     "number": "11.10",
+     "title": "What sequences answer"
+    },
+    {
+     "number": "11.11",
+     "title": "Magnitudes"
+    }
+   ],
+   "equations": [
+    {
+     "number": "11.1",
+     "latex": "q(s) = \\prod_{i=1}^{n} q_{s_i}"
+    },
+    {
+     "number": "11.2",
+     "latex": "I = -\\ln q(W), \\qquad q(W) = \\sum_{s\\in W} q(s)"
+    },
+    {
+     "number": "11.3",
+     "latex": "I_{q}[p] - I_{q'}[p] = \\sum_s p(s)\\,\\ln\\frac{q'(s)}{q(s)}"
+    },
+    {
+     "number": "11.4",
+     "latex": "p'(s) = p(s)\\,\\frac{w(s)}{\\bar w}, \\qquad \\bar w = \\sum_s p(s)\\,w(s)"
+    },
+    {
+     "number": "11.5",
+     "latex": "\\sum_s p'(s)\\,\\ln\\frac{p'(s)}{p(s)} \\;=\\; \\sum_\\xi P'(\\xi)\\,\\ln\\frac{P'(\\xi)}{P(\\xi)}"
+    },
+    {
+     "number": "11.6",
+     "latex": "f\\,\\sum_s p'\\ln\\frac{p'}{p} \\;\\le\\; I(s;\\text{fate}) \\;\\le\\; I(s;y)"
+    },
+    {
+     "number": "11.7",
+     "latex": "H(x) = -x\\ln x - (1-x)\\ln(1-x)"
+    },
+    {
+     "number": "11.8",
+     "latex": "I(\\xi) = -\\ln\\int_\\xi^\\infty \\Omega(\\xi')\\,d\\xi', \\qquad \\beta(\\xi) = \\frac{dI}{d\\xi}"
+    },
+    {
+     "number": "11.9",
+     "latex": "I(A\\text{ and }B) = I(A) + I(B\\,|\\,A)"
+    },
+    {
+     "number": "11.10",
+     "latex": "I \\approx \\frac{\\xi^2}{2V}, \\qquad \\beta \\approx \\frac{\\xi}{V}, \\qquad \\xi \\approx \\sqrt{2VI}"
+    },
+    {
+     "number": "11.11",
+     "latex": "\\langle \\xi\\rangle - \\xi_0 \\approx \\frac1\\beta"
+    },
+    {
+     "number": "11.12",
+     "latex": "I \\;\\le\\; \\ln\\frac1x + \\Big\\langle \\ln\\frac{P(s)}{q(s)}\\Big\\rangle_{\\text{working}}"
+    },
+    {
+     "number": "11.13",
+     "latex": "\\sum_{i=1}^n \\sum_a p_i(a)\\ln\\frac{p_i(a)}{q_a} \\;\\le\\; I"
+    },
+    {
+     "number": "11.14",
+     "latex": "I \\;\\approx\\; \\ln\\frac{G}{\\gamma}"
+    },
+    {
+     "number": "11.15",
+     "latex": "1-(1-e^{-I})^N \\;\\approx\\; 1-\\exp(-N e^{-I})"
+    },
+    {
+     "number": "11.16",
+     "latex": "\\nu \\;\\le\\; 1 - \\frac{I}{n\\ln m}"
+    },
+    {
+     "number": "11.17",
+     "latex": "\\rho = \\tfrac12\\sum_{s,t} q_s\\,k_{ts}\\,\\big(f_s - f_t\\big)^2"
+    },
+    {
+     "number": "11.18",
+     "latex": "\\rho \\;\\ge\\; \\kappa\\,\\alpha\\, \\sum_s a_s\\ln\\frac{a_s}{q_s}, \\qquad \\alpha = \\frac{1-2q_{\\min}}{\\ln(1/q_{\\min}-1)}"
+    },
+    {
+     "number": "11.19",
+     "latex": "\\rho \\;\\ge\\; \\kappa\\,\\alpha\\,I"
+    },
+    {
+     "number": "11.20",
+     "latex": "I \\;\\le\\; \\frac{\\ln M-\\lambda\\langle\\tau\\rangle}{\\kappa\\,\\alpha}"
+    }
+   ],
+   "figures": [
+    {
+     "number": "11.1",
+     "caption": "What is told by one question, “is it this amino acid or not?”, when the ten are weighted by abundance and when they are taken as equally common.",
+     "file": "figures/glycine.png"
+    },
+    {
+     "number": "11.2",
+     "caption": "The rent of functions of six letters from an alphabet of four, computed exactly for rare errors, against the information they need. Each point is one set of working sequences. The line is (11.19).",
+     "file": "figures/rent-floor.png"
+    }
+   ],
+   "tables": [
+    {
+     "number": "11.1",
+     "caption": "The questions, put to sequences.",
+     "markdown": "| Question | Answer in this chapter |\n| --- | --- |\n| What grows? | The number of copies, by the factor $M$ each turn |\n| What dissipates? | Copying, which costs the same whatever the sequence says |\n| What decays? | Information, towards the reference that errors lead to |\n| What crosses? | Mutual information, from the environment into the sequence, (11.6) |\n| What could kill it? | Needing more information than the accuracy of copying can hold, (11.20) |\n| What is inherited? | The sequence, whole. What it is worth is not in it, but in the surroundings |"
+    },
+    {
+     "number": "11.2",
+     "caption": "What some functions need, and the least they cost to keep.",
+     "markdown": "| Function | Information in bits | Lowest rent, in units of $\\varepsilon$ |\n| --- | --- | --- |\n| Finding an acceptor site in human genes | 9.4 | 4.0 |\n| Binding GTP at 0.9 µM, by RNA | 32.5 | 13.7 |\n| Binding ATP, by a protein of 80 letters | 37 | 8.1 |\n| Binding GTP at 9 nM, by RNA | 65 | 27 |\n| Binding heme in a bundle of 104 letters | at most about 250 | 56 |"
+    }
+   ],
+   "statements": [
+    "What you take as the reference decides how much information you see.",
+    "An environment can write into a sequence only what it can tell apart.",
+    "The landscape is a statement about what the environment can and can’t tell apart.",
+    "That the space of sequences is too large to be searched is true and beside the point.",
+    "Physics has a reference of its own: the one that errors lead to.",
+    "Every nat a function needs costs at least $\\kappa\\alpha$ per turn, whatever the function and however its sequences are arranged.",
+    "With a given accuracy there are things that no sequence can be kept doing, long or short."
+   ],
+   "problems": [
+    {
+     "number": "11.1",
+     "title": "Two references",
+     "text": "A function needs glycine at five given places, and anything elsewhere. Find $I$ for twenty equally common amino acids, and for a bath with 51% glycine and 25% alanine. Now let the environment be unable to tell glycine from alanine, so that either will do. What is $I$ in each case?"
+    },
+    {
+     "number": "11.2",
+     "title": "A pattern",
+     "text": "At each of $n$ places, $k$ of the $m$ equally common letters will do, independently of the other places. Find $I$, the share $\\nu$ of harmless changes, and the rent when errors are rare. For which $k$ is (11.16) an equality? Which $k$ gives the least rent for each nat?"
+    },
+    {
+     "number": "11.3",
+     "title": "Sites in a genome",
+     "text": "A protein must find 50 places in a genome of 4.6 million base pairs, and may bind in either direction at each. How many bits does it need? How many places must be fully fixed, if the four letters are equally common? What if there were only one such place?"
+    },
+    {
+     "number": "11.4",
+     "title": "One stroke or two",
+     "text": "A function needs 20 nats. A pool makes a million new sequences each day. How many days does it take to find the function in one stroke? How many if it can be found in two steps of 10 nats, the first of which is worth keeping by itself?"
+    },
+    {
+     "number": "11.5",
+     "title": "A blurred eye",
+     "text": "One sequence in a million works. An environment always keeps a working sequence, but also keeps each of the others with the chance 1/10. By how much does one round raise the share of working sequences? How many rounds does it take until half of them work? How much information is gained in a round, and what limits it?"
+    },
+    {
+     "number": "11.6",
+     "title": "The limit of a function",
+     "text": "A function needs 100 bits. For four equally common letters, use (11.20) to find the greatest error for which it can be kept, with two copies a turn and with a hundred, when the cells just hold their number. Would a longer or a more tolerant sequence help?"
+    }
+   ],
+   "sources": [
+    {
+     "cited_as": "Brisendine and Koder (2016)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4856154"
+    },
+    {
+     "cited_as": "Higgs and Pudritz",
+     "url": "https://arxiv.org/pdf/0904.0402"
+    },
+    {
+     "cited_as": "Carothers and others",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5042360"
+    },
+    {
+     "cited_as": "Evolution of biological information",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC102656"
+    },
+    {
+     "cited_as": "Keefe and Szostak",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4476321"
+    },
+    {
+     "cited_as": "Mohanty and others",
+     "url": "https://www.biorxiv.org/content/10.1101/2023.03.11.532236v1.full"
+    },
+    {
+     "cited_as": "Diaconis and Saloff-Coste",
+     "url": "https://projecteuclid.org/euclid.aoap/1034968224"
+    },
+    {
+     "cited_as": "these notes",
+     "url": "https://faculty.uml.edu/rmontenegro/8843/notes/lecture14.pdf"
+    },
+    {
+     "cited_as": "Reeves and others",
+     "url": "https://arxiv.org/html/1504.03065"
+    }
+   ],
+   "file": "text/11-sequences.md"
+  },
+  {
+   "number": 12,
+   "title": "Mutations",
+   "sections": [
+    {
+     "number": "12.1",
+     "title": "The motion of a cloud"
+    },
+    {
+     "number": "12.2",
+     "title": "One table, read in two directions"
+    },
+    {
+     "number": "12.3",
+     "title": "A cloud moves only as far as it is spread"
+    },
+    {
+     "number": "12.4",
+     "title": "What never falls"
+    },
+    {
+     "number": "12.5",
+     "title": "Life at the edge"
+    },
+    {
+     "number": "12.6",
+     "title": "Few sequences"
+    },
+    {
+     "number": "12.7",
+     "title": "Number as inverse temperature"
+    },
+    {
+     "number": "12.8",
+     "title": "Two ways to lose a function"
+    },
+    {
+     "number": "12.9",
+     "title": "The speed of a climb"
+    },
+    {
+     "number": "12.10",
+     "title": "What mutations answer"
+    },
+    {
+     "number": "12.11",
+     "title": "Magnitudes"
+    }
+   ],
+   "equations": [
+    {
+     "number": "12.1",
+     "latex": "\\frac{dp_s}{dt} = (g_s - \\langle g\\rangle)\\,p_s + \\sum_{t}\\big(k_{st}\\,p_t - k_{ts}\\,p_s\\big)"
+    },
+    {
+     "number": "12.2",
+     "latex": "q_s\\,k_{ts} = q_t\\,k_{st}"
+    },
+    {
+     "number": "12.3",
+     "latex": "\\Omega(\\xi)\\,J(\\xi\\to\\xi') = \\Omega(\\xi')\\,J(\\xi'\\to\\xi)"
+    },
+    {
+     "number": "12.4",
+     "latex": "\\langle\\dot\\xi\\rangle_{\\text{errors}} = D_\\xi\\,\\frac{d\\ln\\Omega}{d\\xi}"
+    },
+    {
+     "number": "12.5",
+     "latex": "\\frac{d\\langle z\\rangle}{dt} = \\operatorname{Cov}(g,z) + \\langle \\dot z\\rangle_{\\text{errors}}"
+    },
+    {
+     "number": "12.6",
+     "latex": "\\Big|\\frac{d\\langle z\\rangle}{dt}\\Big|_{\\text{selection}} \\le\\; \\sigma_z\\,\\sigma_g"
+    },
+    {
+     "number": "12.7",
+     "latex": "\\frac{dx_a}{dt} = \\big(h_a - \\bar h\\big)\\,x_a + \\kappa\\,(q_a - x_a), \\qquad \\bar h=\\sum_b h_b x_b"
+    },
+    {
+     "number": "12.8",
+     "latex": "\\Lambda = \\frac{\\sum_{st}\\varphi_s A_{st}\\varphi_t}{\\sum_s \\varphi_s^2} = \\langle g\\rangle_b - \\rho[b], \\qquad b_s = \\frac{\\varphi_s^2}{\\sum_t \\varphi_t^2}"
+    },
+    {
+     "number": "12.9",
+     "latex": "\\frac{d\\Lambda}{dt}\\;\\ge\\;0"
+    },
+    {
+     "number": "12.10",
+     "latex": "\\frac{\\partial n}{\\partial t} = D_\\xi\\frac{\\partial}{\\partial\\xi}\\Big(\\frac{\\partial n}{\\partial \\xi} + \\frac{\\xi}{\\sigma^2}\\,n\\Big), \\qquad n(\\xi_0)=0"
+    },
+    {
+     "number": "12.11",
+     "latex": "r \\;\\to\\; \\frac{D_\\xi}{2\\sigma^2}\\,I"
+    },
+    {
+     "number": "12.12",
+     "latex": "\\pi(\\Delta) = \\frac{1-e^{-2\\Delta}}{1-e^{-2N\\Delta}}"
+    },
+    {
+     "number": "12.13",
+     "latex": "N u_0\\cdot\\frac1N = u_0"
+    },
+    {
+     "number": "12.14",
+     "latex": "P_s \\;\\propto\\; q_s\\,e^{\\,2N g_s}"
+    },
+    {
+     "number": "12.15",
+     "latex": "\\langle g\\rangle_P - \\frac{1}{2N}\\sum_s P_s\\ln\\frac{P_s}{q_s}"
+    },
+    {
+     "number": "12.16",
+     "latex": "2N\\Delta \\;>\\; I"
+    },
+    {
+     "number": "12.17",
+     "latex": "\\Delta \\;>\\; \\frac{I}{2N} \\quad(\\text{few}), \\qquad\\qquad \\Delta \\;>\\; \\rho \\;\\ge\\; \\kappa\\,\\alpha\\,I \\quad(\\text{many})"
+    },
+    {
+     "number": "12.18",
+     "latex": "T \\;\\approx\\; \\frac{e^{2N\\Delta}-1}{2N\\Delta\\,u}"
+    },
+    {
+     "number": "12.19",
+     "latex": "\\ell^2 = 2v\\ln N"
+    },
+    {
+     "number": "12.20",
+     "latex": "v \\;\\approx\\; \\frac{2s^2\\,\\ln N}{\\ln^2(s/u)}"
+    }
+   ],
+   "figures": [
+    {
+     "number": "12.1",
+     "caption": "Left: a function with an edge at $\\sqrt{3}\\,\\sigma$. The dashed curve shows all sequences that work, weighted by the reference, and the blue one the cloud that lives among them. Right: the advantage at which a function of 4.1 nats is present half of the time, from simulations of $N$ sequences (dots), with the two limits of Sections 12.7 and 12.8.",
+     "file": "figures/edge-and-numbers.png"
+    }
+   ],
+   "tables": [
+    {
+     "number": "12.1",
+     "caption": "A function with an edge on a Gaussian landscape.",
+     "markdown": "| Edge $\\xi_{0}$ | Information needed, $I$ | Rent, in units of $D_{\\xi}/\\sigma^{2}$ | Mean height above the edge: all that work | The living |\n| --- | --- | --- | --- | --- |\n| 0 | 0.69 | 1 | $0.80\\,\\sigma$ | $1.25\\,\\sigma$ |\n| $\\sigma$ | 1.84 | 2 | $0.52\\,\\sigma$ | $1.00\\,\\sigma$ |\n| $\\sqrt{3}\\,\\sigma$ | 3.18 | 3 | $0.41\\,\\sigma$ | $0.87\\,\\sigma$ |\n| $4\\sigma$ | 10.4 | 7.6 | $0.23\\,\\sigma$ | $0.60\\,\\sigma$ |"
+    },
+    {
+     "number": "12.2",
+     "caption": "The questions, put to a cloud of sequences.",
+     "markdown": "| Question | Answer in this chapter |\n| --- | --- |\n| What grows? | Growth less rent, $\\Lambda$, until it reaches $\\lambda$ |\n| What dissipates? | Nothing new. Errors cost no more than right letters |\n| What decays? | The excess of function over what is needed, by (12.4) |\n| What crosses? | Improvements, from the front of the cloud to the whole |\n| What could kill it? | An advantage smaller than the price of its information, (12.17) |\n| What is inherited? | One parent’s sequence, with its errors |"
+    },
+    {
+     "number": "12.3",
+     "caption": "The price of a nat.",
+     "markdown": "| Quantity | Copying RNA | *E. coli* |\n| --- | --- | --- |\n| Chance of a wrong letter | 0.059 | $2.2 \\times 10^{-10}$ |\n| Floor under the rent per nat and turn, $\\kappa\\alpha$ when errors are rare | 0.037 | $1.3 \\times 10^{-10}$ |\n| Number at which chance and errors cost the same | 13 | $4 \\times 10^{9}$ |\n| Price per nat for $10^{8}$ sequences | 0.037, set by errors | $5 \\times 10^{-9}$, set by chance |\n| Turns until a free letter is forgotten, $1/\\kappa$ | 13 | $3 \\times 10^{9}$ |"
+    }
+   ],
+   "statements": [
+    "Errors and improvements are not two kinds of event. They are one landscape, read in two directions.",
+    "What is hard to find is easy to lose, and for the same reason.",
+    "Selection has no force of its own. It moves the cloud by means of the differences already in it.",
+    "Here we see the cloud climb to that maximum by itself, and never turn back.",
+    "Selection doesn’t hold a cloud where function is best. It holds it where function is just good enough.",
+    "A sequence that is free to change does so at the rate at which it is miscopied, in a population of any size.",
+    "This is Boltzmann’s distribution, with growth in place of the negative energy, and $2N$ in place of the inverse temperature.",
+    "Either way, a function must earn in proportion to its information.",
+    "What limits a large population is not the supply of improvements but the fact that each sequence has only one parent."
+   ],
+   "problems": [
+    {
+     "number": "12.1",
+     "title": "One letter",
+     "text": "At one place there are two letters, equally common in the bath. The right one is worth $\\Delta$ per turn, and each letter is redrawn with the chance $\\kappa$ per turn. Write (12.7) for the share $x$ of the right letter, and find where it comes to rest. What does it become for $\\Delta$ much larger than $\\kappa$, and for $\\Delta$ much smaller?"
+    },
+    {
+     "number": "12.2",
+     "title": "Up or down",
+     "text": "A function of $\\xi$ has a Gaussian landscape of width $\\sigma = 3\\,kT$, centred at zero, and single errors change $\\xi$ by small amounts. Compare a sequence at $\\xi = 9\\,kT$ with one at $\\xi = -9\\,kT$. In which direction does each drift under errors alone, and where do both end up? If $D_{\\xi} = 0.01$ $(kT)^{2}$ per turn, how long does it take?"
+    },
+    {
+     "number": "12.3",
+     "title": "An edge in the middle",
+     "text": "Let the edge of Section 12.5 lie at the middle of the landscape, $\\xi_{0} = 0$. Show that $n = \\xi e^{-\\xi^{2}/2\\sigma^{2}}$ solves (12.10) apart from a factor $e^{-rt}$, and find $r$. Find the mean height of the cloud, and compare it with that of all working sequences."
+    },
+    {
+     "number": "12.4",
+     "title": "How long it lasts",
+     "text": "A function is lost by an error with the chance $u = 10^{-6}$ per copy. In a population of 1,000 it is worth $\\Delta = 0.001$. How long is it kept? How long if it is worth 0.005? How long if it is worth nothing?"
+    },
+    {
+     "number": "12.5",
+     "title": "The tall and the broad",
+     "text": "Two functions exclude each other. The first is worth 0.10 per turn and has 30 essential letters. The second is worth 0.09 and has only 10. Any error in an essential letter is fatal, and there are four letters, equally common. In a large population, at what error per letter does the second replace the first? In a small population with very rare errors, below what number is the second found more often?"
+    },
+    {
+     "number": "12.6",
+     "title": "A clock",
+     "text": "Two populations with a common ancestor have been apart for $t$ turns. At places where any of four equally common letters will do, their sequences now differ at one place in ten. Each letter is redrawn with the chance $\\kappa$ per turn. Find $t$. Why need we not know the sizes of the populations?"
+    }
+   ],
+   "sources": [
+    {
+     "cited_as": "Hermisson, Redner, Wagner and Baake",
+     "url": "https://arxiv.org/pdf/cond-mat/0202432"
+    },
+    {
+     "cited_as": "Zeldovich, Chen and Shakhnovich",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2042177"
+    },
+    {
+     "cited_as": "Brisendine and Koder",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4856154"
+    },
+    {
+     "cited_as": "Sella and Hirsh",
+     "url": "https://centre.santafe.edu/complextime/The_application_of_statistical_physics_to_evolutionary_biology"
+    },
+    {
+     "cited_as": "de Vladar and Barton",
+     "url": "https://arxiv.org/pdf/1104.2854"
+    },
+    {
+     "cited_as": "Desai and Fisher",
+     "url": "https://arxiv.org/pdf/q-bio/0612016"
+    }
+   ],
+   "file": "text/12-mutations.md"
+  },
+  {
+   "number": 13,
+   "title": "Open questions",
+   "sections": [
+    {
+     "number": "13.1",
+     "title": "Two descriptions"
+    },
+    {
+     "number": "13.2",
+     "title": "Which sequences are machines"
+    },
+    {
+     "number": "13.3",
+     "title": "When the two can be solved apart"
+    },
+    {
+     "number": "13.4",
+     "title": "Basins"
+    },
+    {
+     "number": "13.5",
+     "title": "The membrane in motion"
+    },
+    {
+     "number": "13.6",
+     "title": "Gaining a part"
+    },
+    {
+     "number": "13.7",
+     "title": "A list and its reader"
+    },
+    {
+     "number": "13.8",
+     "title": "Starting"
+    },
+    {
+     "number": "13.9",
+     "title": "What was assumed throughout"
+    },
+    {
+     "number": "13.10",
+     "title": "How close"
+    }
+   ],
+   "equations": [
+    {
+     "number": "13.1",
+     "latex": "L\\,n = \\lambda\\,n, \\qquad v\\,L = \\lambda\\,v"
+    },
+    {
+     "number": "13.2",
+     "latex": "\\rho = n_e\\,\\varepsilon \\;\\le\\; \\ln M - \\lambda T"
+    },
+    {
+     "number": "13.3",
+     "latex": "\\frac{dn(\\xi')}{dt} = \\sum_{\\xi} n(\\xi)\\,\\beta(\\xi, z)\\,Q(\\xi \\to \\xi') \\;-\\; \\lambda\\,n(\\xi')"
+    },
+    {
+     "number": "13.4",
+     "latex": "I = -\\ln \\Omega"
+    },
+    {
+     "number": "13.5",
+     "latex": "\\beta(\\xi, z) = a(z)\\,h(\\xi)"
+    },
+    {
+     "number": "13.6",
+     "latex": "I(\\sigma; z) = \\Big\\langle \\sum_{\\xi} p_z(\\xi)\\,\\ln\\frac{p_z(\\xi)}{\\bar p(\\xi)} \\Big\\rangle_z = 0"
+    },
+    {
+     "number": "13.7",
+     "latex": "I(A \\to B) = \\sum_{\\xi} p_B(\\xi)\\,\\ln\\frac{p_B(\\xi)}{p_A(\\xi)}"
+    },
+    {
+     "number": "13.8",
+     "latex": "\\big[\\,n_r(\\varepsilon) + n_0\\,\\big]\\,\\varepsilon \\;\\le\\; \\ln M"
+    }
+   ],
+   "figures": [
+    {
+     "number": "13.1",
+     "caption": "The two descriptions, and what each takes from the other.",
+     "file": "figures/two-descriptions.png"
+    }
+   ],
+   "tables": [
+    {
+     "number": "13.1",
+     "caption": "What has been done in the laboratory.",
+     "markdown": "| What was done | What it shows | What was inherited |\n| --- | --- | --- |\n| A genome was made chemically and placed in a living cell of a related kind, 2010 | A list can be written from the outside | The whole state: membrane, machines, arrangement |\n| The list was cut down to 473 genes, 2016 | A cell needs few kinds of part | The state. The function of 149 of the genes was unknown |\n| A mixture of 36 purified proteins and ribosomes makes protein from DNA. Fed continuously, it has renewed up to 7 of its own proteins | Part of the cycle runs outside a cell | Every part, purified from cells. The first mixture had at most a tenth of the capacity to renew all 36. Improved ones are estimated to have enough, which has not been shown, and the ribosomes are still supplied |\n| Both halves of the ribosome were made and assembled in one mixture, 2025 | The largest machine can be built outside a cell | The mixture that built it |\n| An RNA of 45 letters copies itself and its complement, 2026 | A copier can be short | Nothing, but the replacement number is far below one |"
+    },
+    {
+     "number": "13.2",
+     "caption": "What is established, and what is missing.",
+     "markdown": "| Question | Established | Missing |\n| --- | --- | --- |\n| Which sequences are machines | What a machine should be. The cost of finding it, given $\\Omega$ | $\\Omega$ itself, for any stated job |\n| Solving cell and sequences together | Each alone. The condition (13.5) under which they separate | Existence, number and stability of joint solutions |\n| The arrangement of the contents | Where a single chain goes. Mixtures at equilibrium | The places in a growing cell, made by its own contents |\n| The membrane in motion | What a fixed membrane must do. Shapes at equilibrium | A rate of division. A reason for the nearness to separation |\n| Gaining a part | When a part is kept. What a line can spend on search | Whether any step is affordable. One step shown whole |\n| A list and its reader | The rent on a list | The length of a reader. Why two polymers. The code |\n| Starting | That a dead state stays dead. Prospects, for a known $L$ | $L$ for any real list. A seed. A cell made from parts |"
+    }
+   ],
+   "statements": [
+    "What is not understood about life lies almost wholly in the joining of the two.",
+    "The machines that make up $z$ are the sequences counted by $n$.",
+    "The directions in which the problem separates are those in which a sequence says nothing about its cell.",
+    "The basins are made by the sequences that fall into them.",
+    "Division has been produced, observed and prescribed. It has not been derived.",
+    "No cell has been started from parts that were not themselves taken from cells."
+   ],
+   "problems": [],
+   "sources": [
+    {
+     "cited_as": "Hermisson, Redner, Wagner and Baake",
+     "url": "https://doi.org/10.1006/tpbi.2002.1582"
+    },
+    {
+     "cited_as": "Keefe and Szostak",
+     "url": "https://doi.org/10.1038/35070613"
+    },
+    {
+     "cited_as": "Brisendine and Koder",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4856154"
+    },
+    {
+     "cited_as": "Lauko and co-workers",
+     "url": "https://doi.org/10.1126/science.adu2454"
+    },
+    {
+     "cited_as": "Hessa and co-workers",
+     "url": "https://doi.org/10.1038/nature03216"
+    },
+    {
+     "cited_as": "Jacobs",
+     "url": "https://arxiv.org/abs/2305.03150"
+    },
+    {
+     "cited_as": "Zwicker, Seyboldt, Weber, Hyman and Jülicher",
+     "url": "https://arxiv.org/abs/1603.01571"
+    },
+    {
+     "cited_as": "Steinkühler and co-workers",
+     "url": "https://doi.org/10.1038/s41467-020-14696-0"
+    },
+    {
+     "cited_as": "Mercier, Kawai and Errington",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4244569"
+    },
+    {
+     "cited_as": "this study of vesicles that reproduce",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4833773"
+    },
+    {
+     "cited_as": "Zhu and Szostak",
+     "url": "https://doi.org/10.1021/ja900919c"
+    },
+    {
+     "cited_as": "Pelletier and co-workers",
+     "url": "https://doi.org/10.1016/j.cell.2021.03.008"
+    },
+    {
+     "cited_as": "Thornburg and co-workers",
+     "url": "https://doi.org/10.1016/j.cell.2026.02.009"
+    },
+    {
+     "cited_as": "preprint",
+     "url": "https://www.biorxiv.org/content/10.1101/2025.06.10.658899"
+    },
+    {
+     "cited_as": "Leveille, Cornell, Merz and Keller",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8795566"
+    },
+    {
+     "cited_as": "Turlier and co-workers",
+     "url": "https://doi.org/10.1038/nphys3621"
+    },
+    {
+     "cited_as": "Budin and Szostak",
+     "url": "https://doi.org/10.1073/pnas.1100498108"
+    },
+    {
+     "cited_as": "Horowitz",
+     "url": "https://doi.org/10.1073/pnas.31.6.153"
+    },
+    {
+     "cited_as": "Kun, Santos and Szathmáry",
+     "url": "https://doi.org/10.1038/ng1621"
+    },
+    {
+     "cited_as": "Ivica and co-workers",
+     "url": "https://doi.org/10.1007/s00239-013-9584-x"
+    },
+    {
+     "cited_as": "Gianni and co-workers",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7618777"
+    },
+    {
+     "cited_as": "Koonin and Novozhilov",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3293468"
+    },
+    {
+     "cited_as": "Carter and co-workers",
+     "url": "https://academic.oup.com/gbe/article/17/6/evaf095/8157605"
+    },
+    {
+     "cited_as": "Higgs and Pudritz",
+     "url": "https://arxiv.org/abs/0904.0402"
+    },
+    {
+     "cited_as": "Gibson and co-workers",
+     "url": "https://doi.org/10.1126/science.1190719"
+    },
+    {
+     "cited_as": "Hutchison and co-workers",
+     "url": "https://doi.org/10.1126/science.aad6253"
+    },
+    {
+     "cited_as": "Lavickova, Laohakunakorn and Maerkl",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7733450"
+    },
+    {
+     "cited_as": "Ganesh and Maerkl",
+     "url": "https://doi.org/10.1101/2024.04.03.587879"
+    },
+    {
+     "cited_as": "Kosaka and co-workers",
+     "url": "https://doi.org/10.1038/s41467-025-55853-7"
+    },
+    {
+     "cited_as": "still has many genes of unclear function",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6609329"
+    }
+   ],
+   "file": "text/13-open-questions.md"
+  }
+ ]
+}

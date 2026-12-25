@@ -98,6 +98,7 @@ def github(t):
     """GitHub reads some signs inside mathematics as Markdown, so write them in a way that it leaves alone."""
     def words(m):
         s = re.sub(r"\\[,;!{}\\|]|\*", lambda k: SPELL[k[0]], m[0])
+        s = s.replace(r"\operatorname{", r"\mathrm{")      # not allowed there
         s = re.sub(r"\\mathcal *\{?([RL])\}?", lambda k: {"R": "ℛ", "L": "ℒ"}[k[1]], s)     # GitHub would set a plain R or L
         s = re.sub(r"(?<=[}\]')])_(?=\S)", "_ ", s)
         s = re.sub(r"\\(ln|log|exp|sinh|cosh|tanh|coth|sin|cos)(?![A-Za-z])\s*(?=[A-Za-z0-9]|\\(?!big|Big|lbrace|left|thinspace|negthinspace|qquad|cdot|ne\b|ge\b|le\b| ))",

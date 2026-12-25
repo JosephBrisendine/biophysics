@@ -3380,7 +3380,7 @@ Equation (12.4) gives a way to measure a landscape without searching it: make si
 Let $z$ be any property of a sequence. From (12.1), its mean over the cloud changes as
 
 $$
-\frac{d\langle z\rangle}{dt} = \operatorname{Cov}(g,z) + \langle\dot z\rangle_{\text{errors}} \qquad\qquad\text{(12.5)}
+\frac{d\langle z\rangle}{dt} = \mathrm{Cov}(g,z) + \langle\dot z\rangle_{\text{errors}} \qquad\qquad\text{(12.5)}
 $$
 
 This is the Price equation, and it is exact. The first term is all that selection can do. A covariance can’t exceed the product of the two spreads, so

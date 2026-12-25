@@ -7,7 +7,7 @@ Which step in a cell sets how fast it grows? Metabolic control theory answers fo
 Cells in a held, dilute bath act independently, so the mean number $n_{i}$ of cells in internal state $i$ obeys a linear equation, and in steady growth
 
 $$
-L\thinspace n = \lambda\thinspace n, \qquad v\thinspace L = \lambda\thinspace v, \qquad v\cdot n = 1 \tag{5.1}
+L\thinspace n = \lambda\thinspace n, \qquad v\thinspace L = \lambda\thinspace v, \qquad v\cdot n = 1 \qquad\qquad\text{(5.1)}
 $$
 
 The left vector $v$ gives the prospects of a cell: the descendants it leaves in the long run, relative to the average cell. Take $n$ to sum to one.
@@ -15,25 +15,25 @@ The left vector $v$ gives the prospects of a cell: the descendants it leaves in 
 Let the elementary events in and around a cell be of kinds $r$, each with one rate constant $k_{r}$. An event takes away a cell in one state and yields cells in others: one after a reaction, two after a division, none after a death. So
 
 $$
-L = \sum_r k_r\thinspace(B_r - D_r) \tag{5.2}
+L = \sum_r k_r\thinspace(B_r - D_r) \qquad\qquad\text{(5.2)}
 $$
 
 where $B_{r}$ holds the yields and the diagonal matrix $D_{r}$ holds how readily each state undergoes the event. Now make every rate $s$ times faster. Nothing has happened except that the clock runs differently:
 
 $$
-\lambda(s\thinspace k) = s\thinspace\lambda(k) \tag{5.3}
+\lambda(s\thinspace k) = s\thinspace\lambda(k) \qquad\qquad\text{(5.3)}
 $$
 
 Define the control of step $r$ as the change in growth rate per relative change in its rate constant. Because $n$ and $v$ are eigenvectors, their own changes cancel to first order, and
 
 $$
-c_r \equiv\frac{\partial\lambda}{\partial\ln k_r} = k_r\thinspace v\thinspace(B_r - D_r)\thinspace n \tag{5.4}
+c_r \equiv\frac{\partial\lambda}{\partial\ln k_r} = k_r\thinspace v\thinspace(B_r - D_r)\thinspace n \qquad\qquad\text{(5.4)}
 $$
 
 Differentiating (5.3) with respect to $s$ gives
 
 $$
-\sum_r c_r = \lambda\tag{5.5}
+\sum_r c_r = \lambda\qquad\qquad\text{(5.5)}
 $$
 
 The shares $C_{r} = c_{r}/\lambda$ add up to one. The sum runs over everything that has a rate, decay and death included. Losses have negative shares, so the shares of the productive steps add up to more than one. No assumption was made about noise, about the kinetics inside the cell, or about which part does what.
@@ -45,7 +45,7 @@ At $\lambda= 0$ the controls add up to zero. **A cell that stands still is contr
 Pick a living cell and trace its line of descent far back. An ancestor is found in state $i$ with probability $a_{i} = v_{i}n_{i}$. Two rates can be read off along the line. $J_{r}$ is how often events of kind $r$ occur in it. $k_{r}T_{r}$ is how often they would occur by chance, given only the states the ancestors pass through:
 
 $$
-J_r = k_r\thinspace v\thinspace B_r\thinspace n, \qquad T_r = v\thinspace D_r\thinspace n, \qquad c_r = J_r - k_r T_r \tag{5.6}
+J_r = k_r\thinspace v\thinspace B_r\thinspace n, \qquad T_r = v\thinspace D_r\thinspace n, \qquad c_r = J_r - k_r T_r \qquad\qquad\text{(5.6)}
 $$
 
 The two differ because the ancestors of living cells are not typical cells. They are the ones whose lines survived. A step that matters to survival is overrepresented in their past, and the excess is its control.
@@ -57,7 +57,7 @@ Death is the clearest case. No ancestor of a living cell ever died, so $J = 0$, 
 Let the cell be large, so that chance can be ignored. Its state is a list $z$ of amounts, volume included among the things the amounts determine. Step $r$ runs at the rate $f_{r}(z)$ and changes the contents by the column $S_{r}$. Doubling a cell doubles all its rates, so $f$ is of degree one in $z$. Steady growth and control become
 
 $$
-\lambda\thinspace z = \sum_r S_r f_r(z), \qquad c_r = (\nabla V\cdot S_r)\thinspace f_r, \qquad\nabla V\cdot z = 1 \tag{5.7}
+\lambda\thinspace z = \sum_r S_r f_r(z), \qquad c_r = (\nabla V\cdot S_r)\thinspace f_r, \qquad\nabla V\cdot z = 1 \qquad\qquad\text{(5.7)}
 $$
 
 Here $V(z)$ is the prospects of a cell with contents $z$, and its gradient $\nabla V$ is the worth of one more molecule of each kind. A step has control in proportion to the worth of what it makes, less the worth of what it uses.
@@ -65,7 +65,7 @@ Here $V(z)$ is the prospects of a cell with contents $z$, and its gradient $\nab
 Let $\varepsilon^{r}_ {i} = \partial\ln f_{r}/\partial\ln z_{i}$ be the elasticity of step $r$ towards substance $i$. Since $\nabla V$ is a left eigenvector of the linearised motion,
 
 $$
-\sum_r C_r\thinspace\varepsilon^r_i = z_i\thinspace\frac{\partial V}{\partial z_i} \tag{5.8}
+\sum_r C_r\thinspace\varepsilon^r_i = z_i\thinspace\frac{\partial V}{\partial z_i} \qquad\qquad\text{(5.8)}
 $$
 
 **The right side is the fraction of the cell’s worth held in substance $i$.** In the classical connectivity theorem it is zero. The difference is dilution: a growing cell must keep filling its pools. These fractions add up to one over all substances, which is the sum rule again, because the elasticities of a rate of degree one add up to one.
@@ -75,7 +75,7 @@ For a pool through which the flow passes once, the fraction is of the order of t
 The classical flux theorems are the limit of slow growth. Hold the enzymes of a pathway fixed, and let each molecule of product add a small amount $\eta$ of new cell. Then
 
 $$
-\lambda= \eta\thinspace j + O(\eta^2) \tag{5.9}
+\lambda= \eta\thinspace j + O(\eta^2) \qquad\qquad\text{(5.9)}
 $$
 
 where $j$ is the flux. The shares of control of growth become those of the flux, they add up to one, and (5.8) becomes zero for every pool. This holds for a single fluctuating enzyme molecule as well as for a large pathway.
@@ -85,7 +85,7 @@ where $j$ is the flux. The shares of control of growth become those of the flux,
 Equation (5.4) is a derivative. Let the change now be as large as we please, from $L$ to $L'$, and let primes mark the new steady state. Multiply $L'n' = \lambda'n'$ from the left by the old $v$. Without approximation,
 
 $$
-\lambda' - \lambda= \frac{v\thinspace(L'-L)\thinspace n'}{v\cdot n'} \tag{5.10}
+\lambda' - \lambda= \frac{v\thinspace(L'-L)\thinspace n'}{v\cdot n'} \qquad\qquad\text{(5.10)}
 $$
 
 **The effect of a large change is the change in the rates, valued by the prospects of the old cell, in the population of the new one.** Control theory is the case $n' \approx n$. The contributions of the several steps still add up exactly.
@@ -95,7 +95,7 @@ The right side is an average, over states, of the gain $g_{i} = [v(L'-L)]_ {i}/v
 For a large cell the same law reads
 
 $$
-\lambda' - \lambda= \sum_r \big[f'_ r(z') - f_r(z')\big]\thickspace  S_r\cdot\nabla\ln V(z') \tag{5.11}
+\lambda' - \lambda= \sum_r \big[f'_ r(z') - f_r(z')\big]\  S_r\cdot\nabla\ln V(z') \qquad\qquad\text{(5.11)}
 $$
 
 Here $V$ is needed at the new composition $z'$, away from the old steady state. It can be measured there without making the change: bring an old cell to that composition and count the descendants it leaves. The law is silent if $V(z') = 0$, that is, if the old cell could not live from the new composition.
@@ -105,13 +105,13 @@ Here $V$ is needed at the new composition $z'$, away from the old steady state. 
 Equation (5.10) needs the new population. A bound needs only the old ancestry. Let $h_{i} = n'_ {i}/n_{i}$, and let $F$ be the flow $v_{j}L_{ji}n_{i}$ of ancestors from state $i$ to state $j$. The new steady state satisfies
 
 $$
-\lambda' = \sum_{i\to j} F_{ji}\thinspace\frac{k'}{k}\thinspace\frac{h_i}{h_j} \thickspace-\thickspace  \sum_r k'_ r T_r
+\lambda' = \sum_{i\to j} F_{ji}\thinspace\frac{k'}{k}\thinspace\frac{h_i}{h_j} \ -\  \sum_r k'_ r T_r
 $$
 
 with the sum taken over the separate events. An arithmetic mean is never less than a geometric one. In the geometric mean the factors $h$ cancel, because ancestors enter each state as often as they leave it. With $J$ the sum of the $J_{r}$,
 
 $$
-\lambda' \thickspace\ge\thickspace  J\thinspace\prod_r\Big(\frac{k'_ r}{k_r}\Big)^{J_r/J} \thickspace-\thickspace  \sum_r k'_ r\thinspace T_r \tag{5.12}
+\lambda' \ \ge\  J\thinspace\prod_r\Big(\frac{k'_ r}{k_r}\Big)^{J_r/J} \ -\  \sum_r k'_ r\thinspace T_r \qquad\qquad\text{(5.12)}
 $$
 
 This holds for any change of any number of rates. It is exact when all rates change together, and when only a uniform death rate changes. For small changes it gives back (5.6).
@@ -125,7 +125,7 @@ Figure 5.1 shows it for one step of a small cell with invented rates.
 One may go further. Let $N_{r}$ count the events of kind $r$ along an old line of descent during a time $t$, and let $A_{r}$ be the chance number of them for unit rate constant. Then
 
 $$
-\lambda' - \lambda= \lim_{t\to\infty}\frac{1}{t}\thinspace\ln\Big\langle\prod_r \Big(\frac{k'_ r}{k_r}\Big)^{N_r} e^{-(k'_ r-k_r)A_r} \Big\rangle\tag{5.13}
+\lambda' - \lambda= \lim_{t\to\infty}\frac{1}{t}\thinspace\ln\Big\langle\prod_r \Big(\frac{k'_ r}{k_r}\Big)^{N_r} e^{-(k'_ r-k_r)A_r} \Big\rangle\qquad\qquad\text{(5.13)}
 $$
 
 The average is over the ancestry of the unchanged cell. **The response to every large change is already written in the histories of the cell before the change.** This is the counterpart of finding a free energy difference by averaging over one of the two states, and it has the same weakness: for a large change the average is ruled by rare histories.
@@ -147,7 +147,7 @@ What can’t be escaped is information. A derivative needs the old steady state 
 Its weakness can be stated. If step $r$ occurs $N$ times in the ancestry per generation and its rate changes by the small fraction $\delta$, the bound falls below the estimate from (5.4) by up to about $J_{r}\delta^{2}/2$. That is small compared with $\lambda$ only if
 
 $$
-\delta\thickspace\ll\thickspace  \sqrt{\frac{2\ln2}{N}} \tag{5.14}
+\delta\ \ll\  \sqrt{\frac{2\ln2}{N}} \qquad\qquad\text{(5.14)}
 $$
 
 So the bound is informative for rare events, such as dividing, starting a round of copying or switching state. It is empty for a reaction that runs billions of times per generation. Such reactions must first be averaged out, which leaves an $L$ among slow states whose rates may depend on $k$ in any way. The bound then applies to those rates.
@@ -204,7 +204,7 @@ Since $\ln\lambda= \tfrac12\thinspace\ln a + \tfrac12\thinspace\ln b$, each step
 The part that does the making is not used up, so count each event as adding one new part and taking nothing away. Then $T = 0$ for both steps, and by (5.6) $J_{1} = J_{2} = \lambda/2$, with sum $J = \lambda$. The bound (5.12) reads
 
 $$
-\lambda' \thickspace\ge\thickspace  \lambda\thinspace\Big(\frac{a'}{a}\Big)^{1/2}\Big(\frac{b'}{b}\Big)^{1/2} = \sqrt{a'b'}
+\lambda' \ \ge\  \lambda\thinspace\Big(\frac{a'}{a}\Big)^{1/2}\Big(\frac{b'}{b}\Big)^{1/2} = \sqrt{a'b'}
 $$
 
 and the right side is the exact $\lambda'$. Along any line of descent the two steps alternate strictly, whatever the rates, so the ancestry of the old system is also that of the new.
@@ -214,7 +214,7 @@ One may also count the maker as taken away and returned. This adds the same amou
 **5.2 A step to remove.** Let step $r$ be abolished, $k'_ {r} = 0$, with the other rates unchanged. If $J_{r} = 0$, its factor in the product has the exponent zero and equals one. The product is then one, and
 
 $$
-\lambda' \thickspace\ge\thickspace  J - \sum_{q\neq r} k_q T_q = \lambda+ k_r T_r \thickspace\ge\thickspace  \lambda
+\lambda' \ \ge\  J - \sum_{q\neq r} k_q T_q = \lambda+ k_r T_r \ \ge\  \lambda
 $$
 
 using $\lambda= J - \Sigma kT$. Growth can’t slow, and it speeds up by at least the exposure of the ancestors to the step. Death is the obvious example.
@@ -224,19 +224,19 @@ If $J_{r} > 0$ the product contains the factor 0 raised to a positive power, and
 **5.3 Le Chatelier.** Since $e^{y} \ge1 + y$, the first term of (5.12) is at least $J + \Sigma J_{r}\thinspace\ln(k'_ {r}/k_{r})$. With $\lambda= J - \Sigma k_{r}T_{r}$ this gives the simpler form. Exchange the two cells, so that $J'$ and $T'$ belong to the ancestry of the changed one:
 
 $$
-\lambda- \lambda' \thickspace\ge\thickspace  \sum_r \Big[ -J'_ r \ln\frac{k'_ r}{k_r} + (k'_ r - k_r)\thinspace T'_ r \Big]
+\lambda- \lambda' \ \ge\  \sum_r \Big[ -J'_ r \ln\frac{k'_ r}{k_r} + (k'_ r - k_r)\thinspace T'_ r \Big]
 $$
 
 The sum of the two inequalities is
 
 $$
-\sum_r \Big[ (J'_ r - J_r)\ln\frac{k'_ r}{k_r} - (k'_ r - k_r)(T'_ r - T_r) \Big] \thickspace\ge\thickspace  0
+\sum_r \Big[ (J'_ r - J_r)\ln\frac{k'_ r}{k_r} - (k'_ r - k_r)(T'_ r - T_r) \Big] \ \ge\  0
 $$
 
 Let a single rate be raised, and let $\bar{k} = (k' - k)/\ln(k'/k)$, a mean that lies between $k$ and $k'$. Then
 
 $$
-J' - J \thickspace\ge\thickspace  \bar k\thinspace(T' - T)
+J' - J \ \ge\  \bar k\thinspace(T' - T)
 $$
 
 The number of times the step occurs, less $\bar{k}$ times the exposure to it, can’t fall. If the ancestors of the new cell are more exposed to the step, it must also occur more often in their past. If it occurs less often, they must have been less exposed to it. **When a step is made faster, the surviving lines come to use it more or to avoid it.** For a rate of death, $J = J' = 0$, and the result is that ancestors avoid the states in which death has become more likely.

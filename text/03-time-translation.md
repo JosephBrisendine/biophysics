@@ -7,13 +7,13 @@ The theory of entropy production is built on steady states, which look the same 
 Consider cells in a large bath held at fixed composition, far enough apart to act independently. Let $n_{x}$ be the mean number of cells in internal state $x$. Independence makes the dynamics linear:
 
 $$
-\frac{dn}{dt} = L\thinspace n \tag{3.1}
+\frac{dn}{dt} = L\thinspace n \qquad\qquad\text{(3.1)}
 $$
 
 The matrix $L$ does not depend on time. In steady growth $n$ is its leading eigenvector, with eigenvalue $\lambda$, and
 
 $$
-n(t+\tau) = e^{\lambda\tau}\thinspace  n(t) \tag{3.2}
+n(t+\tau) = e^{\lambda\tau}\thinspace  n(t) \qquad\qquad\text{(3.2)}
 $$
 
 Time translation therefore acts as a rescaling. Every ratio is constant and no total is. The ordinary steady state is the special case $\lambda= 0$, where the rescaling is trivial.
@@ -27,13 +27,13 @@ The entry $L_{\gamma x}$ is the mean rate at which a cell in state $x$ yields ce
 Every microscopic step can run backwards. The reverse of division is the fusion of two cells. In a dilute bath fusion is extremely rare, but its rate is not zero, and that is all the argument needs. The rates of a step and its reverse are tied together by the free energy the step dissipates, $\sigma$, measured in units of $kT$:
 
 $$
-\frac{L_{yx}}{L_{xy}} = e^{\sigma_{yx}} \tag{3.3}
+\frac{L_{yx}}{L_{xy}} = e^{\sigma_{yx}} \qquad\qquad\text{(3.3)}
 $$
 
 Let $G$ be the free energy of a cell. For a step that takes free energy $w$ from food, $\sigma= w - (G_{\gamma} - G_{x})$. For division of $x$ into $y$ and a sister $z$, the sister joins the bath, so
 
 $$
-\sigma= G_x - G_y - \mu_z, \qquad\mu_z = G_z + \ln(c_z v_0) \tag{3.4}
+\sigma= G_x - G_y - \mu_z, \qquad\mu_z = G_z + \ln(c_z v_0) \qquad\qquad\text{(3.4)}
 $$
 
 where $c$ is the concentration of such cells in the bath and $v_{0}$ is a fixed reference volume. The dilute limit is $c \to0$. There $\sigma$ for division grows without bound, but only as the logarithm of the dilution.
@@ -41,13 +41,13 @@ where $c$ is the concentration of such cells in the bath and $v_{0}$ is a fixed 
 Now follow one line of descent through states $x_{0}$, $x_{1}$, …, $x_{m}$, waiting a time $\tau_{i}$ in each. The expected number of descendants with this history is a product of exponential waiting factors and entries of $L$:
 
 $$
-N[\gamma] = e^{\sum_i L_{x_i x_i}\tau_i}\thinspace\prod_i L_{x_{i+1}x_i} \tag{3.5}
+N[\gamma] = e^{\sum_i L_{x_i x_i}\tau_i}\thinspace\prod_i L_{x_{i+1}x_i} \qquad\qquad\text{(3.5)}
 $$
 
 The reversed history waits the same times in the same states, so the exponential factors are identical. They cancel in the ratio, and equation (3.3) gives
 
 $$
-\frac{N[\gamma]}{N[\tilde\gamma]} = e^{\sigma[\gamma]} \tag{3.6}
+\frac{N[\gamma]}{N[\tilde\gamma]} = e^{\sigma[\gamma]} \qquad\qquad\text{(3.6)}
 $$
 
 **The fluctuation theorem holds for expected numbers of descendants, exactly as it does for probabilities.** Conservation of probability was never needed. Death is included even when it is strictly one-way, because it enters only through the waiting factors. The dissipation of the dying cells themselves is not counted in $\sigma$, which follows only lines that survive.
@@ -57,13 +57,13 @@ $$
 Weight each descendant by $e^{-\chi\sigma}$, where $\sigma$ is the total dissipated along its history. The weighted count obeys equation (3.1) with a modified matrix, whose off-diagonal entries are
 
 $$
-L_{yx}(\chi) = L_{yx}\thinspace e^{-\chi\sigma_{yx}} \tag{3.7}
+L_{yx}(\chi) = L_{yx}\thinspace e^{-\chi\sigma_{yx}} \qquad\qquad\text{(3.7)}
 $$
 
 and whose diagonal is unchanged. Equation (3.3) turns $\chi\to1 - \chi$ into a transposition, $L(1 - \chi) = L(\chi)^{T}$. A matrix and its transpose have the same eigenvalues. Let $\Lambda(\chi)$ be the leading one, the growth rate of the weighted count. Then
 
 $$
-\Lambda(\chi) = \Lambda(1-\chi) \tag{3.8}
+\Lambda(\chi) = \Lambda(1-\chi) \qquad\qquad\text{(3.8)}
 $$
 
 ![Figure 3.1](../figures/growth-symmetry.png)
@@ -73,7 +73,7 @@ $$
 At $\chi= 0$ the weight is 1, so $\Lambda(0) = \lambda$. The symmetry then fixes the other end:
 
 $$
-\sum_{\text{descendants}} e^{-\sigma} \thickspace\sim\thickspace  e^{\lambda t} \tag{3.9}
+\sum_{\text{descendants}} e^{-\sigma} \ \sim\  e^{\lambda t} \qquad\qquad\text{(3.9)}
 $$
 
 In an ordinary steady state the average of $e^{-\sigma}$ stays of order one for ever. Here the sum over descendants keeps pace with their number. The one statement contains the other, with $\lambda= 0$.
@@ -81,7 +81,7 @@ In an ordinary steady state the average of $e^{-\sigma}$ stays of order one for 
 The second law follows from the shape of the curve. $\Lambda(\chi)$ is convex, and a convex function symmetric about $\chi= \tfrac12$ cannot rise at $\chi= 0$. The slope there is minus the mean rate of dissipation along the histories of the cells now alive, so
 
 $$
-\dot\sigma= -\Lambda'(0) \thickspace\ge\thickspace  0 \tag{3.10}
+\dot\sigma= -\Lambda'(0) \ \ge\  0 \qquad\qquad\text{(3.10)}
 $$
 
 ## 3.4 Division turns scale into number
@@ -91,13 +91,13 @@ A lump of growing matter has $\sigma= W - \Delta G$, where $W$ is the free energ
 Now let the matter come in cells. Along any line of descent the contents double and halve, and so stay bounded. All of the growth leaves as finished cells, one sister at each division. After $K$ divisions, with newborn cells all alike,
 
 $$
-\sigma= W - K\mu+ (\text{bounded}) \tag{3.11}
+\sigma= W - K\mu+ (\text{bounded}) \qquad\qquad\text{(3.11)}
 $$
 
 The rescaling in equation (3.2) has become an integer. A cell is an engine that returns to its starting point once per division, and its product is another cell. Equation (3.10) then bounds its fuel:
 
 $$
-\langle W\rangle\thickspace\ge\thickspace  \mu\thinspace\langle K\rangle\tag{3.12}
+\langle W\rangle\ \ge\  \mu\thinspace\langle K\rangle\qquad\qquad\text{(3.12)}
 $$
 
 For each division a cell must take in at least the free energy of one newborn cell in the bath. This is the second law for replication.
@@ -109,7 +109,7 @@ What is counted matters. If one daughter is chosen at random at each division, a
 Suppose a full-grown cell can become two newborn cells by several routes, with rates $a_{i}$ and reverse rates $b_{i} = a_{i}e^{-\sigma_{i}}$. The total rate of fusing back, divided by the total rate of dividing, is the average of $e^{-\sigma}$ over routes. Since the exponential is convex,
 
 $$
-\langle\sigma_{\text{div}}\rangle\thickspace\ge\thickspace  \ln\frac{\text{rate of dividing}}{\text{rate of fusing back}} \tag{3.13}
+\langle\sigma_{\text{div}}\rangle\ \ge\  \ln\frac{\text{rate of dividing}}{\text{rate of fusing back}} \qquad\qquad\text{(3.13)}
 $$
 
 Fusion requires two cells to meet, so its rate is proportional to their concentration. **Each tenfold dilution raises the least dissipation per division by $2.3\thinspace kT$.** One-way division is the limit of infinite dilution. It would cost infinite free energy, and the dilute world approaches it only logarithmically.
@@ -136,7 +136,7 @@ The stored energy is a function of state, so it joins the bounded term in equati
 **Topology.** The bending energy of a closed fluid membrane contains a term that depends only on how many closed surfaces there are. For a membrane with no preferred curvature, one sphere becoming two costs
 
 $$
-\Delta G = 4\pi(2\kappa+ \bar\kappa) \tag{3.14}
+\Delta G = 4\pi(2\kappa+ \bar\kappa) \qquad\qquad\text{(3.14)}
 $$
 
 whatever its size. Here $\kappa$ is the bending stiffness and $\bar{\kappa}$ the stiffness against changes of topology. With $\kappa= 20\thinspace kT$ and $\bar{\kappa} = -0.9\thinspace\kappa$ this is about $280\thinspace kT$. It is the one contribution that belongs to membranes alone, and it appears once per division, like $\mu$.
@@ -178,7 +178,7 @@ P(M\to M+1) = M\thinspace e^{-kMt}\thinspace(1-e^{-kt}), \qquad P(M\to M-1) = (M
 $$
 
 $$
-\frac{P(M\to M+1)}{P(M\to M-1)} = \frac{M}{M-1}\thickspace e^{\thinspace x-kt}
+\frac{P(M\to M+1)}{P(M\to M-1)} = \frac{M}{M-1}\ e^{\thinspace x-kt}
 $$
 
 This is not $e^{x}$ even at the start, and it falls as time passes. A lump that has gained has a larger rate of gaining again, and so is less likely to be found just one part up. The fluctuation theorem in its familiar form compares equal gains and losses from one starting point. That form needs a system that looks the same after a step, and a growing lump doesn’t.

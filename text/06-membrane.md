@@ -9,7 +9,7 @@ The membrane is described by its permeabilities $P$, one for each substance, and
 Let the bath be held, let nothing react, and wait. Every substance that can cross moves until its free energy per particle is the same on both sides:
 
 $$
-\ln c^{\rm in}_ i + q_i\psi= \ln c^{\rm out}_ i, \qquad\psi= \frac{e(\varphi_{\rm in}-\varphi_{\rm out})}{kT} \tag{6.1}
+\ln c^{\rm in}_ i + q_i\psi= \ln c^{\rm out}_ i, \qquad\psi= \frac{e(\varphi_{\rm in}-\varphi_{\rm out})}{kT} \qquad\qquad\text{(6.1)}
 $$
 
 Here $q_{i}$ is the charge of substance $i$. The permeabilities have dropped out. They decide how long the wait is, and not where it ends.
@@ -17,7 +17,7 @@ Here $q_{i}$ is the charge of substance $i$. The permeabilities have dropped out
 The end state need not be uniform. Suppose the inside holds particles that can’t cross, at concentration $X$, each with charge $-q$, in a bath with a salt of single charges at concentration $c_{0}$. Neutrality of the inside then requires
 
 $$
-\sinh\psi= -\frac{qX}{2c_0} \tag{6.2}
+\sinh\psi= -\frac{qX}{2c_0} \qquad\qquad\text{(6.2)}
 $$
 
 This is Donnan’s equilibrium. There is a voltage, and there are unequal concentrations of every ion. Yet no ion gains anything by crossing, so the voltage can drive nothing. **A voltage is not a battery.** What can do work is the distance from (6.1), and at rest that distance is zero.
@@ -25,7 +25,7 @@ This is Donnan’s equilibrium. There is a voltage, and there are unequal concen
 Water crosses too. The solutes inside outnumber those outside by
 
 $$
-X + 2c_0(\cosh\psi- 1) \thickspace>\thickspace  0 \tag{6.3}
+X + 2c_0(\cosh\psi- 1) \ >\  0 \qquad\qquad\text{(6.3)}
 $$
 
 which is positive for any $X$, charged or not. Water enters, $X$ falls, and the sum stays positive however far it falls. **A soft bag of contents in a bath whose solutes all cross has no equilibrium short of bursting.** Something must oppose the water: a stiff wall, a solute outside that can’t enter, or a process that is not at equilibrium.
@@ -41,7 +41,7 @@ When can a membrane move a substance from one side to the other, with the substa
 Near equilibrium the second argument is Curie’s principle. Write the flow $J$ and the rate of burning $r$ as linear in the two forces, the free energy $\Delta\mu$ gained by crossing inwards and the free energy $A$ released by the fuel:
 
 $$
-J = \mathcal L_{11}\thinspace\Delta\mu+ \mathcal L_{12}\thinspace A, \qquad r = \mathcal L_{12}\thinspace\Delta\mu+ \mathcal L_{22}\thinspace A \tag{6.4}
+J = \mathcal L_{11}\thinspace\Delta\mu+ \mathcal L_{12}\thinspace A, \qquad r = \mathcal L_{12}\thinspace\Delta\mu+ \mathcal L_{22}\thinspace A \qquad\qquad\text{(6.4)}
 $$
 
 Reflection reverses $J$ and $\Delta\mu$ but not $r$ and $A$. Hence $\mathcal{L}_ {12} = 0$ unless the membrane has two different faces.
@@ -53,13 +53,13 @@ Reflection reverses $J$ and $\Delta\mu$ but not $r$ and $A$. Hence $\mathcal{L}_
 Let food be present in the bath at concentration $c_{0}$, and let the inside turn food into contents. Count the contents in units of food, at concentration $m$. They leak out with permeability $P_{p}$, into a bath that has none, and food enters with permeability $P_{f}$. In steady growth at rate $\lambda$, inflow equals growth times the amount held:
 
 $$
-\lambda\thinspace(m + c) = s\thinspace\big[P_f\thinspace(c_0 - c) - P_p\thinspace m\big] \tag{6.5}
+\lambda\thinspace(m + c) = s\thinspace\big[P_f\thinspace(c_0 - c) - P_p\thinspace m\big] \qquad\qquad\text{(6.5)}
 $$
 
 The food inside, $c$, lies below $c_{0}$ by as much as the reactions can draw it down. At best $c$ is negligible, and then growth is possible if and only if
 
 $$
-\frac{P_f}{P_p} \thickspace>\thickspace  \frac{m}{c_0} \tag{6.6}
+\frac{P_f}{P_p} \ >\  \frac{m}{c_0} \qquad\qquad\text{(6.6)}
 $$
 
 **A membrane must be at least as selective as the cell is concentrated.** Size does not enter, and neither does the speed of the reactions. A smaller cell gains food faster in proportion to its surface, and loses its contents faster in the same proportion. If the reactions can’t draw food down to nothing, $c_{0}$ in (6.6) is replaced by $c_{0} - c$.
@@ -69,7 +69,7 @@ Condition (6.6) says what the boundary is for. The food’s free energy is avail
 When (6.6) is well satisfied, size sets the pace:
 
 $$
-\lambda\thickspace<\thickspace  \frac{s\thinspace P_f\thinspace c_0}{m}, \qquad\text{or for a sphere}\qquad R \thickspace<\thickspace  \frac{3P_f\thinspace c_0}{\lambda\thinspace  m} \tag{6.7}
+\lambda\ <\  \frac{s\thinspace P_f\thinspace c_0}{m}, \qquad\text{or for a sphere}\qquad R \ <\  \frac{3P_f\thinspace c_0}{\lambda\thinspace  m} \qquad\qquad\text{(6.7)}
 $$
 
 The permeability to food limits the speed of growth. The ratio of permeabilities decides whether there is any.
@@ -79,7 +79,7 @@ The permeability to food limits the speed of growth. The ratio of permeabilities
 Consider a substance that crosses the membrane but is neither made nor used. Its concentration inside obeys
 
 $$
-\frac{dc}{dt} = Ps\thinspace(c_0 - c) - \lambda c, \qquad c = \frac{c_0}{1 + \lambda/Ps} \tag{6.8}
+\frac{dc}{dt} = Ps\thinspace(c_0 - c) - \lambda c, \qquad c = \frac{c_0}{1 + \lambda/Ps} \qquad\qquad\text{(6.8)}
 $$
 
 A growing cell holds it below its level in the bath. New volume appears and has to be filled, and filling takes time. **Growth acts as a pump that drives everything outwards at the rate $\lambda$, whatever it is.** A growing cell is therefore never at the equilibrium (6.1), even for substances it ignores.
@@ -87,7 +87,7 @@ A growing cell holds it below its level in the bath. New volume appears and has 
 This pump opposes the water. Let the contents be uncharged, and let water cross freely, so that $X + c = c_{0}$. With (6.8),
 
 $$
-X = c_0\thinspace\frac{\lambda}{\lambda+ Ps} \tag{6.9}
+X = c_0\thinspace\frac{\lambda}{\lambda+ Ps} \qquad\qquad\text{(6.9)}
 $$
 
 The concentration of the contents is now definite. No wall and no pump was needed. The cell takes in water until its contents are diluted to the level that its own growth can hold. Fast growth past a tight membrane gives a dense cell, and slow growth past a leaky one gives a dilute one (Figure 6.1, left).
@@ -99,7 +99,7 @@ The concentration of the contents is now definite. No wall and no pump was neede
 As $\lambda$ goes to zero, so does $X$, and the volume grows without bound. **A bare cell that stops growing swells until it bursts.** The time it has is set by its spare surface. Let contents and membrane both stop increasing when the volume is $V$, and let the membrane be able to enclose at most $\xi V$. Solute now leaks in and water follows it, so that $V^{2}$ rises linearly, and the limit is reached after
 
 $$
-t = \frac{\xi^2 - 1}{2}\left(\frac{1}{\lambda} + \frac{1}{Ps}\right) \tag{6.10}
+t = \frac{\xi^2 - 1}{2}\left(\frac{1}{\lambda} + \frac{1}{Ps}\right) \qquad\qquad\text{(6.10)}
 $$
 
 where $\lambda$ is the rate at which it had been growing. A cell about to divide into two spheres has $\xi= \sqrt{2}$, and $t$ is at least $1/2\lambda$, about 0.7 of a generation. A newborn sphere has $\xi= 1$ and no time at all.
@@ -111,7 +111,7 @@ For a bare cell, then, standing still is not a resting state. To stop growing an
 Equation (6.8) also gives the speed at which the inside follows the bath. A disturbance decays at the rate
 
 $$
-k = Ps + \lambda\tag{6.11}
+k = Ps + \lambda\qquad\qquad\text{(6.11)}
 $$
 
 A tight membrane makes this small, but never smaller than $\lambda$. No concentration in a growing cell outlasts a generation unless something restores it.
@@ -119,7 +119,7 @@ A tight membrane makes this small, but never smaller than $\lambda$. No concentr
 *Shelter.* Let the bath fluctuate with correlation time $\tau$. The relative variance inside is that outside multiplied by
 
 $$
-\frac{k\tau}{1 + k\tau} \tag{6.12}
+\frac{k\tau}{1 + k\tau} \qquad\qquad\text{(6.12)}
 $$
 
 The inside averages over the changes that are faster than itself. Conditions there are steadier than anywhere in the bath.
@@ -127,7 +127,7 @@ The inside averages over the changes that are faster than itself. Conditions the
 *Ratchets.* The average need not be the ordinary one. Take a membrane with no fuel and two identical faces, through which the flow is
 
 $$
-J = g(c_0) - g(c) \tag{6.13}
+J = g(c_0) - g(c) \qquad\qquad\text{(6.13)}
 $$
 
 with $g$ any increasing function. For a simple leak $g$ is proportional to $c$. For a carrier that saturates, $g$ bends down. For a substance that crosses in pairs, $g$ is proportional to $c^{2}$ and bends up. In a steady bath all of these end at $c = c_{0}$, as they must.
@@ -135,7 +135,7 @@ with $g$ any increasing function. For a simple leak $g$ is proportional to $c$. 
 Now let $c_{0}$ vary quickly compared with the inside, and neglect growth. Then $c$ hardly moves, the flow must vanish on average, and
 
 $$
-g(c) = \big\langle g(c_0)\big\rangle\tag{6.14}
+g(c) = \big\langle g(c_0)\big\rangle\qquad\qquad\text{(6.14)}
 $$
 
 **The inside is a mean of the outside, and the membrane decides which mean.** If $g$ bends up, the inside settles above the average of the bath. If $g$ bends down, it settles below. Only a membrane with $g$ proportional to $c$ is indifferent (Figure 6.1, right).
@@ -149,7 +149,7 @@ The limits of the ratchet are equally plain. By (6.14) the inside never exceeds 
 A membrane with capacitance $C$ per unit area holds the charge $C\Delta\varphi$. Charge moves when ions cross, and so does concentration, but the two settle at very different speeds. Let the ions that cross have total concentration $c$ and permeability $P$. The voltage settles in the time $CkT/(e^{2}Pc)$ and the composition in the time $1/(Ps)$. The ratio is
 
 $$
-\frac{\tau_{\rm voltage}}{\tau_{\rm composition}} = \frac{s\thinspace C\thinspace kT}{e^2 c} \tag{6.15}
+\frac{\tau_{\rm voltage}}{\tau_{\rm composition}} = \frac{s\thinspace C\thinspace kT}{e^2 c} \qquad\qquad\text{(6.15)}
 $$
 
 The permeability has cancelled. **Voltage is fast and composition is slow, however leaky or tight the membrane.** The ratio is, up to a factor of order one, the fraction of the ions that must cross to change the voltage by $kT/e$. For a cell of radius 0.5 µm with 0.2 M of ions it is $8 \times10^{-5}$.
@@ -157,13 +157,13 @@ The permeability has cancelled. **Voltage is fast and composition is slow, howev
 The voltage can therefore be found at each moment by holding the composition fixed and asking that no net current flow. If the field inside the membrane is uniform, the inward flow of an ion is
 
 $$
-J_i = P_i\thinspace  q_i\psi\thickspace\frac{c^{\rm out}_ i - c^{\rm in}_ i\thinspace e^{q_i\psi}}{e^{q_i\psi} - 1} \tag{6.16}
+J_i = P_i\thinspace  q_i\psi\ \frac{c^{\rm out}_ i - c^{\rm in}_ i\thinspace e^{q_i\psi}}{e^{q_i\psi} - 1} \qquad\qquad\text{(6.16)}
 $$
 
 For ions of single charge, with no pump that carries current, zero total current gives Goldman’s formula:
 
 $$
-\psi= \ln\frac{\sum_+ P_i\thinspace c^{\rm out}_ i + \sum_- P_i\thinspace c^{\rm in}_ i}{\sum_+ P_i\thinspace c^{\rm in}_ i + \sum_- P_i\thinspace c^{\rm out}_ i} \tag{6.17}
+\psi= \ln\frac{\sum_+ P_i\thinspace c^{\rm out}_ i + \sum_- P_i\thinspace c^{\rm in}_ i}{\sum_+ P_i\thinspace c^{\rm in}_ i + \sum_- P_i\thinspace c^{\rm out}_ i} \qquad\qquad\text{(6.17)}
 $$
 
 The most permeant ion has the largest say. A cell that opens a channel to one ion moves its voltage towards that ion’s equilibrium, at almost no cost in ions.
@@ -171,7 +171,7 @@ The most permeant ion has the largest say. A cell that opens a channel to one io
 A growing cell needs a net current after all, because it adds membrane that must be charged. In steady growth that current per unit area is
 
 $$
-i = \lambda\thinspace  C\thinspace\Delta\varphi\tag{6.18}
+i = \lambda\thinspace  C\thinspace\Delta\varphi\qquad\qquad\text{(6.18)}
 $$
 
 It is about one elementary charge per square micrometre per second, and can be neglected in (6.17).
@@ -183,7 +183,7 @@ It is about one elementary charge per square micrometre per second, and can be n
 Let a cell keep an uncharged substance at $c$, above its level $c_{0}$ in the bath. What leaks out and what growth dilutes must both be replaced, and each particle brought in costs at least $\ln(c/c_{0})$. The least power, per unit volume, is
 
 $$
-\dot w = \big[\thinspace Ps\thinspace(c - c_0) + \lambda\thinspace c\thinspace\big]\thinspace\ln\frac{c}{c_0} \tag{6.19}
+\dot w = \big[\thinspace Ps\thinspace(c - c_0) + \lambda\thinspace c\thinspace\big]\thinspace\ln\frac{c}{c_0} \qquad\qquad\text{(6.19)}
 $$
 
 The two terms differ in kind. The first is dissipated, and is paid for as long as the difference is kept. The second is stored, and leaves as part of the next cell. Their ratio is $(Ps/\lambda)(1 - c_{0}/c)$. **Leaks are dear to a slow cell and cheap to a fast one.** At rest only the leak remains, and it alone sets the cost of staying as one is.
@@ -258,7 +258,7 @@ $$
 The reaction stops at $c = c_{w}$, and therefore
 
 $$
-r \thickspace<\thickspace  c_w\thinspace(\lambda+ P_w s) = c_w\Big(\lambda+ \frac{3P_w}{R}\Big)
+r \ <\  c_w\thinspace(\lambda+ P_w s) = c_w\Big(\lambda+ \frac{3P_w}{R}\Big)
 $$
 
 with the last form for a sphere. The smaller the cell, the more surface it has for each unit of volume, and the faster it can burn. Growth helps as well, because new volume makes room for waste. At rest this help is gone, and only the membrane can remove waste.
@@ -300,7 +300,7 @@ To obtain a flow $J$, a cell with controlled insertion needs $J/j$ pumps, and on
 **6.5 Curvature.** When $R$ is infinite the two faces are alike, and $\mathcal{L}_ {12}$ is zero by reflection. Turning the membrane inside out changes $R$ to $-R$ and changes the sign of $\mathcal{L}_ {12}$. So the leading term is odd in $1/R$, and the only length to compare $R$ with is the thickness $d$. Dimensions then suggest
 
 $$
-\mathcal L_{12} \thickspace\sim\thickspace  \frac{d}{R}\thinspace\sqrt{\mathcal L_{11}\thinspace\mathcal L_{22}}
+\mathcal L_{12} \ \sim\  \frac{d}{R}\thinspace\sqrt{\mathcal L_{11}\thinspace\mathcal L_{22}}
 $$
 
 up to a numerical factor. The square root is the natural unit, since the second law requires $\mathcal{L}_ {12}^{2} \le\mathcal{L}_ {11}\mathcal{L}_ {22}$. With $d = 4$ nm the ratio $d/R$ is 0.8% for $R = 0.5$ µm and 20% for $R = 20$ nm. Curvature alone is of no use to a bacterium. It might matter for vesicles some tens of nanometres across, whose membrane is lopsided simply because it is closed.

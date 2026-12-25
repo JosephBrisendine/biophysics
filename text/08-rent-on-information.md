@@ -9,19 +9,19 @@ Information is in nats and free energy in units of $kT$, as in Chapter 7.
 Let a cell of kind $s$ multiply at the rate $g_{s}$, counting every birth, right or wrong, less deaths. By errors of copying it yields cells of kind $t$ at the rate $k_{ts}$. Cells are independent, in a large bath. The number $n_{s}$ of kind $s$ then obeys
 
 $$
-\frac{dn_s}{dt} = g_s n_s + \sum_{t\neq s}\big(k_{st}\thinspace n_t - k_{ts}\thinspace n_s\big) \tag{8.1}
+\frac{dn_s}{dt} = g_s n_s + \sum_{t\neq s}\big(k_{st}\thinspace n_t - k_{ts}\thinspace n_s\big) \qquad\qquad\text{(8.1)}
 $$
 
 The errors alone, with every $g$ equal, would carry a line at random from kind to kind. Call this the free line. Give each history $\gamma$, the sequence of kinds a line passes through, the probability $p_{0}[\gamma]$ it would have in the free line. Selection changes only the number of cells that share the history:
 
 $$
-N[\gamma] = N_0\thinspace p_0[\gamma]\thinspace\exp\negthinspace\int_0^T g\thinspace dt \tag{8.2}
+N[\gamma] = N_0\thinspace p_0[\gamma]\thinspace\exp\negthinspace\int_0^T g\thinspace dt \qquad\qquad\text{(8.2)}
 $$
 
 Now take all the cells alive at time $T$, trace each back to its ancestor at time 0 (Figure 8.1), and let $p[\gamma]$ be the share with history $\gamma$. Dividing (8.2) by the total number $N_{T}$ gives
 
 $$
-\ln\frac{p[\gamma]}{p_0[\gamma]} = \int_0^T g\thinspace dt \thickspace-\thickspace  \ln\frac{N_T}{N_0} \tag{8.3}
+\ln\frac{p[\gamma]}{p_0[\gamma]} = \int_0^T g\thinspace dt \ -\  \ln\frac{N_T}{N_0} \qquad\qquad\text{(8.3)}
 $$
 
 ![Figure 8.1](../figures/two-readings.png)
@@ -35,7 +35,7 @@ Average this over the surviving lines. The left side becomes a relative entropy,
 In steady growth each term of (8.3) is proportional to time. Let $a_{s}$ be the fraction of time that surviving lines spent as kind $s$ (the $v_{s}n_{s}$ of Chapter 5), and let $\rho$ be the relative entropy per unit time. Then
 
 $$
-\lambda= \langle g\rangle_a - \rho, \qquad\rho= \lim_{T\to\infty}\frac{1}{T}\thinspace D\big(p\thinspace\Vert \thinspace p_0\big)\thickspace\ge\thickspace0 \tag{8.4}
+\lambda= \langle g\rangle_a - \rho, \qquad\rho= \lim_{T\to\infty}\frac{1}{T}\thinspace D\big(p\thinspace\Vert \thinspace p_0\big)\ \ge\ 0 \qquad\qquad\text{(8.4)}
 $$
 
 The ancestors multiplied at the mean rate $\langle g\rangle_{a}$. The population grows only at $\lambda$. **The difference is the rent $\rho$, and one nat of information costs one nat of growth.** No exchange rate is needed between the two, because both count cells.
@@ -43,7 +43,7 @@ The ancestors multiplied at the mean rate $\langle g\rangle_{a}$. The population
 The surviving lines also make the best of the bargain. For any other way of moving among the kinds, with occupation $b$ and information rate $\rho[b]$,
 
 $$
-\lambda= \max_b\thinspace\big(\langle g\rangle_b - \rho[b]\big) \tag{8.5}
+\lambda= \max_b\thinspace\big(\langle g\rangle_b - \rho[b]\big) \qquad\qquad\text{(8.5)}
 $$
 
 Growth is a compromise between living as the best kinds and paying to stay there.
@@ -51,7 +51,7 @@ Growth is a compromise between living as the best kinds and paying to stay there
 When the errors obey detailed balance, $q_{s}k_{ts} = q_{t}k_{st}$, the rent has a closed form:
 
 $$
-\rho= \tfrac12\sum_{s\neq t}\Big(\sqrt{a_s\thinspace k_{ts}}-\sqrt{a_t\thinspace k_{st}}\Big)^2 \tag{8.6}
+\rho= \tfrac12\sum_{s\neq t}\Big(\sqrt{a_s\thinspace k_{ts}}-\sqrt{a_t\thinspace k_{st}}\Big)^2 \qquad\qquad\text{(8.6)}
 $$
 
 With $\theta= \sqrt{a}$ and errors that act as unbiased diffusion with coefficient $D_{k}$, this is $D_{k}\int(\nabla\theta)^{2}$, and (8.5) is the variational principle for the ground state of a quantum particle in the potential $-g$. **The rent is the zero-point energy of a lineage.** A particle can’t be confined without kinetic energy, and a line can’t be confined to a few kinds without rent.
@@ -63,7 +63,7 @@ Let $u$ be the total error rate of the best kind and $g_{\mathrm{max}}$ its rate
 *Stay at the best kind.* A line that never leaves it pays $u$, so $\lambda\ge g_{\mathrm{max}} - u$. The shortfall from the best, $g_{\mathrm{max}} - \lambda$, is what population genetics calls the load. Since no ancestor does better than $g_{\mathrm{max}}$,
 
 $$
-0 \thickspace\le\thickspace  \rho\thickspace\le\thickspace  g_{\max}-\lambda\thickspace\le\thickspace  u \tag{8.7}
+0 \ \le\  \rho\ \le\  g_{\max}-\lambda\ \le\  u \qquad\qquad\text{(8.7)}
 $$
 
 A line never pays more than its error rate. The three are equal when every error is fatal. The rent is less when a damaged copy can still leave descendants.
@@ -71,7 +71,7 @@ A line never pays more than its error rate. The three are equal when every error
 *Pay nothing.* A free line occupies the kinds in proportions $q$ and has no rent, so $\lambda\ge\langle g\rangle_{q}$. Hence
 
 $$
-\rho\thickspace\le\thickspace  \langle g\rangle_a - \langle g\rangle_q \tag{8.8}
+\rho\ \le\  \langle g\rangle_a - \langle g\rangle_q \qquad\qquad\text{(8.8)}
 $$
 
 **Information is never held at a loss.** What it earns in growth is at least its rent. For weak selection it earns exactly twice its rent. As errors become more frequent the margin closes, and there the information is let go (Figure 8.2, left). This is Eigen’s error threshold.
@@ -79,7 +79,7 @@ $$
 *Do without one part.* Let a part be written in $n$ letters, each miscopied at the rate $\varepsilon$, and let any error destroy it. Cells that have it multiply faster by $\Delta$. Lines that keep it grow at $\Delta - n\varepsilon$ relative to lines that have lost it. The part is kept if
 
 $$
-\Delta > n\thinspace\varepsilon\tag{8.9}
+\Delta > n\thinspace\varepsilon\qquad\qquad\text{(8.9)}
 $$
 
 This is the housekeeping information of a part. Its size is set by the length of the instructions and the accuracy of copying. The benefit doesn’t enter: a part that is worth more is not dearer to keep.
@@ -89,13 +89,13 @@ This is the housekeeping information of a part. Its size is set by the length of
 Let conditions change, so that $g$ depends on time. At each moment the cell has a steady growth rate $\lambda(t)$, with the rent already deducted. Growth that falls short of its integral is the excess:
 
 $$
-X = \int_0^T \lambda(t)\thinspace dt \thickspace-\thickspace  \ln\frac{N_T}{N_0} \tag{8.10}
+X = \int_0^T \lambda(t)\thinspace dt \ -\  \ln\frac{N_T}{N_0} \qquad\qquad\text{(8.10)}
 $$
 
 The rent is paid for as long as the information is held. The excess is paid for changing it. To bound $X$, let $p_{s}$ be the shares of the living population and measure its distance from the free line by
 
 $$
-I_2 = \ln\sum_s \frac{p_s^2}{q_s} \tag{8.11}
+I_2 = \ln\sum_s \frac{p_s^2}{q_s} \qquad\qquad\text{(8.11)}
 $$
 
 This is an information, Rényi’s of order two. It is zero when $p = q$, and it is $\ln(1/q)$ for a population of a single kind.
@@ -103,7 +103,7 @@ This is an information, Rényi’s of order two. It is zero when $p = q$, and it
 Suppose again that the errors obey detailed balance. In the variables $\varphi_{s} = n_{s}/\sqrt{q_{s}}$, equation (8.1) reads $d\varphi/dt = A(t)\varphi$ with $A$ symmetric, and $\lambda(t)$ is the largest eigenvalue of $A$. The length of $\varphi$ can’t grow faster than that. The square of the length is $N^{2}\thinspace\exp(I_{2})$, so
 
 $$
-X \thickspace\ge\thickspace  \tfrac12\thinspace\Delta I_2 \tag{8.12}
+X \ \ge\  \tfrac12\thinspace\Delta I_2 \qquad\qquad\text{(8.12)}
 $$
 
 **No program of selection gains information for less than half a nat of growth per nat of $I_{2}$.** This is a Clausius inequality. It holds for any course of conditions and any starting population, and it becomes an equality when the change is slow. A slow cycle therefore costs nothing beyond rent.
@@ -111,7 +111,7 @@ $$
 Haste costs more. Switch selection on suddenly in a population that nothing has selected, and $X$ is the whole of $I_{2}$, twice the least (Figure 8.2, right). For one good kind present at a small share $f$, with rare errors, the sudden price is
 
 $$
-X = \ln\frac1f \tag{8.13}
+X = \ln\frac1f \qquad\qquad\text{(8.13)}
 $$
 
 This is Haldane’s cost of selection. It is the price of finding a part, paid once.
@@ -125,13 +125,13 @@ This is Haldane’s cost of selection. It is the price of finding a part, paid o
 Rearrange (8.10) as an account of the number of cells:
 
 $$
-\ln N_T = \Phi - X, \qquad\Phi = \ln N_0 + \int_0^T\big(\langle g\rangle_a - \rho\big)\thinspace dt \tag{8.14}
+\ln N_T = \Phi - X, \qquad\Phi = \ln N_0 + \int_0^T\big(\langle g\rangle_a - \rho\big)\thinspace dt \qquad\qquad\text{(8.14)}
 $$
 
 Here $\langle g\rangle_{a}$ and $\rho$ take their steady values for the conditions at each moment. $\Phi$ is the search potential: the logarithm of the cells in hand, plus all the growth left over after rent. The chance that any line survives can’t exceed the expected number of survivors, so
 
 $$
-\Pr(\text{survival}) \thickspace\le\thickspace  e^{\thinspace\Phi - X} \tag{8.15}
+\Pr(\text{survival}) \ \le\  e^{\thinspace\Phi - X} \qquad\qquad\text{(8.15)}
 $$
 
 **A population can’t expect to find what costs more than its search potential.** A population whose steady growth rate is zero has only $\ln N_{0}$ to spend. By (8.12), it can’t expect to raise $I_{2}$ by more than $2\thinspace\ln N_{0}$.
@@ -153,13 +153,13 @@ Growing matter carries its own clock. Each turn runs from birth through growth a
 A family tree can be read in two directions. To read it down, start from a founder and follow either daughter with equal chance at each division. A line with $K$ divisions then has weight $2^{-K}$. To read it up, start from any living cell with equal chance, so that every line has weight $1/N$. For one founder and no deaths,
 
 $$
-\frac{p_{\text{up}}}{p_{\text{down}}} = \frac{2^K}{N} = e^{K\ln2-\lambda T} \tag{8.16}
+\frac{p_{\text{up}}}{p_{\text{down}}} = \frac{2^K}{N} = e^{K\ln2-\lambda T} \qquad\qquad\text{(8.16)}
 $$
 
 Read down, the lists change by errors alone. Read up, they are those of the lines that lasted. Let $\langle\tau\rangle$ be the mean time between divisions, read up. The average of the logarithm of (8.16), per generation, is $\ln2 - \lambda\langle\tau\rangle$. With deaths allowed, the same quantity splits without remainder into three costs, none of them negative:
 
 $$
-\ln2 - \lambda\langle\tau\rangle= r + r_\tau+ r_d \tag{8.17}
+\ln2 - \lambda\langle\tau\rangle= r + r_\tau+ r_d \qquad\qquad\text{(8.17)}
 $$
 
 The first, $r$, is the information that separates the lists read up from the lists read down. It is the rent per generation. The second is the same quantity for the timing of divisions, since lines that happened to divide early are over-represented among the living. The third is the mean of −ln(chance of living to divide).
@@ -167,7 +167,7 @@ The first, $r$, is the information that separates the lists read up from the lis
 If every kind divides on a fixed schedule and none dies, the last two vanish, and
 
 $$
-r = \ln2 - \lambda\langle\tau\rangle, \qquad\rho= \frac{r}{\langle\tau\rangle} \tag{8.18}
+r = \ln2 - \lambda\langle\tau\rangle, \qquad\rho= \frac{r}{\langle\tau\rangle} \qquad\qquad\text{(8.18)}
 $$
 
 **The rent is then the whole difference between reading a family tree up and reading it down.** In general it is the part of the difference that is written in the lists. Cells of a single kind that divide at irregular times show a difference and pay no rent.
@@ -175,7 +175,7 @@ $$
 Since no term in (8.17) is negative, a population that isn’t shrinking obeys
 
 $$
-r \thickspace\le\thickspace  \ln2 \tag{8.19}
+r \ \le\  \ln2 \qquad\qquad\text{(8.19)}
 $$
 
 **A cell that divides in two can pay at most one bit of rent per generation.** When errors are fatal this says that, on average, at least one of the two daughters must be sound.
@@ -193,13 +193,13 @@ So far a list has been no more than the name of a kind. In fact it is written in
 Let no sequence outlast a turn, and let each working one leave $M$ finished copies. Let $n_{\ast}$ of its letters be essential, so that the function is lost if any of them is wrong, and let each letter be miscopied with chance $\varepsilon$. A copy works with chance $(1 - \varepsilon)$ to the power $n_{\ast}$. The rent per turn is therefore
 
 $$
-r = n_\ast\ln\frac{1}{1-\varepsilon} \thickspace\approx\thickspace  n_\ast\thinspace\varepsilon\tag{8.20}
+r = n_\ast\ln\frac{1}{1-\varepsilon} \ \approx\  n_\ast\thinspace\varepsilon\qquad\qquad\text{(8.20)}
 $$
 
 It is the logarithm of a ratio of two counts, copies made to copies that work, and it grows in proportion to the length. The argument of Section 8.7 holds with $M$ branches in place of two. If each cell keeps the same number of the sequence and turns and generations keep step, then
 
 $$
-r \thickspace\le\thickspace  \ln M - \lambda\langle\tau\rangle\tag{8.21}
+r \ \le\  \ln M - \lambda\langle\tau\rangle\qquad\qquad\text{(8.21)}
 $$
 
 The rent on a sequence can be paid in two ways: by the cells, which then grow more slowly, or by making more copies inside each cell. For cells to double every generation, each working sequence must leave $2e^{r}$ copies. If the copier can’t tell a working sequence from a ruined one, the ruined ones take their share of its work, and $M$ falls.
@@ -207,7 +207,7 @@ The rent on a sequence can be paid in two ways: by the cells, which then grow mo
 At best the cells only hold their number, $\lambda= 0$, and then
 
 $$
-n_\ast  \thickspace\le\thickspace  \frac{\ln M}{\varepsilon} \tag{8.22}
+n_\ast  \ \le\  \frac{\ln M}{\varepsilon} \qquad\qquad\text{(8.22)}
 $$
 
 This is Eigen’s limit on the length of a message. **The one bit of Section 8.7 has become a length: with two copies a turn, no more than $0.7/\varepsilon$ essential letters can be kept.** More copies help little, because they enter as a logarithm. A thousand copies a turn allow only ten times the length that two do. Better copying helps in proportion (Figure 8.3).
@@ -215,7 +215,7 @@ This is Eigen’s limit on the length of a message. **The one bit of Section 8.7
 What a sequence says doesn’t matter, only how much of it must be right. The essential letters, from an alphabet of $m$, hold $n_{\ast}\thinspace\ln m$ nats. The ratio of the rent to the information it keeps is
 
 $$
-\frac{r}{n_\ast\ln m} \thickspace\approx\thickspace  \frac{\varepsilon}{\ln m} \tag{8.23}
+\frac{r}{n_\ast\ln m} \ \approx\  \frac{\varepsilon}{\ln m} \qquad\qquad\text{(8.23)}
 $$
 
 per turn, whatever the length. The second law is almost indifferent to accuracy. The rent on a nat depends on little else.
@@ -223,7 +223,7 @@ per turn, whatever the length. The second law is almost indifferent to accuracy.
 *Tolerance.* Letters that may be anything cost nothing, and $n_{\ast}$ leaves them out. More generally, let many sequences of $n$ letters work equally well and all others fail. Let $\nu$ be the share of single changes that do no harm, averaged over the working sequences alive. For rare errors the loss per copy, and so the rent, is
 
 $$
-r \thickspace\approx\thickspace  n\thinspace\varepsilon\thinspace(1-\nu) \tag{8.24}
+r \ \approx\  n\thinspace\varepsilon\thinspace(1-\nu) \qquad\qquad\text{(8.24)}
 $$
 
 so $n(1 - \nu)$ takes the place of $n_{\ast}$ in (8.22). Working sequences breed best where most of their neighbours also work, and the living gather there. They pay less than a working sequence chosen at random would.
@@ -309,7 +309,7 @@ To compare earnings with rent, scale the best $\beta$ by a factor $z$. The brack
 **8.3 Seasons in reverse.** Use the variables $\varphi_{s} = n_{s}/\sqrt{q_{s}}$ of Section 8.4. In season $i$ the matrix $A_{i}$ is symmetric, and so is its effect over the season, $U_{i} = \exp(A_{i}t_{i})$. A population that nothing has selected has $n_{s} = N_{0}q_{s}$, or $\varphi= N_{0}\sqrt{q}$. The total number is $N = \Sigma\sqrt{q_{s}}\varphi_{s}$. After the seasons 1 to $m$,
 
 $$
-\frac{N_T}{N_0} = \sqrt q\thickspace U_m \cdots U_2\thinspace U_1\thinspace\sqrt q
+\frac{N_T}{N_0} = \sqrt q\ U_m \cdots U_2\thinspace U_1\thinspace\sqrt q
 $$
 
 where $\sqrt{q}$ stands at both ends as a vector. This is a single number, so it equals its own transpose. Transposing reverses the order of symmetric matrices and changes nothing else, which proves the statement. Both conditions are needed. If errors circulate, the matrices aren’t symmetric. If the population starts with a history of selection, the vectors at the two ends differ.
@@ -355,7 +355,7 @@ The reason is plain. When the best kind moves with the errors, the stray copies 
 **8.6 The old sequence.** After one turn a working sequence is represented by $S + Cf$ working ones on average. Cells that only hold their number need $S + Cf \ge1$, and cells that double need $S + Cf \ge2$. With $f = \exp(-n_{\ast}\varepsilon)$ the two conditions are
 
 $$
-n_\ast\thinspace\varepsilon\thickspace\le\thickspace  \ln\frac{C}{1-S}, \qquad n_\ast\thinspace\varepsilon\thickspace\le\thickspace  \ln\frac{C}{2-S}
+n_\ast\thinspace\varepsilon\ \le\  \ln\frac{C}{1-S}, \qquad n_\ast\thinspace\varepsilon\ \le\  \ln\frac{C}{2-S}
 $$
 
 For $S = 0$ these are (8.22) and (8.21) with $M = C$. For $S = 1$ the first condition always holds: a sequence that never falls apart is never lost, however badly it is copied. But it is then one object that lasts, and not a message that is passed on. As soon as the cells grow it is diluted. The second condition becomes $n_{\ast}\varepsilon\le\ln C$, and the limit on length is back.

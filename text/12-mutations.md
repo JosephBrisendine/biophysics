@@ -9,7 +9,7 @@ The landscape is that of Chapter 11: the share $\Omega(\xi)$ of all sequences th
 Let sequence $s$ multiply at the rate $g_{s}$, and let it be miscopied as $t$ with the small chance $k_{ts}$ per turn. Its share $p_{s}$ of a large population obeys
 
 $$
-\frac{dp_s}{dt} = (g_s - \langle g\rangle)\thinspace p_s + \sum_{t}\big(k_{st}\thinspace p_t - k_{ts}\thinspace p_s\big) \tag{12.1}
+\frac{dp_s}{dt} = (g_s - \langle g\rangle)\thinspace p_s + \sum_{t}\big(k_{st}\thinspace p_t - k_{ts}\thinspace p_s\big) \qquad\qquad\text{(12.1)}
 $$
 
 where $\langle g\rangle$ is the mean over the cloud. Add the same amount to every $g_{s}$, even one that varies in time, and nothing changes. **Only differences of growth move a cloud.** Whether the population as a whole grows, holds or dwindles can’t be seen from inside it.
@@ -21,13 +21,13 @@ The rates $g_{s}$ are taken as given in this chapter. They say what the surround
 Let a miscopied letter be redrawn from the bath, with the chance $\kappa$ for each letter and each turn. The bath supplies letter $a$ with the share $q_{a}$, and $q(s)$ is the product of the shares of the letters of $s$. If $s$ and $t$ differ in one place, then $k_{ts}$ is $\kappa$ times the share of the new letter, and
 
 $$
-q_s\thinspace k_{ts} = q_t\thinspace k_{st} \tag{12.2}
+q_s\thinspace k_{ts} = q_t\thinspace k_{st} \qquad\qquad\text{(12.2)}
 $$
 
 Now sort sequences by what they do. Let $J(\xi\to\xi')$ be the mean chance that one error takes a sequence of quality $\xi$ to quality $\xi'$, averaged over the sequences with $\xi$. Adding up (12.2) gives
 
 $$
-\Omega(\xi)\thinspace J(\xi\to\xi') = \Omega(\xi')\thinspace J(\xi'\to\xi) \tag{12.3}
+\Omega(\xi)\thinspace J(\xi\to\xi') = \Omega(\xi')\thinspace J(\xi'\to\xi) \qquad\qquad\text{(12.3)}
 $$
 
 Errors that spoil a function and errors that improve it stand in a fixed ratio, and the ratio is set by designability alone. If the sequences one step better are a million times fewer than those as good as the present one, then a step up is a million times rarer than the step back. **What is hard to find is easy to lose, and for the same reason.** There is no separate rate for improvement. To make improvement easier, by a richer landscape or by more errors, is to make loss easier too.
@@ -37,7 +37,7 @@ That errors destroy is thus not a law of its own. For a poor sequence most error
 *The push.* If single errors change $\xi$ by small amounts, (12.3) becomes a statement about drift and diffusion. Let $D_{\xi}$ be half the mean square change of $\xi$ per turn, and let it be the same for all $\xi$. Then $\xi$ drifts at the mean rate
 
 $$
-\langle\dot\xi\rangle_{\text{errors}} = D_\xi\thinspace\frac{d\ln\Omega}{d\xi} \tag{12.4}
+\langle\dot\xi\rangle_{\text{errors}} = D_\xi\thinspace\frac{d\ln\Omega}{d\xi} \qquad\qquad\text{(12.4)}
 $$
 
 This is the Einstein relation. The logarithm of $\Omega$ is an entropy, and errors push along its gradient, as thermal motion does. No single error has a direction. There are only more sequences on one side than on the other.
@@ -49,13 +49,13 @@ Equation (12.4) gives a way to measure a landscape without searching it: make si
 Let $z$ be any property of a sequence. From (12.1), its mean over the cloud changes as
 
 $$
-\frac{d\langle z\rangle}{dt} = \operatorname{Cov}(g,z) + \langle\dot z\rangle_{\text{errors}} \tag{12.5}
+\frac{d\langle z\rangle}{dt} = \operatorname{Cov}(g,z) + \langle\dot z\rangle_{\text{errors}} \qquad\qquad\text{(12.5)}
 $$
 
 This is the Price equation, and it is exact. The first term is all that selection can do. A covariance can’t exceed the product of the two spreads, so
 
 $$
-\Big|\frac{d\langle z\rangle}{dt}\Big|_{\text{selection}} \le\thickspace  \sigma_z\thinspace\sigma_g \tag{12.6}
+\Big|\frac{d\langle z\rangle}{dt}\Big|_{\text{selection}} \le\  \sigma_z\thinspace\sigma_g \qquad\qquad\text{(12.6)}
 $$
 
 **Selection has no force of its own. It moves the cloud by means of the differences already in it.** A cloud of one sequence can’t move at all, however steep the slope it stands on. With $z = g$, (12.5) says that selection raises the mean growth at a rate equal to its variance, which is Fisher’s theorem.
@@ -63,7 +63,7 @@ $$
 Equation (12.5) is not yet an equation of motion. To follow the mean one needs the spread, to follow the spread one needs the skewness, and so on without end. It closes in one important case. Let growth be a sum over places, $g(s) = \Sigma h_{i}(s_{i})$, and let the letters at different places be independent at the start. Then they stay independent, and the share $x_{a}$ of letter a at each place obeys
 
 $$
-\frac{dx_a}{dt} = \big(h_a - \bar h\big)\thinspace x_a + \kappa\thinspace(q_a - x_a), \qquad\bar h=\sum_b h_b x_b \tag{12.7}
+\frac{dx_a}{dt} = \big(h_a - \bar h\big)\thinspace x_a + \kappa\thinspace(q_a - x_a), \qquad\bar h=\sum_b h_b x_b \qquad\qquad\text{(12.7)}
 $$
 
 with nothing neglected. A cloud over $m^{n}$ sequences is then described by $n(m - 1)$ numbers. If places act together, or if the cloud is small, the letters become correlated, and (12.7) is only approximate.
@@ -75,13 +75,13 @@ The mean growth of a cloud can fall. Start with the best sequence alone, and err
 Write $\varphi_{s} = p_{s}/\sqrt{q_{s}}$. By (12.2), the equation of motion in these variables has a symmetric matrix $A$, up to the overall growth. Define
 
 $$
-\Lambda = \frac{\sum_{st}\varphi_s A_{st}\varphi_t}{\sum_s \varphi_s^2} = \langle g\rangle_b - \rho[b], \qquad b_s = \frac{\varphi_s^2}{\sum_t \varphi_t^2} \tag{12.8}
+\Lambda = \frac{\sum_{st}\varphi_s A_{st}\varphi_t}{\sum_s \varphi_s^2} = \langle g\rangle_b - \rho[b], \qquad b_s = \frac{\varphi_s^2}{\sum_t \varphi_t^2} \qquad\qquad\text{(12.8)}
 $$
 
 Here $\rho[b]$ is the rent that a line would pay to live with the occupations $b$. A short calculation gives $d\Lambda/dt = 2(\langle A^{2}\rangle- \langle A\rangle^{2})$, with averages in the state $\varphi$. This is twice a variance, so
 
 $$
-\frac{d\Lambda}{dt}\thickspace\ge\thickspace0 \tag{12.9}
+\frac{d\Lambda}{dt}\ \ge\ 0 \qquad\qquad\text{(12.9)}
 $$
 
 and $\Lambda$ comes to rest at the growth rate $\lambda$, the greatest value it can have. Chapter 8 found that $\lambda$ is the maximum of growth less rent. **Here we see the cloud climb to that maximum by itself, and never turn back.** What rises is neither growth nor information but growth after rent.
@@ -95,7 +95,7 @@ Let all sequences with $\xi$ above some value $\xi_{0}$ do equally well, and let
 Take the smooth landscape of a sum of many small contributions, a Gaussian $\Omega$ of width $\sigma$, with $\xi$ measured from its middle. By (12.4) the density $n(\xi)$ of the cloud obeys
 
 $$
-\frac{\partial n}{\partial t} = D_\xi\frac{\partial}{\partial\xi}\Big(\frac{\partial n}{\partial\xi} + \frac{\xi}{\sigma^2}\thinspace n\Big), \qquad n(\xi_0)=0 \tag{12.10}
+\frac{\partial n}{\partial t} = D_\xi\frac{\partial}{\partial\xi}\Big(\frac{\partial n}{\partial\xi} + \frac{\xi}{\sigma^2}\thinspace n\Big), \qquad n(\xi_0)=0 \qquad\qquad\text{(12.10)}
 $$
 
 and after some time dies away as $e^{-rt}$, where $r$ is the rent. For some places of the edge the solution is simple:
@@ -114,7 +114,7 @@ As the function gets rarer, the working sequences crowd towards the edge, and th
 The rent approaches
 
 $$
-r \thickspace\to\thickspace  \frac{D_\xi}{2\sigma^2}\thinspace I \tag{12.11}
+r \ \to\  \frac{D_\xi}{2\sigma^2}\thinspace I \qquad\qquad\text{(12.11)}
 $$
 
 for rare functions. With two equal letters this is exactly the least that the inequality of Chapter 11 allows, and with four it is within a tenth of it. On a smooth landscape, a rare function is about as cheap to keep as its rarity permits.
@@ -132,7 +132,7 @@ Equation (12.1) is for a population without end. In a real one, chance decides w
 Suppose a new sequence appears with the advantage $\Delta$, and let $x$ be its share. In one turn $x$ grows on average by $\Delta x(1 - x)$, with a variance of $x(1 - x)/N$. The mean of $e^{-2N\Delta x}$ then doesn’t change, because the two effects cancel. In the end $x$ is either 0 or 1. Starting from a single copy, $x = 1/N$, the chance that it takes over is therefore
 
 $$
-\pi(\Delta) = \frac{1-e^{-2\Delta}}{1-e^{-2N\Delta}} \tag{12.12}
+\pi(\Delta) = \frac{1-e^{-2\Delta}}{1-e^{-2N\Delta}} \qquad\qquad\text{(12.12)}
 $$
 
 A good change of small effect usually fails: its chance is about $2\Delta$. A change with no effect succeeds with the chance $1/N$. A bad change can succeed as well, if $2N|\Delta|$ is not large. An advantage smaller than $1/2N$ isn’t seen.
@@ -140,7 +140,7 @@ A good change of small effect usually fails: its chance is about $2\Delta$. A ch
 *The neutral walk.* Changes that do no harm arise in the whole population at the rate $Nu_{0}$ per turn, where $u_{0}$ is the chance of such a change per copy. Each takes over with the chance $1/N$. So the sequence of the population changes at the rate
 
 $$
-N u_0\cdot\frac1N = u_0 \tag{12.13}
+N u_0\cdot\frac1N = u_0 \qquad\qquad\text{(12.13)}
 $$
 
 The number has dropped out. **A sequence that is free to change does so at the rate at which it is miscopied, in a population of any size.** It has nowhere to go and no way to stay. It wanders among all the sequences that will do, and after about $1/\kappa$ turns nothing at a free place recalls what was there before. Evolution is, for the most part, a random walk through the sequences that work.
@@ -150,7 +150,7 @@ The number has dropped out. **A sequence that is free to change does so at the r
 If errors are so rare that each is lost or has taken over before the next arrives, the whole population is at one sequence at a time, and steps from one to another. It goes from $s$ to $t$ at the rate $N k_{ts}\thinspace\pi(g_{t} - g_{s})$. From (12.12), $\pi(\Delta)/\pi(-\Delta)$ is $e^{2N\Delta}$, for small $\Delta$ and with $N$ in place of $N - 1$. Together with (12.2) this is detailed balance, and after a long time the population is found at $s$ with the probability
 
 $$
-P_s \thickspace\propto\thickspace  q_s\thinspace e^{\thinspace2N g_s} \tag{12.14}
+P_s \ \propto\  q_s\thinspace e^{\thinspace2N g_s} \qquad\qquad\text{(12.14)}
 $$
 
 **This is Boltzmann’s distribution, with growth in place of the negative energy, and $2N$ in place of the inverse temperature.** A small population is hot. It wanders over the whole landscape and hardly feels the hills. A large one is cold, and sits on the peaks. A single sequence, too, has an entropy: it is the logarithm of the share of sequences that do as well.
@@ -158,7 +158,7 @@ $$
 Like every such distribution, (12.14) makes a certain quantity as large as possible:
 
 $$
-\langle g\rangle_P - \frac{1}{2N}\sum_s P_s\ln\frac{P_s}{q_s} \tag{12.15}
+\langle g\rangle_P - \frac{1}{2N}\sum_s P_s\ln\frac{P_s}{q_s} \qquad\qquad\text{(12.15)}
 $$
 
 It is growth less the price of information, once more. For a population without end the price was the rent. For a small one it is $1/2N$ per nat.
@@ -166,7 +166,7 @@ It is growth less the price of information, once more. For a population without 
 Now let a share $e^{-I}$ of sequences have a function that is worth $\Delta$. By (12.14) the function is present for more than half of the time if
 
 $$
-2N\Delta \thickspace>\thickspace  I \tag{12.16}
+2N\Delta \ >\  I \qquad\qquad\text{(12.16)}
 $$
 
 The advantage has to outweigh the sheer number of sequences that don’t work. For an additive function this says that each letter must earn its own place. A letter worth much less than $1/2N$ will be right no more often than chance would have it.
@@ -176,7 +176,7 @@ The advantage has to outweigh the sheer number of sequences that don’t work. F
 In a large population a function is lost if its advantage doesn’t cover its rent. In a small one it is lost if (12.16) fails. The first loss is an average, and happens to every cloud. The second is an accident, and must happen sooner or later. Put side by side, with the floor under the rent from Chapter 11,
 
 $$
-\Delta \thickspace>\thickspace  \frac{I}{2N} \quad(\text{few}), \qquad\qquad\Delta \thickspace>\thickspace  \rho\thickspace\ge\thickspace  \kappa\thinspace\alpha\thinspace I \quad(\text{many}) \tag{12.17}
+\Delta \ >\  \frac{I}{2N} \quad(\text{few}), \qquad\qquad\Delta \ >\  \rho\ \ge\  \kappa\thinspace\alpha\thinspace I \quad(\text{many}) \qquad\qquad\text{(12.17)}
 $$
 
 **Either way, a function must earn in proportion to its information.** The price of a nat is $1/2N$ or $\kappa\alpha$, whichever is the larger. They are equal at $N = 1/2\kappa\alpha$. Below that number more copies help. Above it only better copying does (Figure 12.1, right).
@@ -184,7 +184,7 @@ $$
 Condition (12.16) speaks of very long times. A population that already has the function may keep it for long without satisfying the condition for finding it again. Let $u$ be the chance per copy of losing the function. Then an accident happens after about
 
 $$
-T \thickspace\approx\thickspace  \frac{e^{2N\Delta}-1}{2N\Delta\thinspace u} \tag{12.18}
+T \ \approx\  \frac{e^{2N\Delta}-1}{2N\Delta\thinspace u} \qquad\qquad\text{(12.18)}
 $$
 
 turns. This has the form of an escape over a barrier, and it depends on $N$ exponentially. A few times $1/2N$ in advantage makes the difference between a function that is soon gone and one that lasts.
@@ -196,13 +196,13 @@ Let a large population stand on a long slope, where improvements worth $s$ each 
 By Fisher’s theorem the speed $v$ is the variance of $g$ in the cloud. In a population without end, a few sequences would at once be far ahead, and the variance would grow without limit. But sequences come in whole numbers. The front of the cloud is where the expected number falls to one. For a Gaussian cloud of variance $v$ this is at a height $\ell$ above the mean, with
 
 $$
-\ell^2 = 2v\ln N \tag{12.19}
+\ell^2 = 2v\ln N \qquad\qquad\text{(12.19)}
 $$
 
 The front moves when one of the few sequences there is improved. They multiply at the rate $\ell$ relative to the mean, and it takes them a time of about $\ln(s/u)/\ell$ to become numerous enough to yield a sequence one step better. So $v = s\ell/\ln(s/u)$. Eliminating $\ell$,
 
 $$
-v \thickspace\approx\thickspace  \frac{2s^2\thinspace\ln N}{\ln^2(s/u)} \tag{12.20}
+v \ \approx\  \frac{2s^2\thinspace\ln N}{\ln^2(s/u)} \qquad\qquad\text{(12.20)}
 $$
 
 The speed rises only as the logarithm of the number. Improvements that arise in different lines can’t be joined. They compete, and all but one of them are lost. **What limits a large population is not the supply of improvements but the fact that each sequence has only one parent.** If sequences exchange pieces, improvements at different places need not compete, letters become independent as in (12.7), and the speed can rise with the number itself.

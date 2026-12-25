@@ -7,7 +7,7 @@ A growing cell returns to itself enlarged. A machine returns to itself unchanged
 A machine takes part in a process and is not used up by it. After each turn it is back in the state it started from. Its own free energy has then returned to its first value, and
 
 $$
-\ln\frac{\text{forward turns}}{\text{backward turns}} = A - w \tag{10.1}
+\ln\frac{\text{forward turns}}{\text{backward turns}} = A - w \qquad\qquad\text{(10.1)}
 $$
 
 where $A$ is the free energy that the fuel gives up in a turn and $w$ is the free energy that the load gains. Nothing in (10.1) belongs to the machine. Its shape, the strength of its fold and the firmness of its grip have all cancelled.
@@ -21,13 +21,13 @@ The Second Law allows fuel to be burned beside a load without lifting it. For a 
 Consider a machine that can bind both. Among its states there are three kinds of cycle. In the first, one unit of fuel is burned and one unit of load is raised. In the second, fuel is burned and nothing is raised. In the third, load runs down and nothing is made. Let $C$, $F$ and $S$ be the net rates of these turns, with $S$ counted downhill. The flows of fuel and load are
 
 $$
-J_f = C + F, \qquad J_l = C - S \tag{10.2}
+J_f = C + F, \qquad J_l = C - S \qquad\qquad\text{(10.2)}
 $$
 
 and the free energy dissipated is what the fuel gives less what the load gains:
 
 $$
-D = J_f\thinspace A - J_l\thinspace w = C\thinspace(A - w) + F\thinspace A + S\thinspace w \thickspace\ge\thickspace  0 \tag{10.3}
+D = J_f\thinspace A - J_l\thinspace w = C\thinspace(A - w) + F\thinspace A + S\thinspace w \ \ge\  0 \qquad\qquad\text{(10.3)}
 $$
 
 Only the first cycle is wanted. The other two are downhill for any load between 0 and $A$, so they will run if they can, and no free energy needs to be spent to make them. **Coupling is a matter of what a machine refuses to do.** It consists in steps that are absent, or too slow to count.
@@ -43,13 +43,13 @@ How heavy a load should a tight machine carry? If it is too light, the free ener
 Let one step limit the rate, and let it be the step on which the load is moved. Raising the load slows the forward rate and hastens the backward one. How the two share it depends on how far the load has been moved when the barrier is reached. Call this fraction $\theta$:
 
 $$
-J = k\thinspace\big[e^{-\theta w} - e^{-A + (1-\theta)w}\big] \tag{10.4}
+J = k\thinspace\big[e^{-\theta w} - e^{-A + (1-\theta)w}\big] \qquad\qquad\text{(10.4)}
 $$
 
 The ratio of the two terms is $e^{A - w}$ for every $\theta$, as (10.1) requires. Thermodynamics is indifferent to $\theta$, but the power $Jw$ is not. If $\theta= 0$ the load is met only after the barrier has been passed, and the forward rate doesn’t feel it. Power is then greatest where
 
 $$
-A - w = \ln(1 + w) \tag{10.5}
+A - w = \ln(1 + w) \qquad\qquad\text{(10.5)}
 $$
 
 **A machine working at its greatest power need waste only a logarithm.** For $A = 20$ the best load is 17.1, and 2.9 is lost.
@@ -57,7 +57,7 @@ $$
 For larger $\theta$, when $\theta A$ is large, the best load is
 
 $$
-w \simeq\frac{1}{\theta} \tag{10.6}
+w \simeq\frac{1}{\theta} \qquad\qquad\text{(10.6)}
 $$
 
 however large $A$ is. A machine that must climb the whole load to reach its barrier delivers most power when it carries $1\thinspace kT$. The other 19 are lost. To carry a heavy load quickly, a machine must move first and take up the load afterwards. Thermal motion does the moving, and the fuel sees to it that the motion isn’t undone.
@@ -69,19 +69,19 @@ Near equilibrium none of this matters. The best load is then $A/2$ for every $\t
 A pump binds its load on one side of a membrane, where the concentration is $c_{o}$, and releases it on the other, where it is $c_{i}$. Raising one particle costs $w = \ln(c_{i}/c_{o})$. Let the machine have two shapes. In the first its site faces out and binds with dissociation constant $K_{1}$. In the second it faces in and binds with $K_{2}$. The **change of grip** is
 
 $$
-\Delta\varepsilon= \ln\frac{K_2}{K_1} \tag{10.7}
+\Delta\varepsilon= \ln\frac{K_2}{K_1} \qquad\qquad\text{(10.7)}
 $$
 
 A turn has two binding steps, one on each side, and two changes of shape, one with the load and one without. Add up what each pair gives:
 
 $$
-\text{both binding steps:}\thickspace\thickspace  \ln\frac{c_o}{K_1} + \ln\frac{K_2}{c_i} = \Delta\varepsilon- w, \qquad\text{both changes of shape:}\thickspace\thickspace  A - \Delta\varepsilon\tag{10.8}
+\text{both binding steps:}\ \  \ln\frac{c_o}{K_1} + \ln\frac{K_2}{c_i} = \Delta\varepsilon- w, \qquad\text{both changes of shape:}\ \  A - \Delta\varepsilon\qquad\qquad\text{(10.8)}
 $$
 
 The sum is $A - w$, as it must be. The grip has cancelled from the total but not from its parts. If neither pair is to run uphill,
 
 $$
-w \thickspace<\thickspace  \Delta\varepsilon\thickspace<\thickspace  A \tag{10.9}
+w \ <\  \Delta\varepsilon\ <\  A \qquad\qquad\text{(10.9)}
 $$
 
 **The change of grip lies between the load and the fuel.** The load is never pushed. It is held tightly where it is scarce and loosely where it is plentiful, and it comes and goes by itself. The fuel is spent on changing the hand. Outside the range (10.9) a pump may still turn, but it has to wait for chance to carry it over the uphill part.
@@ -91,19 +91,19 @@ $$
 Many machines can’t afford a change of grip, and hold with the same strength throughout. Let something arrive and bind at the rate $a$, be worked on at the rate $k$, and be released at the rate $r$. A grip of $\varepsilon$ slows release:
 
 $$
-r = r_0\thinspace e^{-\varepsilon} \tag{10.10}
+r = r_0\thinspace e^{-\varepsilon} \qquad\qquad\text{(10.10)}
 $$
 
 Release is wanted after the work and unwanted before it, but the grip can’t tell which is which. The mean time for a completed turn is
 
 $$
-\frac1J = \frac1a + \frac1k + \frac{r}{a k} + \frac1r \tag{10.11}
+\frac1J = \frac1a + \frac1k + \frac{r}{a k} + \frac1r \qquad\qquad\text{(10.11)}
 $$
 
 The third term is time lost to letting go too soon, the fourth to letting go too late. Together they are least when
 
 $$
-r = \sqrt{a\thinspace k}, \qquad\frac{1}{J} = \Big(\frac{1}{\sqrt a} + \frac{1}{\sqrt k}\Big)^2 \tag{10.12}
+r = \sqrt{a\thinspace k}, \qquad\frac{1}{J} = \Big(\frac{1}{\sqrt a} + \frac{1}{\sqrt k}\Big)^2 \qquad\qquad\text{(10.12)}
 $$
 
 **The best grip lets go at the geometric mean of the rate of arrival and the rate of work.** A machine that held as firmly as it could would stay stuck to its first customer.
@@ -119,7 +119,7 @@ The optimum is not sharp. Away from it, the last two terms of (10.11) grow as th
 Some machines do nothing but choose: one sequence among many, one letter out of four, one of two shapes. Picking one of $M$ equally likely states reduces the entropy of the machine by $\ln M$. The surroundings must gain at least as much, so
 
 $$
-\sigma\thickspace\ge\thickspace  \ln M \tag{10.13}
+\sigma\ \ge\  \ln M \qquad\qquad\text{(10.13)}
 $$
 
 which is $\ln2$ for each bit. How near can a real machine come, when thermal motion blurs its states?
@@ -127,13 +127,13 @@ which is $\ln2$ for each bit. How near can a real machine come, when thermal mot
 Let the machine have $m$ independent moving parts, each with one coordinate and one momentum. Thermal motion gives them the energy $N = m$ in all. In the space of these $2m$ variables, a state is not a point but a ball, whose squared radius is proportional to $N$. If the machine is primed with an energy $P$, which it dissipates in choosing, all its states lie in a ball whose squared radius is proportional to $P + N$. The number of small balls that fit into the large one is at most the ratio of their volumes, and its logarithm is
 
 $$
-\ln M \thickspace\le\thickspace  m\thinspace\ln\Big(1 + \frac PN\Big) \tag{10.14}
+\ln M \ \le\  m\thinspace\ln\Big(1 + \frac PN\Big) \qquad\qquad\text{(10.14)}
 $$
 
 This is Schneider’s **machine capacity**. It is Shannon’s formula for a noisy channel, with molecular parts in place of independent signals. In units of the bound (10.13), the efficiency of the choice is at most
 
 $$
-\eta= \frac{\ln(1+\rho)}{\rho}, \qquad\rho= \frac PN \tag{10.15}
+\eta= \frac{\ln(1+\rho)}{\rho}, \qquad\rho= \frac PN \qquad\qquad\text{(10.15)}
 $$
 
 It approaches one only when $\rho$ is small. But then the balls overlap: the state before the choice and the state after can’t be told apart. For the two to be distinct the energy must exceed the noise, $\rho> 1$. **A machine that can tell its own two states apart chooses with an efficiency of at most $\ln2$, or 69%.** Schneider found values near this for proteins that bind DNA and for the pigment of the eye.
@@ -149,7 +149,7 @@ By Section 10.1 the fold can’t help to drive the machine. It cancels from ever
 Let the chain fold at the rate $k_{f}$ and open at the rate $k_{u}$. Its stability is
 
 $$
-\Delta G = \ln\frac{k_f}{k_u} \tag{10.16}
+\Delta G = \ln\frac{k_f}{k_u} \qquad\qquad\text{(10.16)}
 $$
 
 **Stability is the logarithm of a ratio of two times**, that of staying folded to that of folding. It says nothing about either alone.
@@ -157,13 +157,13 @@ $$
 Let chains be made at the rate $h$, and let an open chain be destroyed at the rate $d$. A folded chain is safe. Growth dilutes both at the rate $\lambda$. In steady growth the folded amount $z$ is
 
 $$
-z = \frac{h\thinspace k_f/Q}{\lambda+ k_u\thinspace(d+\lambda)/Q}, \qquad Q = k_f + d + \lambda\tag{10.17}
+z = \frac{h\thinspace k_f/Q}{\lambda+ k_u\thinspace(d+\lambda)/Q}, \qquad Q = k_f + d + \lambda\qquad\qquad\text{(10.17)}
 $$
 
 When folding is much faster than either loss, and the fold is favoured, this is simply
 
 $$
-z = \frac{h}{\lambda+ d\thinspace e^{-\Delta G}} \tag{10.18}
+z = \frac{h}{\lambda+ d\thinspace e^{-\Delta G}} \qquad\qquad\text{(10.18)}
 $$
 
 If the cell didn’t grow, $z$ would increase as $e^{\Delta G}$, and a stable enough protein would fill the cell. Growth puts an end to this. **No fold, however stable, lets a cell hold more than $h/\lambda$.** The most that stability can do is to make a chain last until it is diluted, and by then the cell has had to make another in any case.
@@ -175,7 +175,7 @@ What is asked of a fold can now be written down. Every demand sets $k_{u}$ again
 *It must last.* The amount held is half of the most possible when
 
 $$
-\Delta G_1 = \ln\frac d\lambda\tag{10.19}
+\Delta G_1 = \ln\frac d\lambda\qquad\qquad\text{(10.19)}
 $$
 
 Below this the cell makes chains to destroy them. Above it, the fraction lost falls by a factor of $e$ for each further $kT$.
@@ -183,7 +183,7 @@ Below this the cell makes chains to destroy them. Above it, the fraction lost fa
 *It need not outlast the cell.* A fold opens less than once in the time $1/\lambda$ if
 
 $$
-\Delta G > \Delta G_2 = \ln\frac{k_f}\lambda\tag{10.20}
+\Delta G > \Delta G_2 = \ln\frac{k_f}\lambda\qquad\qquad\text{(10.20)}
 $$
 
 From here on the fate of open chains is of no consequence, because there are none. **Beyond $\Delta G_{2}$ growth is blind to stability.** For a one-hour doubling and folding at rates between 1 and $10^{4}$ per second, $\Delta G_{2}$ lies between 8.6 and $17.8\thinspace kT$, or 5 and 10.5 kcal/mol. The stabilities of most natural proteins are between 5 and 10.
@@ -191,13 +191,13 @@ From here on the fate of open chains is of no consequence, because there are non
 *It may have to open.* Some machines let go of what they hold by coming apart, wholly or in part, and folding again. If this happens at every turn, and $J$ turns are needed per unit time, then
 
 $$
-\Delta G < \ln\frac{k_f}J \tag{10.21}
+\Delta G < \ln\frac{k_f}J \qquad\qquad\text{(10.21)}
 $$
 
 Such a machine passes through the open state $J/\lambda$ times in its life, and each time it is destroyed with the chance $d/k_{f}$. It survives its own work only if
 
 $$
-k_f \thickspace>\thickspace  \frac{J\thinspace d}\lambda\tag{10.22}
+k_f \ >\  \frac{J\thinspace d}\lambda\qquad\qquad\text{(10.22)}
 $$
 
 **A fold has to be fast, not deep.** Depth is no protection to a machine that must open, but speed is. With one turn a second, and an open chain lasting a minute, a cell that doubles in an hour needs folding at 90 per second or faster.
@@ -211,7 +211,7 @@ What is made must sometimes be unmade: a protein that is no longer wanted, a cop
 Let a machine pull on the fold and supply the free energy $u$ while it opens. The opening and its reverse are now in the ratio $e^{u - \Delta G}$. The reverse is folding against the pull, which is no faster than folding freely. So opening proceeds at the rate $k_{f}\thinspace e^{u - \Delta G}$ at best, and to have it done at the rate $r$ takes
 
 $$
-u \thickspace\ge\thickspace  \Delta G - \ln\frac{k_f}{r} \tag{10.23}
+u \ \ge\  \Delta G - \ln\frac{k_f}{r} \qquad\qquad\text{(10.23)}
 $$
 
 **The price of undoing is the stability in excess of what time would undo for nothing.** For removal within a generation, $r = \lambda$, it is the stability beyond $\Delta G_{2}$. The same $kT$ that no longer protects the machine is the first that has to be paid for.
@@ -221,7 +221,7 @@ The free energy gained when the chain folded is of no help here. It went to the 
 A single event can’t draw on more than one unit of fuel. So a structure that has to be undone in one step must satisfy
 
 $$
-\Delta G < A + \ln\frac{k_f}{r} \tag{10.24}
+\Delta G < A + \ln\frac{k_f}{r} \qquad\qquad\text{(10.24)}
 $$
 
 With $A = 20$, $k_{f} = 10^{3}$ per second and an hour to wait, this is $35\thinspace kT$, or 21 kcal/mol. Anything deeper has to be taken apart piece by piece, each piece within the reach of one unit of fuel. **What is held by many weak bonds can always be undone, and what is held by one strong bond may not be.** Double helices are opened one pair at a time.
@@ -301,7 +301,7 @@ with $\Delta\mu_{0}$ the value at unit concentrations. The barrier has dropped o
 (b) The velocity is $v = L(\alpha- \gamma)$. Write $f = F/F_{m}$ and $c = \gamma_{0}/\alpha_{0} = e^{-F_{m}L/kT}$, which is small when the fuel is strong. In units of the velocity without load,
 
 $$
-\frac{v}{v_0} = \frac{c^{f} - c}{1-c} \thickspace\thickspace  (\delta= L), \qquad\frac{v}{v_0} = \frac{1 - c^{\thinspace1-f}}{1-c} \thickspace\thickspace  (\delta= 0)
+\frac{v}{v_0} = \frac{c^{f} - c}{1-c} \ \  (\delta= L), \qquad\frac{v}{v_0} = \frac{1 - c^{\thinspace1-f}}{1-c} \ \  (\delta= 0)
 $$
 
 The first falls off exponentially, and most of the speed is gone long before the motor stands still. The second stays near one until the load is close to $F_{m}$, and then drops sharply. The two motors have the same fuel, the same step and the same force at rest. They differ only in where the barrier lies. The one that meets its load after the barrier keeps its speed better. This is the model of Section 10.3 with $\theta= \delta/L$. For $F_{m}L = 10\thinspace kT$ the greatest power comes at a load of $7.8\thinspace kT$ for $\delta= 0$, and of $1.0\thinspace kT$ for $\delta= L$.

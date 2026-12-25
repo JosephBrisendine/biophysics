@@ -13,7 +13,7 @@ The bath of a machine is the inside of the cell. In steady growth every concentr
 After a turn the machine is as it was, but one molecule of substrate has gone from the bath and one of product has come. To describe machine and bath together, count the net turns $n$ as well as the state. The free energy of the whole is then
 
 $$
-G(i,n) = G_i - n\thinspace A \tag{9.1}
+G(i,n) = G_i - n\thinspace A \qquad\qquad\text{(9.1)}
 $$
 
 The picture is a staircase that repeats for ever (Figure 9.1), each flight like the last and lower by $A$. The rates depend on $i$ and not on $n$. **The symmetry of a machine is that nothing about it changes when $n$ goes up by one.** A cell has a symmetry under a shift in time combined with a change of scale. A machine has one under a shift by a turn combined with a fall in the free energy of its bath.
@@ -25,7 +25,7 @@ The picture is a staircase that repeats for ever (Figure 9.1), each flight like 
 The ratio of each rate to its reverse is fixed by the free energy the step gives up. In the product over a whole turn, everything that belongs to the machine cancels:
 
 $$
-A = \ln\frac{\Pi_+}{\Pi_-}, \qquad\Pi_\pm= \prod_{i=1}^{N} k_i^{\pm} \tag{9.2}
+A = \ln\frac{\Pi_+}{\Pi_-}, \qquad\Pi_\pm= \prod_{i=1}^{N} k_i^{\pm} \qquad\qquad\text{(9.2)}
 $$
 
 For a machine that turns $S$ into $P$, the drive is $A = \mu_{S} - \mu_{P}$. It vanishes when the two are at equilibrium with one another.
@@ -39,7 +39,7 @@ Watch one machine from the moment it is in some state, until it has made one net
 Split the history in two. At first the machine wanders out and comes back to its starting state, any number of times. Then it leaves for the last time and goes round. The wandering is the same whichever way the turn ends. The final passage forward, read backwards in time, is a final passage backward. It visits the same states and waits the same times in them, and each step is replaced by its reverse. By (9.2) the two passages differ in probability by the factor $e^{A}$, and the waiting times don't come into it. Let $f_{+}(t)$ and $f_{-}(t)$ be the probabilities, per unit time, that the turn is completed at time $t$ in one direction or the other. Then for every $t$
 
 $$
-\frac{f_+(t)}{f_-(t)} = e^{A} \tag{9.3}
+\frac{f_+(t)}{f_-(t)} = e^{A} \qquad\qquad\text{(9.3)}
 $$
 
 **A turn against the drive takes no longer than a turn with it. It is only rarer.** Both directions have the same distribution of times, down to the last detail. This is the result of Qian and Xie.
@@ -47,7 +47,7 @@ $$
 A machine is therefore two independent things. One is a **coin**, which decides the direction of each turn and falls forward or backward with probability
 
 $$
-p_\pm= \frac{e^{\pm A/2}}{2\cosh(A/2)} \tag{9.4}
+p_\pm= \frac{e^{\pm A/2}}{2\cosh(A/2)} \qquad\qquad\text{(9.4)}
 $$
 
 The other is a **clock**, which decides when the turn is complete and knows nothing of the coin. The bias of the coin depends on the drive alone and is set by the bath. The molecule has a say only in the clock.
@@ -63,7 +63,7 @@ If a chance event of a given kind is made faster in both directions, as every ca
 Let the machine run for a time $t$, counting from a moment when it is in the starting state, and let $n$ be the number of net turns it has completed. For a given number of turns of either kind, the clock contributes the same factor to every sequence of directions. Hence, at all times and without approximation,
 
 $$
-\frac{P(n,t)}{P(-n,t)} = e^{\thinspace nA} \tag{9.5}
+\frac{P(n,t)}{P(-n,t)} = e^{\thinspace nA} \qquad\qquad\text{(9.5)}
 $$
 
 This is the fluctuation theorem in its most familiar form. In Part One it was not available. A gain and a loss of equal size could not be compared there, because a growing lump is no longer the same after a step (Problem 3.1). A machine is the same after a turn, so for machines the familiar form holds.
@@ -71,13 +71,13 @@ This is the fluctuation theorem in its most familiar form. In Part One it was no
 The form that growth does obey holds here as well. Weight each history by $e^{-\chi\sigma}$, where $\sigma= nA$ is what it has dissipated in its turns. Let $\Lambda(\chi)$ be the rate at which the weighted total grows. It is an eigenvalue of the rates of the ring, with the step that closes the ring weighted by $e^{\mp\chi A}$. In the determinant that fixes the eigenvalues, $\chi$ can enter only through products that go right round. There are two of these, $\Pi_{+}$ and $\Pi_{-}$, so that
 
 $$
-Q(\Lambda) = \Pi_+e^{-\chi A} + \Pi_-e^{\chi A} = 2\sqrt{\Pi_+\Pi_-}\thinspace\cosh\negthinspace\big[A(\chi-\tfrac12)\big] \tag{9.6}
+Q(\Lambda) = \Pi_+e^{-\chi A} + \Pi_-e^{\chi A} = 2\sqrt{\Pi_+\Pi_-}\thinspace\cosh\negthinspace\big[A(\chi-\tfrac12)\big] \qquad\qquad\text{(9.6)}
 $$
 
 where $Q$ is a polynomial of degree $N$ that doesn't contain $\chi$. The coin is on the right of this equation and the clock is on the left. The right side is unchanged when $\chi$ is replaced by $1 - \chi$. Hence so is $\Lambda$:
 
 $$
-\Lambda(\chi) = \Lambda(1-\chi), \qquad\Lambda(0) = 0 \tag{9.7}
+\Lambda(\chi) = \Lambda(1-\chi), \qquad\Lambda(0) = 0 \qquad\qquad\text{(9.7)}
 $$
 
 The first of these is the law found for dividing cells, letter for letter. The second is the difference between the two. For a cell $\Lambda(0)$ is $\lambda$, the growth rate. A machine doesn't multiply, and its growth rate is zero.
@@ -89,7 +89,7 @@ The polynomial also says what the clock does. If a machine may be lost at any mo
 The slope of $\Lambda$ at $\chi= 0$ gives the mean rate of dissipation, which is $A$ times the number of net turns per unit time, $J$. From (9.6),
 
 $$
-J = \frac{\Pi_+ - \Pi_-}{\Sigma} = \frac{\tanh(A/2)}{\tau}, \qquad\Sigma = Q'(0) \tag{9.8}
+J = \frac{\Pi_+ - \Pi_-}{\Sigma} = \frac{\tanh(A/2)}{\tau}, \qquad\Sigma = Q'(0) \qquad\qquad\text{(9.8)}
 $$
 
 $\Sigma$ is a sum of $N^{2}$ products of $N - 1$ rates. Each product is a way of leading every state into one of them without closing the ring. The numerator is the coin's. All the detail of the mechanism is in the denominator.
@@ -97,13 +97,13 @@ $\Sigma$ is a sum of $N^{2}$ products of $N - 1$ rates. Each product is a way of
 Now let $S$ enter the ring at one step and $P$ at another. The rate of binding is proportional to the concentration $c_{S}$ or $c_{P}$. If the other steps don't involve them, $\Sigma$ is linear in each, and if the binding of one excludes the other it has no term in their product. Then (9.8) can only take the form
 
 $$
-J = \frac{k_S\thinspace c_S/K_S \thickspace-\thickspace  k_P\thinspace c_P/K_P}{1 + c_S/K_S + c_P/K_P} \tag{9.9}
+J = \frac{k_S\thinspace c_S/K_S \ -\  k_P\thinspace c_P/K_P}{1 + c_S/K_S + c_P/K_P} \qquad\qquad\text{(9.9)}
 $$
 
 This is the equation of Michaelis and Menten, with the reverse reaction kept. The number of states in the ring has disappeared. It affects only the four constants, and these aren't independent. $J$ must vanish at equilibrium, where $c_{P}/c_{S}$ is the equilibrium constant $K_{\mathrm{eq}}$, so
 
 $$
-\frac{k_S\thinspace K_P}{k_P\thinspace K_S} = K_{\rm eq} \tag{9.10}
+\frac{k_S\thinspace K_P}{k_P\thinspace K_S} = K_{\rm eq} \qquad\qquad\text{(9.10)}
 $$
 
 This is Haldane's relation. The right side has nothing to do with the enzyme. Evolution may change any three of the constants, and the fourth follows.
@@ -111,7 +111,7 @@ This is Haldane's relation. The right side has nothing to do with the enzyme. Ev
 With (9.10), the rate separates into three factors:
 
 $$
-J = k_S \thickspace\times\thickspace  \frac{c_S/K_S}{1 + c_S/K_S + c_P/K_P} \thickspace\times\thickspace  \big(1-e^{-A}\big) \tag{9.11}
+J = k_S \ \times\  \frac{c_S/K_S}{1 + c_S/K_S + c_P/K_P} \ \times\  \big(1-e^{-A}\big) \qquad\qquad\text{(9.11)}
 $$
 
 They are the greatest speed, the extent to which substrate fills the machines, and the excess of forward turns over backward ones. The last is the factor that stood in front of the rate of building in the least cell. It is 63% for a drive of $1\thinspace kT$, 95% for $3\thinspace kT$ and 99.3% for $5\thinspace kT$. **The first few $kT$ buy nearly all the speed that can be bought.** Near equilibrium $J$ is proportional to $A$, and an enzyme passes many molecules both ways for each one it gains.
@@ -121,13 +121,13 @@ They are the greatest speed, the extent to which substrate fills the machines, a
 Two machines with the same $J$ may differ in how evenly they turn. Let the variance of $n$ grow as $FJt$. For events that come at random $F$ is one, and for a perfect clock with no backward turns it is zero. Let $c^{2}$ be the variance of the time of one turn, divided by the square of its mean. The coin and the clock each contribute:
 
 $$
-F = \coth\frac A2 - (1-c^2)\tanh\frac A2 \tag{9.12}
+F = \coth\frac A2 - (1-c^2)\tanh\frac A2 \qquad\qquad\text{(9.12)}
 $$
 
 The drive limits the evenness. For a ring of $N$ states,
 
 $$
-F \thickspace\ge\thickspace  \frac1N\coth\frac{A}{2N} \thickspace\ge\thickspace  \frac2A \tag{9.13}
+F \ \ge\  \frac1N\coth\frac{A}{2N} \ \ge\  \frac2A \qquad\qquad\text{(9.13)}
 $$
 
 The first bound is reached when all steps are alike. When the drive is strong it becomes $F \ge1/N$, so that a machine more regular than $1/N$ has more than $N$ states. In this way the unevenness of its turning shows states that can't be seen. When the number of states is large only the drive is left, and $F$ can't be less than $2/A$.
@@ -135,7 +135,7 @@ The first bound is reached when all steps are alike. When the drive is strong it
 The count $n$ over a long time has the relative error $\varepsilon$, with $\varepsilon^{2} = F/n$. By (9.13), the free energy spent on a count obeys
 
 $$
-n\thinspace A \thickspace\ge\thickspace  \frac{2}{\varepsilon^2} \tag{9.14}
+n\thinspace A \ \ge\  \frac{2}{\varepsilon^2} \qquad\qquad\text{(9.14)}
 $$
 
 **Precision has a price, and the price doesn't depend on the mechanism.** An error of one per cent costs at least $20{,}000\thinspace kT$.
@@ -149,13 +149,13 @@ Near equilibrium there is no good clock at all. From (9.12) and (9.13), $c^{2}$ 
 What can a molecule do to turn faster? It can't alter $A$. It can alter where along the ring $A$ is spent. Let $x_{i}$ be the free energy dissipated at step $i$, so that the $x_{i}$ add up to $A$, and let $p_{i}$ be the share of its time that the machine spends in state $i$. Each step passes the same net flow, $J = k_{i}^{+}p_{i}(1 - e^{-x_{i}})$. The shares $p_{i}$ add up to one, so
 
 $$
-\frac1J = \sum_i \frac{1}{k_i^+\thinspace\big(1-e^{-x_i}\big)}, \qquad\sum_i x_i = A \tag{9.15}
+\frac1J = \sum_i \frac{1}{k_i^+\thinspace\big(1-e^{-x_i}\big)}, \qquad\sum_i x_i = A \qquad\qquad\text{(9.15)}
 $$
 
 Suppose the forward rates are already as great as they can be, limited for instance by diffusion, and only the depths of the states can still be changed. The depths move push from one step to another. The turning is fastest when
 
 $$
-\sinh\frac{x_i}{2} \thickspace\propto\thickspace  \frac{1}{\sqrt{k_i^+}}, \qquad\text{and for small } A \qquad J = \frac{A}{\big(\sum_i 1/\sqrt{k_i^+}\big)^2} \tag{9.16}
+\sinh\frac{x_i}{2} \ \propto\  \frac{1}{\sqrt{k_i^+}}, \qquad\text{and for small } A \qquad J = \frac{A}{\big(\sum_i 1/\sqrt{k_i^+}\big)^2} \qquad\qquad\text{(9.16)}
 $$
 
 **The slowest step should be given the most push.** A deep state spoils this. It makes the step into it steep and the step out of it shallow, and the machine spends its time in the hole. To grip well and to let go are two demands on one energy, a theme of Chapter 10.
@@ -167,13 +167,13 @@ The sum of inverse square roots has been met before. The best rate of building o
 A machine need not make or move anything to be of use. Let a protein have two forms, 1 and 2. An enzyme present in the amount a takes it from 1 to 2 with rate $ak_{1}$ and back with rate $ak_{1}'$. A second enzyme, in the amount $b$, takes it from 2 to 1 with rate $bk_{2}$ and back with rate $bk_{2}'$. In cells the first commonly puts a phosphate on, taken from ATP, and the second takes it off again. The protein goes round a ring of two states, and what matters is not how often it turns but where it stands. The ratio of the two forms is
 
 $$
-R = \frac{a\thinspace k_1 + b\thinspace k_2'}{a\thinspace k_1' + b\thinspace k_2} \tag{9.17}
+R = \frac{a\thinspace k_1 + b\thinspace k_2'}{a\thinspace k_1' + b\thinspace k_2} \qquad\qquad\text{(9.17)}
 $$
 
 As $a$ is raised from nothing to a great excess, $R$ goes from $k_{2}'/k_{2}$ to $k_{1}/k_{1}'$. Divide the second by the first:
 
 $$
-\frac{R_{\max}}{R_{\min}} = \frac{k_1k_2}{k_1'k_2'} = e^{A}, \qquad\frac{\partial\ln R}{\partial\ln a} \thickspace\le\thickspace  \tanh\frac A4 \tag{9.18}
+\frac{R_{\max}}{R_{\min}} = \frac{k_1k_2}{k_1'k_2'} = e^{A}, \qquad\frac{\partial\ln R}{\partial\ln a} \ \le\  \tanh\frac A4 \qquad\qquad\text{(9.18)}
 $$
 
 **The range of the switch is the exponential of the drive.** At equilibrium the range is one. The enzymes may be present in any amounts and the protein won't take notice, because catalysts don't move an equilibrium. With a drive the ratio of the forms reports the amount of an enzyme, and the cell can use it as a signal.
@@ -187,7 +187,7 @@ So far the return of the machine has served as well as the growth of the cell. N
 A cell has prospects. In the equation $Ln = \lambda n$ the left eigenvector $v$ says how many descendants each state will leave, and it differs from state to state. For a machine, probability is conserved, the columns of $L$ add up to zero, and the left eigenvector with eigenvalue zero is
 
 $$
-v = (1, 1, \dots, 1) \tag{9.19}
+v = (1, 1, \dots, 1) \qquad\qquad\text{(9.19)}
 $$
 
 **To the machine, no state is better than another.** Nor does it matter to the machine whether it turns quickly, slowly or backwards. A cell that grows faster becomes more numerous, whereas an enzyme that turns faster doesn't. There is nothing within the molecule from which a purpose could be read. A theory of machines that looks for one there will not find it.
@@ -195,7 +195,7 @@ $$
 The worth comes from the cell. Let $V(z)$ be the prospects of a cell with contents $z$, as in Chapter 1, and let $u$ be the worth of one turn: the worth $\partial V/\partial z$ of the products, less that of the substrates. A cell with one more machine gains $J$ turns per unit time, for as long as the machine stays. It leaves by breaking, at the rate $d$, and by dilution, at the rate $\lambda$. Since $\nabla V$ is the left eigenvector of the growing state,
 
 $$
-(\lambda+ d)\thinspace\frac{\partial V}{\partial z_E} = J\thinspace u \tag{9.20}
+(\lambda+ d)\thinspace\frac{\partial V}{\partial z_E} = J\thinspace u \qquad\qquad\text{(9.20)}
 $$
 
 where $E$ stands for the machine, which is assumed to act on its own step only and to take up negligible room. **A machine is worth what its turns are worth, summed over its stay.** The number of these turns is $J/(\lambda+ d)$, and it must repay what the machine cost to make.
@@ -205,7 +205,7 @@ Two ledgers are kept for each turn. The bath gives up $A$, which is positive in 
 Multiply (9.20) by the amount of the machine, $z_{E}$. The product $z_{E}\thinspace J u$ is the control of its step over growth, in the sense of Chapter 5. If $C$ is its share of the control,
 
 $$
-C = \frac{\lambda+ d}{\lambda}\thickspace z_E\frac{\partial V}{\partial z_E} \tag{9.21}
+C = \frac{\lambda+ d}{\lambda}\ z_E\frac{\partial V}{\partial z_E} \qquad\qquad\text{(9.21)}
 $$
 
 For machines that last, $d = 0$, and the share of control is equal to the share of the cell's worth that the machine holds.
@@ -219,7 +219,7 @@ The symmetry of (9.1) is as good as the return, and it can fail in several ways.
 *More than one cycle.* If the states form a network and not a ring, there are several independent ways of coming back, each with its own count and its own drive. The theorem (9.5) becomes, at long times,
 
 $$
-\frac{P(n_1, n_2, \dots)}{P(-n_1, -n_2, \dots)} \thickspace\sim\thickspace  e^{\thinspace n_1A_1 + n_2A_2 + \dots} \tag{9.22}
+\frac{P(n_1, n_2, \dots)}{P(-n_1, -n_2, \dots)} \ \sim\  e^{\thinspace n_1A_1 + n_2A_2 + \dots} \qquad\qquad\text{(9.22)}
 $$
 
 Only the sum in the exponent must be positive on average. One cycle can be made to run backwards by another. Pumps and motors do this, and they are the subject of Chapter 10. Equation (9.3) still holds for each cycle by itself, if a turn is counted whenever the machine closes that cycle, and other loops closed on the way are struck out.
@@ -342,7 +342,7 @@ The equation for $r$ is the one for the dying out of a line of cells, in Problem
 **9.3 Counting hidden states.** All turns are forward, so (9.12) gives $F = c^{2}$. The time of a turn is a sum of $N$ independent waiting times, with means $1/k_{i}$ and variances $1/k_{i}^{2}$. Therefore
 
 $$
-F = \frac{\sum_i 1/k_i^2}{\big(\sum_i 1/k_i\big)^2} \thickspace\ge\thickspace  \frac1N
+F = \frac{\sum_i 1/k_i^2}{\big(\sum_i 1/k_i\big)^2} \ \ge\  \frac1N
 $$
 
 since the mean of the squares of $N$ numbers is not less than the square of their mean. They are equal only when all the $k_{i}$ are. If $F = 0.22$, then $N \ge1/0.22 = 4.5$, and the enzyme passes through at least five states in a turn. It may have more. By (9.13) it also needs a drive of at least 2/0.22, about $9\thinspace kT$.

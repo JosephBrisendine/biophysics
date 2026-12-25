@@ -9,7 +9,7 @@ The notation is that of Chapter 3. Free energies are in units of $kT$ and inform
 Let a list $s$ have $n$ letters drawn from an alphabet of $m$. There are $m^{n}$ lists. To say that a list is copied whatever it says is to say that the free energy of a newborn cell does not change when one list is exchanged for another:
 
 $$
-G_s = G \quad\text{for every list } s \tag{7.1}
+G_s = G \quad\text{for every list } s \qquad\qquad\text{(7.1)}
 $$
 
 This is a symmetry, and heredity needs it. If some lists were much lower in free energy than others, copies would drift towards the cheap lists and report the energies of the letters instead of the parent.
@@ -17,7 +17,7 @@ This is a symmetry, and heredity needs it. If some lists were much lower in free
 The symmetry has a price. At equilibrium all $m^{n}$ lists are equally likely, so equilibrium remembers nothing. A cell with one definite list therefore lies above a cell whose list is left to chance, of free energy $G_{0}$, by the entropy given up:
 
 $$
-G = G_0 + n\ln m \tag{7.2}
+G = G_0 + n\ln m \qquad\qquad\text{(7.2)}
 $$
 
 ## 7.2 The theorem with many kinds
@@ -25,19 +25,19 @@ $$
 Call cells with the same list a kind. Let the bath hold cells at total concentration $c$, a fraction $p_{s}$ of them of kind $s$. The chemical potential of a newborn cell of kind $s$ is
 
 $$
-\mu_s = G + \ln(c\thinspace v_0) + \ln p_s \tag{7.3}
+\mu_s = G + \ln(c\thinspace v_0) + \ln p_s \qquad\qquad\text{(7.3)}
 $$
 
 Follow a line of descent. The list is part of the state of a cell, so the argument of Chapter 3 applies without change, and the ratio of the numbers of descendants with a history and with its reverse is still $e^{\sigma}$. At each division a sister leaves for the bath. Let $K_{s}$ be the number of sisters of kind $s$ released along the line, less those taken back. Then
 
 $$
-\sigma= W - \sum_s K_s\thinspace\mu_s + (\text{bounded}) \tag{7.4}
+\sigma= W - \sum_s K_s\thinspace\mu_s + (\text{bounded}) \qquad\qquad\text{(7.4)}
 $$
 
 Without heredity the history of a line was summed up by one integer. With heredity there is one integer for each kind. **The form of the theorem is unchanged.** Written with the total number of divisions $K$ and the chemical potential $\mu= G + \ln(cv_{0})$ of a cell in a bath of its own kind, it reads
 
 $$
-\frac{N[\gamma]}{N[\tilde\gamma]} = \exp\Big( W - K\mu+ \sum_{\text{sisters}} \ln\frac{1}{p_s} \Big) \tag{7.5}
+\frac{N[\gamma]}{N[\tilde\gamma]} = \exp\Big( W - K\mu+ \sum_{\text{sisters}} \ln\frac{1}{p_s} \Big) \qquad\qquad\text{(7.5)}
 $$
 
 The new term is the surprise of meeting each sister’s list in the bath. It has the same origin as the logarithm of the dilution. A cell can undo a division only with a cell of the right kind, and what matters is the concentration of that kind, $cp_{s}$. A list carried by one cell in ten is, to its owner, the same as a tenfold dilution: $2.3\thinspace kT$ more dissipated at each division.
@@ -53,13 +53,13 @@ Take a newborn cell with list $s$ and follow it until it next divides, releasing
 The reverse of a route that yields $t$ begins by fusing with a cell that carries $t$. If $\beta$ is the rate constant of fusion, such encounters occur at the rate $\beta cp_{t}$. Not every encounter leads back to the start, so the $b_{i}$ for list $t$ sum to at most $\beta cp_{t}$. The logarithm being concave, the mean of $\sigma_{i} = \ln(a_{i}/b_{i})$ obeys
 
 $$
-\langle\sigma\rangle_s \thickspace\ge\thickspace  \ln\frac{a}{\beta c} + \sum_t q(t|s)\ln\frac{q(t|s)}{p_t} \tag{7.6}
+\langle\sigma\rangle_s \ \ge\  \ln\frac{a}{\beta c} + \sum_t q(t|s)\ln\frac{q(t|s)}{p_t} \qquad\qquad\text{(7.6)}
 $$
 
 Now average both sides over parents drawn from the bath. The last term becomes at least the mutual information of parent and daughter, $I(s;\thinspace t)$, and equals it when the daughters’ lists are distributed like those of the bath:
 
 $$
-\langle\sigma\rangle\thickspace\ge\thickspace  \ln\frac{a}{\beta c} + I(s;t) \tag{7.7}
+\langle\sigma\rangle\ \ge\  \ln\frac{a}{\beta c} + I(s;t) \qquad\qquad\text{(7.7)}
 $$
 
 The first term compares the rate of dividing with the rate of meeting anyone at all. It was there before. The second is the whole contribution of heredity. The bound is reached when copying is accurate, every route takes the same free energy from food, and division is slow compared with the undoing of a matched pair.
@@ -67,7 +67,7 @@ The first term compares the rate of dividing with the rate of meeting anyone at 
 In the dilute limit divisions far outnumber encounters, and $a/\beta c$ exceeds one. Then
 
 $$
-I(s;t) \thickspace\le\thickspace  \langle\sigma\rangle\tag{7.8}
+I(s;t) \ \le\  \langle\sigma\rangle\qquad\qquad\text{(7.8)}
 $$
 
 **A dilute line of cells can’t pass on more information than it dissipates.** At equilibrium it can neither grow nor remember.
@@ -77,7 +77,7 @@ $$
 The information in equation (7.7) isn’t the length of the list. It can’t exceed the entropy of the lists in the bath:
 
 $$
-0 \thickspace\le\thickspace  I(s;t) \thickspace\le\thickspace  H(p) = -\sum_s p_s \ln p_s \tag{7.9}
+0 \ \le\  I(s;t) \ \le\  H(p) = -\sum_s p_s \ln p_s \qquad\qquad\text{(7.9)}
 $$
 
 In a bath of a single kind it is zero, however long the list. Every cell met is then as good a partner as the sister that left. With $M$ kinds, equally common and copied without error, it is $\ln M$.
@@ -85,7 +85,7 @@ In a bath of a single kind it is zero, however long the list. Every cell met is 
 It also has a ceiling. A sister that has just been released is itself a cell in the bath, so in a world of $N$ cells $p_{t}$ is never less than $1/N$, and
 
 $$
-I(s;t) \thickspace\le\thickspace  \ln N \tag{7.10}
+I(s;t) \ \le\  \ln N \qquad\qquad\text{(7.10)}
 $$
 
 The Earth holds about $4 \times10^{30}$ bacteria and archaea, for which $\ln N$ is 70. **However long the genome, heredity adds no more than about $70\thinspace kT$ to the least dissipation of a division.**
@@ -97,13 +97,13 @@ The loss occurs when the sisters scatter, not when the list is copied. While the
 From one birth to the next, the followed cell returns to its starting point and one daughter is added to the bath. So $\sigma= w - \mu_{t}$, where $w$ is the free energy taken from food. Put this in (7.6) with the help of (7.2) and (7.3). The concentration $c$ cancels, and so does the composition $p$:
 
 $$
-\langle w\rangle\thickspace\ge\thickspace  G_0 + \ln\frac{a v_0}{\beta} + \big[\thinspace n\ln m - H(t|s)\thinspace\big] \tag{7.11}
+\langle w\rangle\ \ge\  G_0 + \ln\frac{a v_0}{\beta} + \big[\thinspace n\ln m - H(t|s)\thinspace\big] \qquad\qquad\text{(7.11)}
 $$
 
 Here $H(t|s)$ is the entropy of the copying errors. The bracket is the number of nats by which copying narrows the choice of list, and every one of them must be paid for in food. The price is the same whether a cell is alone in the world, among its own kind, or among strangers. The company it keeps decides only where the payment goes:
 
 $$
-n\ln m - H(t|s) \thickspace=\thickspace  \underbrace{\big[\thinspace n\ln m - H(t)\thinspace\big]}_ {\text{stored in the population}} \thickspace+\thickspace  \underbrace{I(s;t)}_ {\text{dissipated by scattering}} \tag{7.12}
+n\ln m - H(t|s) \ =\  \underbrace{\big[\thinspace n\ln m - H(t)\thinspace\big]}_ {\text{stored in the population}} \ +\  \underbrace{I(s;t)}_ {\text{dissipated by scattering}} \qquad\qquad\text{(7.12)}
 $$
 
 The stored part is free energy of the ordinary kind, held in the newborn cells like the rest of their substance, and lost when they fall apart. For lists copied without error:
@@ -123,7 +123,7 @@ In the last case the population is at equilibrium as far as its lists are concer
 The second law is almost indifferent to accuracy. If each letter is miscopied with probability $\varepsilon$, and all wrong letters are equally likely, the errors enter (7.11) only through
 
 $$
-H(t|s) = n\thinspace\big[\thinspace  -\varepsilon\ln\varepsilon- (1-\varepsilon)\ln(1-\varepsilon) + \varepsilon\ln(m-1) \thinspace\big] \tag{7.13}
+H(t|s) = n\thinspace\big[\thinspace  -\varepsilon\ln\varepsilon- (1-\varepsilon)\ln(1-\varepsilon) + \varepsilon\ln(m-1) \thinspace\big] \qquad\qquad\text{(7.13)}
 $$
 
 With four letters and $\varepsilon= 10^{-3}$ this is 0.009 per letter, against $\ln4 = 1.386$ for the letter itself. Going from one error in a thousand to none at all raises the least price by less than 1%.

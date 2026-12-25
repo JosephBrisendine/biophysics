@@ -7,7 +7,7 @@ A growing cell is never at rest, and nothing in it is held constant except ratio
 Let $X$ be the amount of any conserved quantity in a population of cells: atoms of one element, electric charge, mass. It can change only by crossing the boundary, so $dX/dt$ equals the net inflow $I$. In steady growth every amount rises as $e^{\lambda t}$, and therefore
 
 $$
-I_X = \lambda\thinspace X \tag{4.1}
+I_X = \lambda\thinspace X \qquad\qquad\text{(4.1)}
 $$
 
 This holds whatever happens inside, and needs no knowledge of it. **A growing thing is made of its net inflows, in proportion.** The ratio of nitrogen to carbon in a cell is the ratio of their net flows across its surface.
@@ -15,7 +15,7 @@ This holds whatever happens inside, and needs no knowledge of it. **A growing th
 The rule survives chance. Division shares out contents without changing their sum, so for a population with mean inflow $\langle I\rangle$ and mean content $\langle X\rangle$ per cell, dying at a rate $\delta$ that may depend on the state of the cell,
 
 $$
-\langle I_X\rangle= \lambda\thinspace\langle X\rangle+ \langle\delta\thinspace X\rangle\tag{4.2}
+\langle I_X\rangle= \lambda\thinspace\langle X\rangle+ \langle\delta\thinspace X\rangle\qquad\qquad\text{(4.2)}
 $$
 
 A conserved quantity that cannot enter cannot be present. An ordinary steady state may keep a fixed stock of something for ever. A growing one dilutes it to nothing, whether it is an element or a catalyst that the cell does not make.
@@ -25,7 +25,7 @@ Matter that enters and never leaves has a simple history. The share of it that h
 For a substance that is made and used inside, the reactions join the balance. Let $z$ be the list of amounts, and let step $r$ run at rate $f_{r}$ and change them by the column $S_{r}$, crossings of the boundary included. Then
 
 $$
-\lambda\thinspace z = \sum_r S_r\thinspace f_r \tag{4.3}
+\lambda\thinspace z = \sum_r S_r\thinspace f_r \qquad\qquad\text{(4.3)}
 $$
 
 This is Kirchhoff’s law of currents with one extra branch at every node, a branch to ground that carries $\lambda z$.
@@ -35,7 +35,7 @@ This is Kirchhoff’s law of currents with one extra branch at every node, a bra
 Seen from within, growth is an expansion. Matter that grows alike everywhere moves with a velocity $u$ whose divergence is $\lambda$. A substance of concentration $c$ and diffusion constant $D_{c}$, made at the net rate $h$ per volume, obeys
 
 $$
-\frac{\partial c}{\partial t} + u\cdot\nabla c = D_c\nabla^2 c + h - \lambda c, \qquad\nabla\cdot u = \lambda\tag{4.4}
+\frac{\partial c}{\partial t} + u\cdot\nabla c = D_c\nabla^2 c + h - \lambda c, \qquad\nabla\cdot u = \lambda\qquad\qquad\text{(4.4)}
 $$
 
 The term $-\lambda c$ is the dilution of matter in an expanding universe, where $\lambda= 3H$ and $H$ is the Hubble rate. To hold its density constant while expanding, matter must appear everywhere at the rate $\lambda c$. The steady-state cosmology asked for creation to supply this. In a cell it is supplied through the boundary.
@@ -43,7 +43,7 @@ The term $-\lambda c$ is the dilution of matter in an expanding universe, where 
 An expanding medium limits how far anything can travel. Two points fixed in the medium separate as $e^{Ht}$, and a molecule that diffuses between them is slowed, relative to the medium, by the stretching of the ground it has yet to cross. Its mean square displacement, referred back to the medium at the start, is
 
 $$
-\int_0^\infty2dD_c\thinspace e^{-2Ht}\thinspace dt = \frac{dD_c}{H} \tag{4.5}
+\int_0^\infty2dD_c\thinspace e^{-2Ht}\thinspace dt = \frac{dD_c}{H} \qquad\qquad\text{(4.5)}
 $$
 
 in $d$ dimensions. It is finite. For a rod that grows along its axis, $d = 1$ and $H = \lambda$, and the typical distance reached in unlimited time is $\sqrt{D_{c}/\lambda}$. **Growing matter has a horizon, and what lies well beyond it is never mixed in.** For a protein in a bacterium the horizon is more than a hundred micrometres and the cell is well inside it. For the largest aggregates of damaged protein it is shorter than the cell. Such aggregates are indeed found to stay at the old end of the cell, although obstruction by the chromosome also helps to keep them there.
@@ -53,7 +53,7 @@ in $d$ dimensions. It is finite. For a rod that grows along its axis, $d = 1$ an
 A flow that is to persist must come from somewhere and go somewhere. Let the bath hold $N$ forms of matter that the cell exchanges, at chemical potentials $\mu_{\alpha}$. A form is a species in a place, so one substance on two sides of a wall counts as two. Let there be $C$ conserved quantities, independent of one another among these forms, and let $E$ be the table of how much of each quantity a form carries. Equation (4.1) becomes
 
 $$
-\sum_\alpha E_{e\alpha}\thinspace I_\alpha= \lambda\thinspace Z_e, \qquad e = 1,\dots,C \tag{4.6}
+\sum_\alpha E_{e\alpha}\thinspace I_\alpha= \lambda\thinspace Z_e, \qquad e = 1,\dots,C \qquad\qquad\text{(4.6)}
 $$
 
 where $Z$ is the content of conserved quantities. At a given growth rate, $N - C$ of the flows remain free. Call these the through-flows: matter that enters in one form and leaves in another.
@@ -75,7 +75,7 @@ Two reservoirs at the same potential are of no use, so what drives a cell is nev
 The free energy of steady growth obeys $\lambda G = \Sigma\mu_{\alpha}I_{\alpha} - D$, where $G$ is the free energy of the contents and $D$ the dissipation, in units of $kT$ per unit time. Choose $C$ of the forms, enough to build everything, and call them the basis $b$. Solve (4.6) for their flows and insert the result:
 
 $$
-D = \lambda\thinspace A_{\mathrm{grow}} + \sum_{k=1}^{N-C} I_k\thinspace A_k \tag{4.7}
+D = \lambda\thinspace A_{\mathrm{grow}} + \sum_{k=1}^{N-C} I_k\thinspace A_k \qquad\qquad\text{(4.7)}
 $$
 
 $$
@@ -89,7 +89,7 @@ A bacterium that lives on glucose exchanges glucose, oxygen, carbon dioxide, wat
 At fixed composition the burning is nearly linear in growth, with a part that remains at rest. For *E. coli* the measured glucose uptake is
 
 $$
-I_{\mathrm{glc}} = \frac{\lambda}{Y} + m, \qquad Y \approx76\ \mathrm{g/mol}, \qquad m \approx0.37\ \mathrm{mmol\ g^{-1}\thinspace h^{-1}} \tag{4.8}
+I_{\mathrm{glc}} = \frac{\lambda}{Y} + m, \qquad Y \approx76\ \mathrm{g/mol}, \qquad m \approx0.37\ \mathrm{mmol\ g^{-1}\thinspace h^{-1}} \qquad\qquad\text{(4.8)}
 $$
 
 The intercept $m$ is the through-flow of Section 4.3. At rest it dissipates about 0.3 W per gram of dry matter, or $2 \times10^{7}\thinspace kT$ per second in one cell. Upkeep and growth use equal amounts of glucose when a doubling takes about a day.
@@ -99,13 +99,13 @@ The intercept $m$ is the through-flow of Section 4.3. At rest it dissipates abou
 Charge is conserved, so it obeys (4.1) like everything else. What sets it apart is how little of it a cell can hold. Let $q_{i}$ be the charge of an ion and $I_{i}$ its net inflow. Then
 
 $$
-\sum_i q_i\thinspace I_i = \lambda\thinspace Q \tag{4.9}
+\sum_i q_i\thinspace I_i = \lambda\thinspace Q \qquad\qquad\text{(4.9)}
 $$
 
 where $Q$ is the net charge of the cell. It sits on the membrane and is limited by the capacitance. For a cell of 1 µm³ at 100 mV, $Q$ is about $3 \times10^{4}$ elementary charges, against $10^{8}$ potassium ions. The right side of (4.9) may be set to zero with an error of a few parts in ten thousand:
 
 $$
-\sum_i q_i\thinspace I_i = 0 \tag{4.10}
+\sum_i q_i\thinspace I_i = 0 \qquad\qquad\text{(4.10)}
 $$
 
 **No ion flows alone.** Every pump and every channel works under one common constraint, however far apart they lie and however little they have to do with each other chemically. The membrane potential enforces it. If inward positive flow exceeds outward by a small amount, the potential rises until they agree. For the flows of a growing bacterium this takes milliseconds. On all longer times the potential plays the part of a Lagrange multiplier: it takes the value that makes (4.10) true.
@@ -113,7 +113,7 @@ $$
 The constraint reaches the world outside. A cell that builds itself from ions must give back their net charge, and the only ion that water supplies without limit is the proton. Counting $\mathrm{H^{+}}$ entering less $\mathrm{OH^{-}}$ entering,
 
 $$
-I_{\mathrm{H}} = -\sum_{i\neq\mathrm{H}} q_i\thinspace I_i \tag{4.11}
+I_{\mathrm{H}} = -\sum_{i\neq\mathrm{H}} q_i\thinspace I_i \qquad\qquad\text{(4.11)}
 $$
 
 For every other ion that enters and stays, $I_{i}$ is $\lambda$ times the amount held. Nitrogen is by far the most abundant element that enters as an ion. A cell fed on ammonium must therefore release close to one proton for each nitrogen atom it keeps, and a cell fed on nitrate must take up about one. **The first turns its medium acid and the second alkaline, whatever kind of cell it is and whatever the pathway.** This is the observed rule, in the sea as in a flask.
@@ -125,7 +125,7 @@ Acidity is often pictured as a stock of protons. A cell of 1 µm³ at pH 7.6 hol
 Let an unbalanced proton flow $J$ enter. It is taken up by the groups that bind protons, with buffer capacity $\beta$ per volume $V$, and its charge goes to the membrane of area $A$, capacitance $C_{m}$ per area and voltage $\Delta\varphi$:
 
 $$
-\beta V\thinspace\frac{d\thinspace\mathrm{pH}}{dt} = -J, \qquad C_m A\thinspace\frac{d\thinspace\Delta\varphi}{dt} = e\thinspace J \tag{4.12}
+\beta V\thinspace\frac{d\thinspace\mathrm{pH}}{dt} = -J, \qquad C_m A\thinspace\frac{d\thinspace\Delta\varphi}{dt} = e\thinspace J \qquad\qquad\text{(4.12)}
 $$
 
 The two capacities are very unequal. One pH unit takes about $3 \times10^{7}$ protons in this cell, and 100 mV takes $3 \times10^{4}$. Protons pumped out alone would raise the voltage by 100 mV before they had changed the pH by 0.001. Therefore **a cell cannot change its pH by moving protons. It must move another ion as well.** Bacteria that have been stripped of potassium can raise their inner pH only a little until potassium is allowed to enter.
@@ -151,7 +151,7 @@ So far the cell has been a point. It may be treated so when its flows are not li
 **Inside.** Let a substance enter at the surface of a sphere of radius $R$, and be used and diluted at the uniform rate $c/\tau$, where $\tau$ is its mean time of stay. By (4.3), $1/\tau$ is never less than $\lambda$. Diffusion supports this flow with a difference between surface and centre of
 
 $$
-\frac{\Delta c}{c} = \frac{R^2}{6D_c\tau} \tag{4.13}
+\frac{\Delta c}{c} = \frac{R^2}{6D_c\tau} \qquad\qquad\text{(4.13)}
 $$
 
 **The interior is well mixed when a substance diffuses across it many times during its stay.** The size of the cell alone decides nothing. A large cell may be uniform for its proteins, which stay for a generation, and uneven for ATP, which stays for less than a second. For *E. coli* the difference is about $10^{-3}$ for ATP and $10^{-6}$ for a protein. The equations of Chapter 2 without space are then safe.
@@ -159,7 +159,7 @@ $$
 **Outside.** The bath can bring matter to a sphere no faster than $4\pi D_{c}\thinspace R c_{\infty}$. The cell needs $\lambda cV$, where $c$ is the amount that must enter per volume made. So
 
 $$
-\frac{c}{c_\infty} \thickspace\le\thickspace  \frac{3D_c}{\lambda R^2} \tag{4.14}
+\frac{c}{c_\infty} \ \le\  \frac{3D_c}{\lambda R^2} \qquad\qquad\text{(4.14)}
 $$
 
 This is the greatest enrichment a growing sphere can achieve over its bath, and no property of its surface can improve on it. Growth is a volume and supply is a radius, so a cell has to be small, or slow, or live in a rich medium. A cell that doubles in an hour and has to collect some 4 moles of glucose per litre of itself could be no larger than about 5 µm in radius in a bath of 10 µM. Bacteria that live on micromolar food are smaller than this, and must be.
@@ -261,7 +261,7 @@ If $A_{\mathrm{grow}}$ is positive, growth at $\lambda> 0$ has positive dissipat
 More can be said if the cell must hold its parts far above their levels at equilibrium. They then fall apart at a definite rate, however slow the growth, and the cycle of falling apart and rebuilding dissipates at some least rate $D_{0} > 0$. So $\lambda A_{\mathrm{grow}}$ must be at least $D_{0}$, and
 
 $$
-\lambda\thickspace\ge\thickspace  \frac{D_0}{A_{\mathrm{grow}}}
+\lambda\ \ge\  \frac{D_0}{A_{\mathrm{grow}}}
 $$
 
 **Without a sink such a cell can’t grow slowly.** It must grow fast enough for its own growth to serve as the sink, or its parts sink towards equilibrium. The lower cell of Figure 4.1 does grow slowly without a sink, but only because its parts are allowed to reach their equilibrium levels as growth stops.

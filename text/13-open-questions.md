@@ -9,13 +9,13 @@ This chapter lists the questions that the book cannot answer. Each is put as sha
 For a list of parts in a held bath, Part One gave
 
 $$
-L\thinspace n = \lambda\thinspace n, \qquad v\thinspace L = \lambda\thinspace v \tag{13.1}
+L\thinspace n = \lambda\thinspace n, \qquad v\thinspace L = \lambda\thinspace v \qquad\qquad\text{(13.1)}
 $$
 
 and with it the growth rate $\lambda$, the composition, and the prospects $v$ of every state. For a machine, Part Two gave the ratio of forward to backward turns, which is fixed by the bath alone. It also showed that a machine has no worth of its own, since every state of a cycle has the same prospects. Its worth is lent by the cell. For a sequence that is copied once in every generation it gave the rent,
 
 $$
-\rho= n_e\thinspace\varepsilon\thickspace\le\thickspace  \ln M - \lambda T \tag{13.2}
+\rho= n_e\thinspace\varepsilon\ \le\  \ln M - \lambda T \qquad\qquad\text{(13.2)}
 $$
 
 where $n_{e}$ is the number of letters that matter, $\varepsilon$ the error made on each, $M$ the number of copies left by each working sequence, and $T$ the generation time.
@@ -25,7 +25,7 @@ In each of these results the other description appears as a constant. The operat
 To join them, one function is needed. Let $\xi$ stand for everything about a sequence that its surroundings can feel: the weight of its fold, the firmness of its grip, its rate of turning. Let $\beta(\xi,\thinspace z)$ be the number of copies made in unit time of a sequence with parameters $\xi$, in a cell with contents $z$. Then the numbers $n(\xi)$ of sequences in each cell of a growing line obey
 
 $$
-\frac{dn(\xi')}{dt} = \sum_{\xi} n(\xi)\thinspace\beta(\xi, z)\thinspace Q(\xi\to\xi') \thickspace-\thickspace  \lambda\thinspace n(\xi') \tag{13.3}
+\frac{dn(\xi')}{dt} = \sum_{\xi} n(\xi)\thinspace\beta(\xi, z)\thinspace Q(\xi\to\xi') \ -\  \lambda\thinspace n(\xi') \qquad\qquad\text{(13.3)}
 $$
 
 where $Q$ is the chance that a copy made from $\xi$ arrives at $\xi'$. This is equation (12.1) with one change. **The machines that make up $z$ are the sequences counted by $n$.** The things copied set the rates of copying (Figure 13.1).
@@ -41,7 +41,7 @@ Equation (13.3) is a way of putting the problem, and no more. Every question bel
 The first need is the map from a sequence to its parameters $\xi$. Chapter 10 found what values a machine should have. Its grip should release near the geometric mean of two rates, and its fold should lie in a window set by the generation time. Chapters 11 and 12 found the cost of finding such values. If a share $\Omega$ of all sequences has them, the cost is
 
 $$
-I = -\ln\Omega \tag{13.4}
+I = -\ln\Omega \qquad\qquad\text{(13.4)}
 $$
 
 and the same $\Omega$ fixes how easily they are lost, since the share of sequences at $\xi$ times the chance of stepping to $\xi'$ equals the share at $\xi'$ times the chance of stepping back.
@@ -61,7 +61,7 @@ The questions are these.
 Suppose that the copying rate were a product,
 
 $$
-\beta(\xi, z) = a(z)\thinspace h(\xi) \tag{13.5}
+\beta(\xi, z) = a(z)\thinspace h(\xi) \qquad\qquad\text{(13.5)}
 $$
 
 The steady solution of (13.3) would then be the same in every cell. The sequences could be found with no cell in the problem, and the cell would need only the mean of $h$. This book was written as though (13.5) were true. Part One held the list fixed, and Part Two held the cell fixed.
@@ -69,7 +69,7 @@ The steady solution of (13.3) would then be the same in every cell. The sequence
 Where (13.5) holds, a sequence carries no information about the cell it is in. Over any set of cell states for which the solution of (13.3) is the same, the mutual information between sequence and state is zero,
 
 $$
-I(\sigma; z) = \Big\langle\sum_{\xi} p_z(\xi)\thinspace\ln\frac{p_z(\xi)}{\bar p(\xi)} \Big\rangle_z = 0 \tag{13.6}
+I(\sigma; z) = \Big\langle\sum_{\xi} p_z(\xi)\thinspace\ln\frac{p_z(\xi)}{\bar p(\xi)} \Big\rangle_z = 0 \qquad\qquad\text{(13.6)}
 $$
 
 where $p_{z}$ is the distribution of sequences in state $z$ and $\bar{p}$ its mean over the states. **The directions in which the problem separates are those in which a sequence says nothing about its cell.** Whatever a sequence knows of its cell lies in the remainder, and there the two descriptions must be solved together.
@@ -119,7 +119,7 @@ Part One found when a part is kept. Its gain in growth must exceed its rent. It 
 A step from a list $A$ to a list with one part more changes the distribution of sequences from $p_{A}$ to $p_{B}$. Its cost is
 
 $$
-I(A \to B) = \sum_{\xi} p_B(\xi)\thinspace\ln\frac{p_B(\xi)}{p_A(\xi)} \tag{13.7}
+I(A \to B) = \sum_{\xi} p_B(\xi)\thinspace\ln\frac{p_B(\xi)}{p_A(\xi)} \qquad\qquad\text{(13.7)}
 $$
 
 16. Is there a staircase? That is, a sequence of lists, each of them a growing state, in which every step costs less than the search potential of the state before it, running from a few parts to a cell.
@@ -135,7 +135,7 @@ Every known cell keeps its list in one polymer and does its work with another. A
 The rent sharpens an old difficulty. A list is held only if $n_{e}\thinspace\varepsilon$ is less than $\ln M$. A reader that makes few errors is long, and a long reader is a long list. Let the reader need $n_{r}(\varepsilon)$ letters to reach the error $\varepsilon$. Then
 
 $$
-\big[\thinspace n_r(\varepsilon) + n_0\thinspace\big]\thinspace\varepsilon\thickspace\le\thickspace  \ln M \tag{13.8}
+\big[\thinspace n_r(\varepsilon) + n_0\thinspace\big]\thinspace\varepsilon\ \le\  \ln M \qquad\qquad\text{(13.8)}
 $$
 
 where $n_{0}$ counts the letters for everything else. Whether (13.8) can be met at all depends on how fast $n_{r}$ rises as $\varepsilon$ falls, and this is a fact about machines that is not known.

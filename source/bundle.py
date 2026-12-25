@@ -51,7 +51,7 @@ def plain(n, t, num):
         body = re.sub(r"\\label\{[^}]*\}", "", m[2]).strip()
         if lab:
             info["equations"].append(dict(number=num[lab[1]], latex=body))
-            body += r" \tag{%s}" % num[lab[1]]
+            body += r" \qquad\qquad \text{(%s)}" % num[lab[1]]     # GitHub breaks up an equation that has a \tag
         return f"$$\n{body}\n$$"
     t = re.sub(r"\\begin\{(equation\*?)\}(.*?)\\end\{\1\}", equation, t, flags=re.S)
 
@@ -91,7 +91,7 @@ def plain(n, t, num):
     return t, info
 
 
-SPELL = {r"\,": r"\thinspace ", r"\;": r"\thickspace ", r"\!": r"\negthinspace ", r"\{": r"\lbrace ", r"\}": r"\rbrace ", r"\\": r"\cr ", "*": r"\ast ", r"\|": r"\Vert "}
+SPELL = {r"\,": r"\thinspace ", r"\;": "\\ ", r"\!": r"\negthinspace ", r"\{": r"\lbrace ", r"\}": r"\rbrace ", r"\\": r"\cr ", "*": r"\ast ", r"\|": r"\Vert "}
 
 
 def github(t):

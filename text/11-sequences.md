@@ -11,7 +11,7 @@ Let $s$ be a sequence of $n$ letters from an alphabet of $m$. There are $m^{n}$ 
 To count, we need to say how common each sequence is before anything has been selected. Call this the reference, $q(s)$. If letters are joined at random from a bath in which letter $a$ has the share $q_{a}$, then
 
 $$
-q(s) = \prod_{i=1}^{n} q_{s_i} \tag{11.1}
+q(s) = \prod_{i=1}^{n} q_{s_i} \qquad\qquad\text{(11.1)}
 $$
 
 Equal shares, $q_{a} = 1/m$, are a special case.
@@ -19,7 +19,7 @@ Equal shares, $q_{a} = 1/m$, are a special case.
 Now name a function: to bind a given molecule at least so tightly, or to speed a given reaction at least so much. Let $W$ be the set of sequences that can do it. The information the function needs is
 
 $$
-I = -\ln q(W), \qquad q(W) = \sum_{s\in W} q(s) \tag{11.2}
+I = -\ln q(W), \qquad q(W) = \sum_{s\in W} q(s) \qquad\qquad\text{(11.2)}
 $$
 
 The share $q(W)$ is the designability of the function. It counts sequences by what they do, not by how they fold. The same reaction can be carried on many folds, and all of them belong to $W$.
@@ -33,7 +33,7 @@ Equation (11.2) contains $q$, and $q$ was chosen by whoever asked. Take a functi
 **What you take as the reference decides how much information you see.** For a cloud of sequences with shares $p(s)$, the information relative to $q$ is $I_{q} = \Sigma p\thinspace\ln(p/q)$, and between two references it differs by
 
 $$
-I_{q}[p] - I_{q'}[p] = \sum_s p(s)\thinspace\ln\frac{q'(s)}{q(s)} \tag{11.3}
+I_{q}[p] - I_{q'}[p] = \sum_s p(s)\thinspace\ln\frac{q'(s)}{q(s)} \qquad\qquad\text{(11.3)}
 $$
 
 This has the form of a mean energy in an outside field. Changing the reference is like changing the zero of a potential. One may weight the letters equally, or by their abundance, or by their free energy of formation. Each answers a different question, and none is wrong.
@@ -45,7 +45,7 @@ It may seem then that information is in the eye of the observer. It would be, if
 Put the cloud in an environment, and let sequence $s$ leave $w(s)$ copies. Afterwards the shares are
 
 $$
-p'(s) = p(s)\thinspace\frac{w(s)}{\bar w}, \qquad\bar w = \sum_s p(s)\thinspace w(s) \tag{11.4}
+p'(s) = p(s)\thinspace\frac{w(s)}{\bar w}, \qquad\bar w = \sum_s p(s)\thinspace w(s) \qquad\qquad\text{(11.4)}
 $$
 
 No reference appears. An observer’s zero has no effect on what happens, here as elsewhere in physics.
@@ -53,7 +53,7 @@ No reference appears. An observer’s zero has no effect on what happens, here a
 The environment does not read letters. It meets a molecule that folds so well, binds so tightly and works so fast. Call the list of all such properties $\xi(s)$. Two sequences with the same $\xi$ leave the same number of copies, however different their letters. So $w$ depends on $s$ only through $\xi$, and the change that selection makes is
 
 $$
-\sum_s p'(s)\thinspace\ln\frac{p'(s)}{p(s)} \thickspace=\thickspace  \sum_\xi P'(\xi)\thinspace\ln\frac{P'(\xi)}{P(\xi)} \tag{11.5}
+\sum_s p'(s)\thinspace\ln\frac{p'(s)}{p(s)} \ =\  \sum_\xi P'(\xi)\thinspace\ln\frac{P'(\xi)}{P(\xi)} \qquad\qquad\text{(11.5)}
 $$
 
 where $P(\xi)$ is the share of the cloud with properties $\xi$. The left side is the information written into the sequences. The right side knows nothing of sequences. **An environment can write into a sequence only what it can tell apart.**
@@ -61,7 +61,7 @@ where $P(\xi)$ is the share of the cloud with properties $\xi$. The left side is
 The same holds when the environment is noisy. Let it respond to $s$ with $y$, perhaps with errors, and let the sequence survive or not according to $y$. If a share $f$ of all sequences survives, then
 
 $$
-f\thinspace\sum_s p'\ln\frac{p'}{p} \thickspace\le\thickspace  I(s;\text{fate}) \thickspace\le\thickspace  I(s;y) \tag{11.6}
+f\thinspace\sum_s p'\ln\frac{p'}{p} \ \le\  I(s;\text{fate}) \ \le\  I(s;y) \qquad\qquad\text{(11.6)}
 $$
 
 The first step drops what is learned from the dead. The second says that no processing of $y$ can add to what $y$ holds about $s$. What is gained for each sequence tried is at most the mutual information between the sequence and the response of its environment. Since a fate is one of two, it is also at most one bit.
@@ -75,7 +75,7 @@ It also says what a landscape is. We shall picture function as a height above th
 Suppose an environment can make a single distinction among the letters: this group, or the rest. Which one tells it most? If the group makes up the share $x$ of the letters, the answer to one such question is worth
 
 $$
-H(x) = -x\ln x - (1-x)\ln(1-x) \tag{11.7}
+H(x) = -x\ln x - (1-x)\ln(1-x) \qquad\qquad\text{(11.7)}
 $$
 
 This is greatest when the split is even.
@@ -95,7 +95,7 @@ A working sequence was so far one above some threshold. The threshold is ours. W
 Let $\xi$ be a single number, the larger the better, such as a binding energy in $kT$. The information needed to reach $\xi$ or better is
 
 $$
-I(\xi) = -\ln\int_\xi^\infty\Omega(\xi')\thinspace d\xi', \qquad\beta(\xi) = \frac{dI}{d\xi} \tag{11.8}
+I(\xi) = -\ln\int_\xi^\infty\Omega(\xi')\thinspace d\xi', \qquad\beta(\xi) = \frac{dI}{d\xi} \qquad\qquad\text{(11.8)}
 $$
 
 The slope $\beta$ is the price of improvement, in nats for each $kT$. It stands to information as the inverse temperature stands to entropy.
@@ -103,7 +103,7 @@ The slope $\beta$ is the price of improvement, in nats for each $kT$. It stands 
 *Refinements add.* To do $A$ and then, among the sequences that do $A$, to do $B$ as well, takes
 
 $$
-I(A\text{ and }B) = I(A) + I(B\thinspace|\thinspace A) \tag{11.9}
+I(A\text{ and }B) = I(A) + I(B\thinspace|\thinspace A) \qquad\qquad\text{(11.9)}
 $$
 
 A refinement is a share within a share. Any function, however elaborate, can be laid out as a tree of such conditions, and the information it needs is the sum along one path.
@@ -111,7 +111,7 @@ A refinement is a share within a share. Any function, however elaborate, can be 
 *Improvement grows dear.* If $\xi$ is a sum of many small contributions from the letters, with total variance $V$ over the reference, $\Omega$ is close to a Gaussian about its mean. Measured from there, and for functions neither common nor extreme,
 
 $$
-I \approx\frac{\xi^2}{2V}, \qquad\beta\approx\frac{\xi}{V}, \qquad\xi\approx\sqrt{2VI} \tag{11.10}
+I \approx\frac{\xi^2}{2V}, \qquad\beta\approx\frac{\xi}{V}, \qquad\xi\approx\sqrt{2VI} \qquad\qquad\text{(11.10)}
 $$
 
 Function grows only as the square root of information. The first improvements are cheap and the later ones are not. It ends where the best letter stands at every place.
@@ -119,7 +119,7 @@ Function grows only as the square root of information. The first improvements ar
 *Most of what works, barely works.* Above any threshold $\Omega$ falls off nearly as $e^{-\beta\xi}$. A working sequence taken at random therefore exceeds the threshold by about
 
 $$
-\langle\xi\rangle- \xi_0 \approx\frac1\beta\tag{11.11}
+\langle\xi\rangle- \xi_0 \approx\frac1\beta\qquad\qquad\text{(11.11)}
 $$
 
 This can be measured. RNA molecules that bind GTP need about 10 more bits for each tenfold in affinity. That is 6.9 nats for $2.3\thinspace kT$, so $\beta= 3$. Of all RNAs that bind as well as some standard, the typical one is better by a third of a $kT$.
@@ -131,7 +131,7 @@ No one can count $W$. But it can be caught between two bounds, and both come fro
 *From above, by design.* Draw sequences by some rule $P$, and let the share $x$ of them work. The working ones follow $P$ restricted to $W$. No distribution confined to $W$ has less information than $-\ln q(W)$, so
 
 $$
-I \thickspace\le\thickspace  \ln\frac1x + \Big\langle\ln\frac{P(s)}{q(s)}\Big\rangle_{\text{working}} \tag{11.12}
+I \ \le\  \ln\frac1x + \Big\langle\ln\frac{P(s)}{q(s)}\Big\rangle_{\text{working}} \qquad\qquad\text{(11.12)}
 $$
 
 The last term is the information in the rule itself. A sound rule for design is therefore a measurement. Bundles of four helices that bind heme can be made in this way. Five places in each helix of 26 are fixed, and the others need only be oily or not in the right pattern. This leaves some $10^{60}$ sequences of 104 letters out of $10^{135}$, or 250 bits, against the 450 it would take to fix them all. If only one design in a hundred worked, it would add 7 bits. The heme binders of every other fold can only lower the figure.
@@ -139,7 +139,7 @@ The last term is the information in the rule itself. A sound rule for design is 
 *From below, by comparison.* Take a fair sample of working sequences and ask of each place separately how far its letters depart from the reference. If the letters of the reference are independent, then
 
 $$
-\sum_{i=1}^n \sum_a p_i(a)\ln\frac{p_i(a)}{q_a} \thickspace\le\thickspace  I \tag{11.13}
+\sum_{i=1}^n \sum_a p_i(a)\ln\frac{p_i(a)}{q_a} \ \le\  I \qquad\qquad\text{(11.13)}
 $$
 
 What is missed is whatever the letters do in concert. The sample must be fair. Sequences taken from living things share ancestors as well as functions, and may seem to need more than they do.
@@ -147,7 +147,7 @@ What is missed is whatever the letters do in concert. The sample must be fair. S
 *From what is asked.* The information needed is sometimes known beforehand. Let a protein have to find $\gamma$ places in a genome of $G$. By chance alone, a pattern of information $I$ occurs at $Ge^{-I}$ places. The true ones can be told from the false only if these are no more than $\gamma$:
 
 $$
-I \thickspace\approx\thickspace  \ln\frac{G}{\gamma} \tag{11.14}
+I \ \approx\  \ln\frac{G}{\gamma} \qquad\qquad\text{(11.14)}
 $$
 
 The left side is measured from the letters of the sites, by (11.13). The right side is measured by counting, and it contains no letters at all. Schneider found that the two agree for many proteins. The sites that mark the end of an intron in human genes carry 9.4 bits, and 9.7 are needed to find them. Here the surroundings are the genome, and it is they who set how much must be told apart. In a genome twice as long, the same protein would need sites with one bit more.
@@ -157,7 +157,7 @@ The left side is measured from the letters of the sites, by (11.13). The right s
 Let $N$ sequences be drawn from the reference, afresh each time. The chance that at least one of them works is
 
 $$
-1-(1-e^{-I})^N \thickspace\approx\thickspace  1-\exp(-N e^{-I}) \tag{11.15}
+1-(1-e^{-I})^N \ \approx\  1-\exp(-N e^{-I}) \qquad\qquad\text{(11.15)}
 $$
 
 It is near one if $\ln N$ exceeds $I$ and near zero if it falls short. The size of the space, $m^{n}$, has dropped out. **That the space of sequences is too large to be searched is true and beside the point.** What matters is the share of it that will do. The vastness is even a help: it leaves room for a large share to be a tiny one, so that many functions can each have many sequences.
@@ -171,7 +171,7 @@ Here $q$ is the reference the supply provides. In one experiment $6 \times10^{12
 How often does a single change do no harm? Take letters equally common, and let $\nu$ be the share of all single changes that leave a working sequence working, averaged over $W$. Then
 
 $$
-\nu\thickspace\le\thickspace  1 - \frac{I}{n\ln m} \tag{11.16}
+\nu\ \le\  1 - \frac{I}{n\ln m} \qquad\qquad\text{(11.16)}
 $$
 
 The proof is short. Draw $s$ at random from $W$. Its entropy, $n\thinspace\ln m - I$, is at least the sum over places of the entropy of one letter when all others are given. If $k_{i}$ letters are allowed at place $i$, given the others, that entropy is the mean of $\ln k_{i}$. And since the logarithm is concave, $\ln k$ is at least $(k - 1)\thinspace\ln m/(m - 1)$ for $k$ between 1 and $m$. The sum of the $k_{i} - 1$ is the number of harmless changes, and (11.16) follows.
@@ -185,19 +185,19 @@ A sequence that is copied is miscopied. Let each letter, at each copying, be red
 Selection holds the cloud against this, and pays the rent $\rho$. Time is counted here in turns, so $\rho$ is the rent per turn, written $r$ in Part One. By equation (8.6), if $a(s)$ is the share of ancestors that had sequence $s$, and $f = \sqrt{a/q}$,
 
 $$
-\rho= \tfrac12\sum_{s,t} q_s\thinspace k_{ts}\thinspace\big(f_s - f_t\big)^2 \tag{11.17}
+\rho= \tfrac12\sum_{s,t} q_s\thinspace k_{ts}\thinspace\big(f_s - f_t\big)^2 \qquad\qquad\text{(11.17)}
 $$
 
 where $k_{ts}$ is the chance per turn that $s$ is miscopied as $t$. This is a kinetic energy. It is small if $f$ changes little from each sequence to its neighbours. But a cloud with much information is confined to a small part of the space, and there $f$ must fall to zero over a short way. The two demands conflict, as they do for a particle in a box, and there is a theorem that says by how much. It is the logarithmic Sobolev inequality, and for sequences it reads
 
 $$
-\rho\thickspace\ge\thickspace  \kappa\thinspace\alpha\thinspace  \sum_s a_s\ln\frac{a_s}{q_s}, \qquad\alpha= \frac{1-2q_{\min}}{\ln(1/q_{\min}-1)} \tag{11.18}
+\rho\ \ge\  \kappa\thinspace\alpha\thinspace  \sum_s a_s\ln\frac{a_s}{q_s}, \qquad\alpha= \frac{1-2q_{\min}}{\ln(1/q_{\min}-1)} \qquad\qquad\text{(11.18)}
 $$
 
 Here $q_{\mathrm{min}}$ is the share of the rarest letter, and $\alpha= \tfrac12$ for two equal letters. The length doesn’t appear. If only working sequences leave lasting lines, the sum is at least $I$. So
 
 $$
-\rho\thickspace\ge\thickspace  \kappa\thinspace\alpha\thinspace I \tag{11.19}
+\rho\ \ge\  \kappa\thinspace\alpha\thinspace I \qquad\qquad\text{(11.19)}
 $$
 
 **Every nat a function needs costs at least $\kappa\alpha$ per turn, whatever the function and however its sequences are arranged.** For four equal letters the rent is at least $0.61\thinspace\varepsilon I$, and for twenty $0.32\thinspace\varepsilon I$. If every letter is essential, it is $\varepsilon I/\ln m$, which is $0.72\thinspace\varepsilon I$ and $0.33\thinspace\varepsilon I$. Tolerance, neutral paths, and crowding into the safest corner can save a little of that, and no more (Figure 11.2).
@@ -211,7 +211,7 @@ So finding and keeping are not two unrelated prices. The first is paid once and 
 The rent per turn can’t exceed $\ln M - \lambda\langle\tau\rangle$, where each working sequence leaves $M$ copies. Hence
 
 $$
-I \thickspace\le\thickspace  \frac{\ln M-\lambda\langle\tau\rangle}{\kappa\thinspace\alpha} \tag{11.20}
+I \ \le\  \frac{\ln M-\lambda\langle\tau\rangle}{\kappa\thinspace\alpha} \qquad\qquad\text{(11.20)}
 $$
 
 Eigen’s limit was a limit on the length of a message, or on the number of its essential letters. Here it is a limit on function. **With a given accuracy there are things that no sequence can be kept doing, long or short.**

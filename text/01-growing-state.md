@@ -17,13 +17,13 @@ Bath and list are the conditions of the problem, as temperature and volume are f
 Let $F$ be the rate at which each content changes, by every process together:
 
 $$
-\frac{dz}{dt} = F(z) \tag{1.1}
+\frac{dz}{dt} = F(z) \qquad\qquad\text{(1.1)}
 $$
 
 $F$ may be as complicated as chemistry can make it. One thing about it is simple. Reactions inside depend on concentrations, and the total rate of a reaction is a concentration law times the volume. Exchange with the bath is proportional to the membrane, which is itself one of the contents. Put two cells of the same composition side by side, call them one, and every amount and every rate has doubled:
 
 $$
-F(s z) = s\thinspace F(z) \tag{1.2}
+F(s z) = s\thinspace F(z) \qquad\qquad\text{(1.2)}
 $$
 
 A function with this property is said to be of degree one. The property is that of extensive quantities in thermodynamics, extended to rates. It says that a cell has no preferred size. It fails when distance matters, either because the inside is not stirred or because the shape no longer lets the membrane grow with the rest.
@@ -31,7 +31,7 @@ A function with this property is said to be of degree one. The property is that 
 Euler’s theorem on such functions allows (1.1) to be written as a matrix equation, without approximation:
 
 $$
-F(z) = K(z)\thinspace z, \qquad K_{ij} = \frac{\partial F_i}{\partial z_j} \tag{1.3}
+F(z) = K(z)\thinspace z, \qquad K_{ij} = \frac{\partial F_i}{\partial z_j} \qquad\qquad\text{(1.3)}
 $$
 
 $K$ is the table of responses: how much faster content $i$ is made when a little of content $j$ is added. By (1.2) it depends on the proportions of the contents and not on their amounts.
@@ -41,7 +41,7 @@ $K$ is the table of responses: how much faster content $i$ is made when a little
 Look for a state in which all contents grow alike, in proportion to $e^{\lambda t}$. Then
 
 $$
-K(z)\thinspace z = \lambda\thinspace z \tag{1.4}
+K(z)\thinspace z = \lambda\thinspace z \qquad\qquad\text{(1.4)}
 $$
 
 **The growing cell is an eigenstate, and its growth rate is the eigenvalue.** The state fixes the proportions of the contents. Their amounts remain free, as the amplitude of an eigenvector always does.
@@ -51,7 +51,7 @@ Equation (1.4) has the form of an eigenvalue problem but not the linearity of on
 Does such a state exist? Measure the size of a cell by the mass of its contents, and let $y$ be the contents per unit mass. By (1.2), $y$ has a motion of its own, whatever the size:
 
 $$
-\frac{dy}{dt} = F(y) - \lambda(y)\thinspace y \tag{1.5}
+\frac{dy}{dt} = F(y) - \lambda(y)\thinspace y \qquad\qquad\text{(1.5)}
 $$
 
 where $\lambda(y)$ is the rate at which mass is gained at composition $y$. No amount can become negative, since what is absent can’t be used up. So the flow (1.5) never leaves the set of possible compositions, which is closed and bounded and has no holes. By Brouwer’s theorem a flow on such a set has at least one point of rest. **For any parts list in any bath, there is at least one composition that the cell would keep.**
@@ -67,7 +67,7 @@ The state found by Brouwer’s theorem may lack some of the parts. We want the o
 Parts are lost. They break, and growth thins them out. In a state that keeps its proportions, each part must be replaced as fast as it is lost, and all of it must be made by the parts present, out of food, or taken up by them from the bath. This is the **closure condition**:
 
 $$
-F(z) = \lambda z, \qquad z_i > 0 \ \text{for every part on the list}, \qquad\lambda\ge0 \tag{1.6}
+F(z) = \lambda z, \qquad z_i > 0 \ \text{for every part on the list}, \qquad\lambda\ge0 \qquad\qquad\text{(1.6)}
 $$
 
 It is the same equation as (1.4). **To say that a list of parts is closed is to say that it has a growing state with every part in it.**
@@ -77,7 +77,7 @@ A list may fail in two ways. A part may be on it that no part makes and the bath
 The sign of $\lambda$ can be read from a count. Let part $j$ make part $i$ at the rate $M_{ij}$, at the composition of the state, and let it be lost at the rate $d_{j}$. During its life it makes $M_{ij}/d_{j}$ of part $i$. Let $\mathcal{R}$ be the largest eigenvalue of this table of replacements. Then
 
 $$
-\lambda\ge0 \quad\Longleftrightarrow\quad\mathcal R \ge1, \qquad\text{and}\qquad\mathcal R = 1 + \frac{\lambda}{d} \tag{1.7}
+\lambda\ge0 \quad\Longleftrightarrow\quad\mathcal R \ge1, \qquad\text{and}\qquad\mathcal R = 1 + \frac{\lambda}{d} \qquad\qquad\text{(1.7)}
 $$
 
 with the second relation when all parts are lost at the same rate $d$. **On average, the parts of a living thing make at least one replacement each before they fall apart.** Exactly one is standing still.
@@ -93,7 +93,7 @@ The smallest list that describes a cell and not merely a reaction has two parts,
 Let there be $M$ machines and an amount $W$ of membrane. Food stands at $c_{0}$ in the bath and at $c$ inside. It crosses at a rate proportional to $W(c_{0} - c)$ and is built into parts at a rate proportional to $M(c - c_{1})$, where $c_{1}$ is the level at which building stalls. If there is little free food inside, the two rates are equal, and $c$ can be eliminated:
 
 $$
-J = \big(1-e^{-X}\big)\thinspace\frac{pW\thinspace kM}{pW + kM}, \qquad e^{-X} = \frac{c_1}{c_0} \tag{1.8}
+J = \big(1-e^{-X}\big)\thinspace\frac{pW\thinspace kM}{pW + kM}, \qquad e^{-X} = \frac{c_1}{c_0} \qquad\qquad\text{(1.8)}
 $$
 
 Here $p$ and $k$ are the greatest rates at which a unit of membrane can admit and a machine can build, and $X$ is the fall in free energy, in units of $kT$, from food in the bath to finished part. The two steps act like resistances in series. $J$ is of degree one, as it must be.
@@ -101,13 +101,13 @@ Here $p$ and $k$ are the greatest rates at which a unit of membrane can admit an
 The list says that a share $f$ of what is built is machine and $1 - f$ is membrane. Parts of both kinds are lost at the rate $d$. Hence
 
 $$
-\frac{dM}{dt} = fJ - dM, \qquad\frac{dW}{dt} = (1-f)J - dW \tag{1.9}
+\frac{dM}{dt} = fJ - dM, \qquad\frac{dW}{dt} = (1-f)J - dW \qquad\qquad\text{(1.9)}
 $$
 
 Let $y$ be the share of machines in the contents. From (1.9), $dy/dt$ is the rate of building per part times $(f - y)$. A cell of any composition that can build at all moves towards $y = f$ and stays there. So there is one growing state, it is stable, and its growth rate is
 
 $$
-\lambda= \big(1-e^{-X}\big)\thinspace\frac{p\thinspace k\thinspace f(1-f)}{p(1-f) + k f} \thickspace-\thickspace  d \tag{1.10}
+\lambda= \big(1-e^{-X}\big)\thinspace\frac{p\thinspace k\thinspace f(1-f)}{p(1-f) + k f} \ -\  d \qquad\qquad\text{(1.10)}
 $$
 
 ![Figure 1.1](../figures/least-cell.png)
@@ -119,7 +119,7 @@ Three solutions of (1.4) are present: the growing state, a cell with no membrane
 A list of machines alone, $f = 1$, gives a dead cell, and so does a list of membrane alone. Between them is a best list:
 
 $$
-f^\ast  = \frac{\sqrt p}{\sqrt p + \sqrt k}, \qquad\lambda^\ast  = \big(1-e^{-X}\big)\thinspace\frac{p\thinspace k}{(\sqrt p + \sqrt k)^2} - d \tag{1.11}
+f^\ast  = \frac{\sqrt p}{\sqrt p + \sqrt k}, \qquad\lambda^\ast  = \big(1-e^{-X}\big)\thinspace\frac{p\thinspace k}{(\sqrt p + \sqrt k)^2} - d \qquad\qquad\text{(1.11)}
 $$
 
 If $\lambda^{\ast}$ is negative, no list of these two parts can live in this bath. There is a threshold in the push $X$ as well. It lies above zero, because parts decay: a cell in a bath only slightly better than equilibrium can build, but not fast enough.
@@ -129,7 +129,7 @@ If $\lambda^{\ast}$ is negative, no list of these two parts can live in this bat
 Take two cells of the same size and different composition. Both settle into the growing state, and from then on their contents stand in a constant ratio. Let $V(z)$ be this lasting size, relative to a cell that was in the growing state from the start. It is the cell’s **prospects**: its descendants in the long run, against those of the average cell. Prospects grow at the rate $\lambda$ along any course the cell takes, so
 
 $$
-F(z)\cdot\nabla V = \lambda\thinspace V, \qquad V(sz) = s\thinspace V(z) \tag{1.12}
+F(z)\cdot\nabla V = \lambda\thinspace V, \qquad V(sz) = s\thinspace V(z) \qquad\qquad\text{(1.12)}
 $$
 
 In the growing state, $\nabla V$ is the left eigenvector of $K$ belonging to $\lambda$. The right eigenvector says how much of each part there is. The left one says how much a little more of it would be worth.
@@ -137,7 +137,7 @@ In the growing state, $\nabla V$ is the left eigenvector of $K$ belonging to $\l
 For the least cell (1.12) can be solved:
 
 $$
-V \propto M^{\alpha}\thinspace W^{1-\alpha}, \qquad\alpha= \frac{p(1-f)}{p(1-f)+kf} \tag{1.13}
+V \propto M^{\alpha}\thinspace W^{1-\alpha}, \qquad\alpha= \frac{p(1-f)}{p(1-f)+kf} \qquad\qquad\text{(1.13)}
 $$
 
 The share $\alpha$ of the cell’s worth is held in its machines. It is also the share of control that machines have over building: raise $k$ by one per cent, and $J$ rises by $\alpha$ per cent. A part is worth much when it is the one that holds the others up. If either part is wholly missing, $V = 0$. **A dead cell is one without prospects.** This is a statement about its future, and no inventory of its contents replaces it.
@@ -149,7 +149,7 @@ On the best list $\alpha= f$. The share of building given to each part then equa
 Let $G$ be the free energy of the contents, $\dot W$ the free energy taken from food per unit time and $D$ the rate at which free energy is dissipated, all in units of $kT$. Then
 
 $$
-\lambda\thinspace G = \dot W - D, \qquad D \ge0 \tag{1.14}
+\lambda\thinspace G = \dot W - D, \qquad D \ge0 \qquad\qquad\text{(1.14)}
 $$
 
 In the least cell let each part store $g$. Building at the rate $J$ takes $J(g + X)$ from food. The dissipation is $JX$ in building, and $g$ for every part that falls apart. When the cell stands still, building just matches loss, and $D$ equals the whole of what is taken in. **Nothing is stored, nothing changes, and the food is spent all the same.** The cost of existing is $d(g + X)$ per unit time for each part.
@@ -161,7 +161,7 @@ This is what sets a cell apart from a crystal. A crystal in a saturated solution
 A single cell is not quite described by (1.4). Its molecules are counted in whole numbers, reactions happen by chance, its genome is copied at one moment and not gradually, and at some moment it divides. Put all of this into the internal state, and let $x$ be the label of that state. Now consider not one cell but a large number, so dilute that none affects another. Let $n_{x}$ be the mean number in state $x$. Twice as many cells do twice as much, whatever each is doing, so
 
 $$
-\frac{dn}{dt} = L\thinspace n, \qquad L\thinspace n = \lambda\thinspace n \ \text{ in steady growth} \tag{1.15}
+\frac{dn}{dt} = L\thinspace n, \qquad L\thinspace n = \lambda\thinspace n \ \text{ in steady growth} \qquad\qquad\text{(1.15)}
 $$
 
 This equation is linear, and exactly so. It is linear because cells are independent of one another. Equation (1.4) is linear only in appearance, because the parts of one cell are not.
@@ -183,7 +183,7 @@ The two are one theory. In passing from the amounts $z$ to the numbers of cells 
 In the other direction, take (1.15), multiply by the contents of each state and add over all cells. Division shares contents out and changes no sum. If cells do not die whole,
 
 $$
-\lambda\thinspace\langle z\rangle= \langle F(z)\rangle\tag{1.16}
+\lambda\thinspace\langle z\rangle= \langle F(z)\rangle\qquad\qquad\text{(1.16)}
 $$
 
 exactly, with averages over the cells of the population. Equation (1.4) follows if the average of $F$ is replaced by $F$ of the average. **$L$ is the many-body problem, and $K$ is its mean field.** What the replacement costs is worked out in Chapter 2.
@@ -197,7 +197,7 @@ If (1.2) held without limit, a cell would never need to divide. It is geometry t
 Let a cell be born as a sphere of area $A_{0}$, and let area and volume both grow by the factor $s$. A sphere holding the new volume needs only the area $s^{2/3}A_{0}$. The membrane in excess is
 
 $$
-\frac{\Delta A}{A_0} = s - s^{2/3} \tag{1.17}
+\frac{\Delta A}{A_0} = s - s^{2/3} \qquad\qquad\text{(1.17)}
 $$
 
 which is zero at birth and grows steadily (Figure 1.2). When $s = 2$ the cell has the area and the volume of exactly two spheres like the first. **Growth in fixed proportions makes the membrane of the next cell, and division is the shape in which the proportions fit again.** Whether the membrane finds that shape unaided is a question about its mechanics, and it is open (Chapter 13).
@@ -274,7 +274,7 @@ $$
 By the Cauchy–Schwarz inequality,
 
 $$
-\Big(\sum_i \frac{1}{k_i f_i}\Big)\Big(\sum_i f_i\Big) \thickspace\ge\thickspace  \Big(\sum_i \frac{1}{\sqrt{k_i}}\Big)^2
+\Big(\sum_i \frac{1}{k_i f_i}\Big)\Big(\sum_i f_i\Big) \ \ge\  \Big(\sum_i \frac{1}{\sqrt{k_i}}\Big)^2
 $$
 
 with equality when $f_{i}$ is proportional to $1/\sqrt{k_{i}}$. This is the best list, and it gives the stated $\lambda^{\ast}$. Each further part adds $1/\sqrt{k}$ to $(\lambda^{\ast} + d)^{-1/2}$. For $n$ parts of equal rate, $\lambda^{\ast} + d = k/n^{2}$. Twice as many steps in series make growth four times slower, once because there are twice as many parts to build and once because each has half the share.

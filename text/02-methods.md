@@ -13,7 +13,7 @@ The definition of a state looks harmless and carries most of the weight. If the 
 For two dilute substances $A$ and $B$ in a volume $V$, an event needs one molecule of each to meet. The number of pairs is the product of the counts, and a given pair meets the more rarely the larger the volume:
 
 $$
-\text{rate} = k\thinspace\frac{n_A\thinspace n_B}{V} \tag{2.1}
+\text{rate} = k\thinspace\frac{n_A\thinspace n_B}{V} \qquad\qquad\text{(2.1)}
 $$
 
 This is the law of mass action, for counts. If all counts and the volume are doubled, the rate doubles. That is the property of degree one on which Chapter 1 rests.
@@ -23,7 +23,7 @@ This is the law of mass action, for counts. If all counts and the volume are dou
 It says nothing about how fast an event is. It fixes the ratio of an event to its reverse. Let $L_{yx}$ be the rate of going from $x$ to $y$, $G$ the free energy of a cell in a given state, and $w$ the free energy the bath gives up in the event. Then
 
 $$
-\frac{L_{yx}}{L_{xy}} = e^{\sigma_{yx}}, \qquad\sigma_{yx} = w_{yx} - (G_y - G_x) \tag{2.2}
+\frac{L_{yx}}{L_{xy}} = e^{\sigma_{yx}}, \qquad\sigma_{yx} = w_{yx} - (G_y - G_x) \qquad\qquad\text{(2.2)}
 $$
 
 The reason is short. Close the box and wait. At equilibrium the states have probabilities proportional to $e^{-G}$, bath included, and each event is as frequent as its reverse. That fixes the ratio. But a molecule about to react doesn’t know whether the box is closed, so the ratio is the same when it is open.
@@ -33,7 +33,7 @@ The quantity $\sigma$ is the free energy dissipated in the event. **Each event i
 Counting and thermodynamics are not independent. For dilute contents the free energy is
 
 $$
-G(n) = \sum_i \Big[\thinspace  n_i\thinspace\mu_i^\circ+ \ln n_i! - n_i \ln\frac{V}{v_0} \Big] \tag{2.3}
+G(n) = \sum_i \Big[\thinspace  n_i\thinspace\mu_i^\circ+ \ln n_i! - n_i \ln\frac{V}{v_0} \Big] \qquad\qquad\text{(2.3)}
 $$
 
 with $v_{0}$ a fixed reference volume. The term $\ln n!$ is there because molecules of a kind are alike. Put (2.3) in (2.2), and the factors of $n$ in (2.1) come out of it. Mass action and the ideal free energy are the same assumption.
@@ -41,7 +41,7 @@ with $v_{0}$ a fixed reference volume. The term $\ln n!$ is there because molecu
 **Cycles.** Follow a series of events that brings the cell back to its starting state. $G$ returns to its first value, so all its changes cancel, and
 
 $$
-\prod_{\text{cycle}} \frac{L_{yx}}{L_{xy}} = e^{A}, \qquad A = \sum_{\text{cycle}} w_{yx} \tag{2.4}
+\prod_{\text{cycle}} \frac{L_{yx}}{L_{xy}} = e^{A}, \qquad A = \sum_{\text{cycle}} w_{yx} \qquad\qquad\text{(2.4)}
 $$
 
 The drive $A$ of a cycle is what the bath gives up in one turn. If the bath is at equilibrium with itself $A$ is zero, and the cycle turns as often one way as the other, whatever catalysts are present. An enzyme can choose which cycles are fast. It can’t choose which way they run. Chapter 9 builds the theory of enzymes on this.
@@ -53,7 +53,7 @@ For a system that doesn’t divide, the probability $p$ of each state obeys $dp/
 Let the system now be a cell in a dilute, held bath. An event may take away one cell and leave two, or none. The mean numbers of cells in each state obey the same equation,
 
 $$
-\frac{dn}{dt} = L\thinspace n, \qquad\sum_y L_{yx} = b_x - \delta_x \tag{2.5}
+\frac{dn}{dt} = L\thinspace n, \qquad\sum_y L_{yx} = b_x - \delta_x \qquad\qquad\text{(2.5)}
 $$
 
 and only the columns have changed. They add up to the rate $b$ at which a cell in state $x$ divides, less the rate $\delta$ at which it dies. **Probability is the special case of number in which nothing multiplies.** The familiar steady state is the eigenvector of $L$ with eigenvalue zero. The growing state is the eigenvector with eigenvalue $\lambda$, and nothing requires $\lambda$ to be zero.
@@ -65,7 +65,7 @@ Equation (2.5) is exact for means at any numbers, even for a single founding cel
 Consider one kind of event in the whole population. Let it occur $a$ times per unit time, and its reverse $b$ times. The force behind it is $\ln(a/b)$, and the rate of dissipation is
 
 $$
-D = \sum_{\text{events}} (a-b)\thinspace\ln\frac{a}{b} \thickspace\ge\thickspace  0 \tag{2.6}
+D = \sum_{\text{events}} (a-b)\thinspace\ln\frac{a}{b} \ \ge\  0 \qquad\qquad\text{(2.6)}
 $$
 
 Every term is positive or zero, since the two factors always have the same sign. This $D$ is the one that stands in $\lambda G = \dot W - D$. It belongs to the population as a whole, dying cells included, at one moment.
@@ -75,7 +75,7 @@ There is a second quantity, the $\sigma$ of (2.2) added up along the history of 
 Now suppose that some states can’t be told apart, or that we choose not to. Their events are added together, and $a$ and $b$ become sums. The function $(a - b)\thinspace\ln(a/b)$ is convex and of degree one, and for such a function the value at a sum never exceeds the sum of the values:
 
 $$
-\Big(\sum_i a_i-\sum_i b_i\Big)\ln\frac{\sum_i a_i}{\sum_i b_i} \thickspace\le\thickspace  \sum_i (a_i-b_i)\ln\frac{a_i}{b_i} \tag{2.7}
+\Big(\sum_i a_i-\sum_i b_i\Big)\ln\frac{\sum_i a_i}{\sum_i b_i} \ \le\  \sum_i (a_i-b_i)\ln\frac{a_i}{b_i} \qquad\qquad\text{(2.7)}
 $$
 
 **What is left out of a description goes on dissipating unseen.** A simplified model may give the right rates and the right growth. The dissipation it shows is a lower bound. The two sides of (2.7) agree when all the events that were joined had the same force, and in particular when the states that were merged are at equilibrium with one another and the joined events take the same free energy from the bath.
@@ -85,7 +85,7 @@ $$
 Most of what happens in a cell is finished long before anything we care about. Let some events be fast and others slow. The fast ones settle into a steady distribution $\pi(u)$ over the fast variables $u$, at each value of the slow ones. A slow event then proceeds at its average rate:
 
 $$
-\bar k = \sum_u \pi(u)\thinspace k(u) \tag{2.8}
+\bar k = \sum_u \pi(u)\thinspace k(u) \qquad\qquad\text{(2.8)}
 $$
 
 The fast variables have gone from the state. Their effect remains in the way $\bar{k}$ depends on the slow ones. This was done for the food inside the least cell, which vanished from the state and left behind a building rate that is no longer mass action. Every law of saturation in this book arises so.
@@ -95,7 +95,7 @@ A variable may be removed when it turns over many times while the slow ones chan
 It may be objected that a pool of a few molecules can’t be replaced by an average. Whether it can depends on the waiting time. Let a pool hold $n$ molecules on average, each staying for a time $\tau$ at random. The relative variance of its average over a time $T$ is
 
 $$
-\frac{2\tau}{n\thinspace T} \tag{2.9}
+\frac{2\tau}{n\thinspace T} \qquad\qquad\text{(2.9)}
 $$
 
 The number that must be large is $nT/\tau$, the number that pass through. **What makes a quantity definite is not how many molecules are present but how many come and go while it is being read.** A bacterium holds some 15 free protons, each for about a microsecond. Over a millisecond its acidity is definite to about one per cent.
@@ -105,7 +105,7 @@ The number that must be large is $nT/\tau$, the number that pass through. **What
 Multiply (2.5) by the contents of each state and add. Division shares contents out without changing their sum, so if cells don’t die whole,
 
 $$
-\lambda\thinspace\langle z\rangle= \langle F(z)\rangle\tag{2.10}
+\lambda\thinspace\langle z\rangle= \langle F(z)\rangle\qquad\qquad\text{(2.10)}
 $$
 
 The equation of Chapter 1, $F(z) = \lambda z$, has the function outside the average. How far apart are the two?
@@ -115,7 +115,7 @@ First, size makes no difference. $F$ is of degree one, so cells of the same comp
 Second, the error often has a definite sign. Let every component of $F$ be concave, as it is when rates saturate or need two different parts, and let more of one part never slow the making of another. Then the average of $F$ is no greater than $F$ at the average, and so $F(\langle z\rangle) \ge\lambda\langle z\rangle$. A large cell started with the contents $\langle z\rangle$ therefore grows at least as fast as $\lambda$, and goes on doing so. Writing $\lambda_{K}$ for its growth rate in the growing state,
 
 $$
-\lambda\thickspace\le\thickspace  \lambda_K \tag{2.11}
+\lambda\ \le\  \lambda_K \qquad\qquad\text{(2.11)}
 $$
 
 **In such a cell chance never helps.** Molecules that arrive in unequal numbers leave some cells with machines they can’t feed, and others with food they can’t use. Where a rate curves upwards, as when several copies of one part must act together, chance may help.
@@ -123,13 +123,13 @@ $$
 Third, the size of the error is known. Take the least cell of Chapter 1, now counted molecule by molecule, with parts dealt at random at division. Let it hold $s$ parts of which $M$ are machines. To leading order the scatter of $M$ is that of $s$ parts each drawn as a machine with probability $f$:
 
 $$
-\big\langle(M - f s)^2 \big\rangle= f(1-f)\thinspace s \tag{2.12}
+\big\langle(M - f s)^2 \big\rangle= f(1-f)\thinspace s \qquad\qquad\text{(2.12)}
 $$
 
 This holds at every size between birth and division. Growth adds parts by drawing them, loss removes them blindly, and division deals them blindly, and a random draw is left random by all three. Let $j(y)$ be the rate of building per part at machine share $y$. Then
 
 $$
-\lambda= \lambda_K + \frac{f(1-f)\thinspace j''(f)}{2\thinspace\langle s\rangle} + \dots\tag{2.13}
+\lambda= \lambda_K + \frac{f(1-f)\thinspace j''(f)}{2\thinspace\langle s\rangle} + \dots\qquad\qquad\text{(2.13)}
 $$
 
 ![Figure 2.1](../figures/counted-cell.png)
@@ -145,7 +145,7 @@ The expansion in $1/\langle s\rangle$ hides two effects, because both are expone
 **Nothing left.** Let a part that can’t be made without itself be present in $N$ copies at division, each dealt at random. A daughter gets none with probability $2^{-N}$. If division takes a time $T$ and such daughters are lost,
 
 $$
-\lambda\thinspace T = \ln\big[\thinspace2\thinspace(1-2^{-N})\thinspace\big] \tag{2.14}
+\lambda\thinspace T = \ln\big[\thinspace2\thinspace(1-2^{-N})\thinspace\big] \qquad\qquad\text{(2.14)}
 $$
 
 With $N = 1$ this is zero. The copy is handed on, and nothing multiplies. With $N = 2$ a quarter of the daughters are lost, where a mean field would see one copy each and no loss. With $N = 20$ the loss is one in a million. A cell with many such parts, $K$ kinds in all, needs $N$ well above $\log_{2}K$ of each. For 4,000 kinds, $\log_{2}K$ is 12.
@@ -159,7 +159,7 @@ A genome is present in two copies at division. **It can’t be left to chance, a
 So far a cell has been a point. It has positions as well, and they too can be put in the state. They may be left out when mixing is one of the fast events of Section 2.5. A molecule with diffusion constant $D_{A}$ that lasts for a time $\tau$ travels
 
 $$
-\ell= \sqrt{D_A\thinspace\tau} \tag{2.15}
+\ell= \sqrt{D_A\thinspace\tau} \qquad\qquad\text{(2.15)}
 $$
 
 If $\ell$ is much greater than the cell, the substance is uniform. If it is less, the substance has a map and not merely an amount, and $D\nabla^{2}c$ must be added to its equation. Chapter 4 applies this to bacteria, which are uniform for nearly everything.
@@ -167,7 +167,7 @@ If $\ell$ is much greater than the cell, the substance is uniform. If it is less
 Even in a uniform cell diffusion sets a limit. Two molecules react no faster than they meet. In three dimensions, if they react on touching at distance $r$,
 
 $$
-k \thickspace\le\thickspace  4\pi\thinspace(D_A + D_B)\thinspace r \tag{2.16}
+k \ \le\  4\pi\thinspace(D_A + D_B)\thinspace r \qquad\qquad\text{(2.16)}
 $$
 
 This is the greatest value of the constant in (2.1). That it is a constant at all depends on the number of dimensions. In space, two molecules that miss each other have a fair chance of never meeting again. In a plane they always meet again. For reactions between parts within a membrane there is strictly no rate constant: $k$ falls slowly, as one over the logarithm of the distance between partners. **The mean field is at its weakest in the membrane.** The phenomenon is known from the theory of phase transitions, where fluctuations matter more the fewer the dimensions.
@@ -177,7 +177,7 @@ This is the greatest value of the constant in (2.1). That it is a constant at al
 The inside of a cell isn’t dilute. Large molecules occupy between a third and a half of the interior of *E. coli*. Each excludes the others from its own neighbourhood, and the free energy (2.3) gains a term. For equal hard spheres that fill a fraction $\varphi$ of the volume, the free energy of adding one more rises by
 
 $$
-\ln\gamma= \frac{8\varphi- 9\varphi^2 + 3\varphi^3}{(1-\varphi)^3} \tag{2.17}
+\ln\gamma= \frac{8\varphi- 9\varphi^2 + 3\varphi^3}{(1-\varphi)^3} \qquad\qquad\text{(2.17)}
 $$
 
 At $\varphi= 0.34$ this is 6.2, so such a molecule behaves as if it were some 500 times as concentrated. Crowding of this strength is no small correction.
@@ -252,7 +252,7 @@ $$
 The probability of having died out by time $t$ rises from zero and can’t pass the smaller root, so $\varepsilon= \delta/b$, and the line lasts with probability $1 - \delta/b$. Equation (2.5) has a single state here and gives the mean number $e^{(b - \delta)t}$. This mean includes the lines that have ended. The lines that last carry all of it at late times, so their mean size is
 
 $$
-\frac{b}{b-\delta}\thickspace e^{(b-\delta)t}
+\frac{b}{b-\delta}\ e^{(b-\delta)t}
 $$
 
 When $b$ is only slightly greater than $\delta$, a few lines are very large and most have ended. The mean describes neither.

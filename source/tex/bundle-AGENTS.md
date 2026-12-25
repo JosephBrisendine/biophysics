@@ -18,7 +18,7 @@ You are probably here because someone asked you to read this book for them, expl
 
 `index.json` holds a list of `chapters`. Each has `number`, `title`, `file`, `sections`, `equations` (`number`, `latex`), `figures`, `tables`, `statements`, `problems` and `sources` (`cited_as`, `url`). In all there are @equations@ numbered equations, @figures@ figures, @tables@ tables, @problems@ problems and @sources@ links to sources.
 
-The Markdown uses `$…$` for mathematics in a line and `$$…$$` for displayed equations, with the book's own number in `\tag{…}`. All cross-references are written out, so `(8.6)` is the sixth numbered equation of Chapter 8. Numbers agree with the PDF. Page numbers will change between versions, so don't cite by page.
+The Markdown uses `$…$` for mathematics in a line and `$$…$$` for displayed equations, with the book's own number at the right-hand end as `\qquad\qquad \text{(6.1)}`. That number is a label and not part of the equation. All cross-references are written out, so `(8.6)` is the sixth numbered equation of Chapter 8. Numbers agree with the PDF. Page numbers will change between versions, so don't cite by page.
 
 ## How a chapter is built
 

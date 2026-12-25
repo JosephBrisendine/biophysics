@@ -91,13 +91,13 @@ Bath and list are the conditions of the problem, as temperature and volume are f
 Let $F$ be the rate at which each content changes, by every process together:
 
 $$
-\frac{dz}{dt} = F(z) \tag{1.1}
+\frac{dz}{dt} = F(z) \qquad\qquad\text{(1.1)}
 $$
 
 $F$ may be as complicated as chemistry can make it. One thing about it is simple. Reactions inside depend on concentrations, and the total rate of a reaction is a concentration law times the volume. Exchange with the bath is proportional to the membrane, which is itself one of the contents. Put two cells of the same composition side by side, call them one, and every amount and every rate has doubled:
 
 $$
-F(s z) = s\thinspace F(z) \tag{1.2}
+F(s z) = s\thinspace F(z) \qquad\qquad\text{(1.2)}
 $$
 
 A function with this property is said to be of degree one. The property is that of extensive quantities in thermodynamics, extended to rates. It says that a cell has no preferred size. It fails when distance matters, either because the inside is not stirred or because the shape no longer lets the membrane grow with the rest.
@@ -105,7 +105,7 @@ A function with this property is said to be of degree one. The property is that 
 Euler’s theorem on such functions allows (1.1) to be written as a matrix equation, without approximation:
 
 $$
-F(z) = K(z)\thinspace z, \qquad K_{ij} = \frac{\partial F_i}{\partial z_j} \tag{1.3}
+F(z) = K(z)\thinspace z, \qquad K_{ij} = \frac{\partial F_i}{\partial z_j} \qquad\qquad\text{(1.3)}
 $$
 
 $K$ is the table of responses: how much faster content $i$ is made when a little of content $j$ is added. By (1.2) it depends on the proportions of the contents and not on their amounts.
@@ -115,7 +115,7 @@ $K$ is the table of responses: how much faster content $i$ is made when a little
 Look for a state in which all contents grow alike, in proportion to $e^{\lambda t}$. Then
 
 $$
-K(z)\thinspace z = \lambda\thinspace z \tag{1.4}
+K(z)\thinspace z = \lambda\thinspace z \qquad\qquad\text{(1.4)}
 $$
 
 **The growing cell is an eigenstate, and its growth rate is the eigenvalue.** The state fixes the proportions of the contents. Their amounts remain free, as the amplitude of an eigenvector always does.
@@ -125,7 +125,7 @@ Equation (1.4) has the form of an eigenvalue problem but not the linearity of on
 Does such a state exist? Measure the size of a cell by the mass of its contents, and let $y$ be the contents per unit mass. By (1.2), $y$ has a motion of its own, whatever the size:
 
 $$
-\frac{dy}{dt} = F(y) - \lambda(y)\thinspace y \tag{1.5}
+\frac{dy}{dt} = F(y) - \lambda(y)\thinspace y \qquad\qquad\text{(1.5)}
 $$
 
 where $\lambda(y)$ is the rate at which mass is gained at composition $y$. No amount can become negative, since what is absent can’t be used up. So the flow (1.5) never leaves the set of possible compositions, which is closed and bounded and has no holes. By Brouwer’s theorem a flow on such a set has at least one point of rest. **For any parts list in any bath, there is at least one composition that the cell would keep.**
@@ -141,7 +141,7 @@ The state found by Brouwer’s theorem may lack some of the parts. We want the o
 Parts are lost. They break, and growth thins them out. In a state that keeps its proportions, each part must be replaced as fast as it is lost, and all of it must be made by the parts present, out of food, or taken up by them from the bath. This is the **closure condition**:
 
 $$
-F(z) = \lambda z, \qquad z_i > 0 \ \text{for every part on the list}, \qquad\lambda\ge0 \tag{1.6}
+F(z) = \lambda z, \qquad z_i > 0 \ \text{for every part on the list}, \qquad\lambda\ge0 \qquad\qquad\text{(1.6)}
 $$
 
 It is the same equation as (1.4). **To say that a list of parts is closed is to say that it has a growing state with every part in it.**
@@ -151,7 +151,7 @@ A list may fail in two ways. A part may be on it that no part makes and the bath
 The sign of $\lambda$ can be read from a count. Let part $j$ make part $i$ at the rate $M_{ij}$, at the composition of the state, and let it be lost at the rate $d_{j}$. During its life it makes $M_{ij}/d_{j}$ of part $i$. Let $\mathcal{R}$ be the largest eigenvalue of this table of replacements. Then
 
 $$
-\lambda\ge0 \quad\Longleftrightarrow\quad\mathcal R \ge1, \qquad\text{and}\qquad\mathcal R = 1 + \frac{\lambda}{d} \tag{1.7}
+\lambda\ge0 \quad\Longleftrightarrow\quad\mathcal R \ge1, \qquad\text{and}\qquad\mathcal R = 1 + \frac{\lambda}{d} \qquad\qquad\text{(1.7)}
 $$
 
 with the second relation when all parts are lost at the same rate $d$. **On average, the parts of a living thing make at least one replacement each before they fall apart.** Exactly one is standing still.
@@ -167,7 +167,7 @@ The smallest list that describes a cell and not merely a reaction has two parts,
 Let there be $M$ machines and an amount $W$ of membrane. Food stands at $c_{0}$ in the bath and at $c$ inside. It crosses at a rate proportional to $W(c_{0} - c)$ and is built into parts at a rate proportional to $M(c - c_{1})$, where $c_{1}$ is the level at which building stalls. If there is little free food inside, the two rates are equal, and $c$ can be eliminated:
 
 $$
-J = \big(1-e^{-X}\big)\thinspace\frac{pW\thinspace kM}{pW + kM}, \qquad e^{-X} = \frac{c_1}{c_0} \tag{1.8}
+J = \big(1-e^{-X}\big)\thinspace\frac{pW\thinspace kM}{pW + kM}, \qquad e^{-X} = \frac{c_1}{c_0} \qquad\qquad\text{(1.8)}
 $$
 
 Here $p$ and $k$ are the greatest rates at which a unit of membrane can admit and a machine can build, and $X$ is the fall in free energy, in units of $kT$, from food in the bath to finished part. The two steps act like resistances in series. $J$ is of degree one, as it must be.
@@ -175,13 +175,13 @@ Here $p$ and $k$ are the greatest rates at which a unit of membrane can admit an
 The list says that a share $f$ of what is built is machine and $1 - f$ is membrane. Parts of both kinds are lost at the rate $d$. Hence
 
 $$
-\frac{dM}{dt} = fJ - dM, \qquad\frac{dW}{dt} = (1-f)J - dW \tag{1.9}
+\frac{dM}{dt} = fJ - dM, \qquad\frac{dW}{dt} = (1-f)J - dW \qquad\qquad\text{(1.9)}
 $$
 
 Let $y$ be the share of machines in the contents. From (1.9), $dy/dt$ is the rate of building per part times $(f - y)$. A cell of any composition that can build at all moves towards $y = f$ and stays there. So there is one growing state, it is stable, and its growth rate is
 
 $$
-\lambda= \big(1-e^{-X}\big)\thinspace\frac{p\thinspace k\thinspace f(1-f)}{p(1-f) + k f} \thickspace-\thickspace  d \tag{1.10}
+\lambda= \big(1-e^{-X}\big)\thinspace\frac{p\thinspace k\thinspace f(1-f)}{p(1-f) + k f} \ -\  d \qquad\qquad\text{(1.10)}
 $$
 
 ![Figure 1.1](figures/least-cell.png)
@@ -193,7 +193,7 @@ Three solutions of (1.4) are present: the growing state, a cell with no membrane
 A list of machines alone, $f = 1$, gives a dead cell, and so does a list of membrane alone. Between them is a best list:
 
 $$
-f^\ast  = \frac{\sqrt p}{\sqrt p + \sqrt k}, \qquad\lambda^\ast  = \big(1-e^{-X}\big)\thinspace\frac{p\thinspace k}{(\sqrt p + \sqrt k)^2} - d \tag{1.11}
+f^\ast  = \frac{\sqrt p}{\sqrt p + \sqrt k}, \qquad\lambda^\ast  = \big(1-e^{-X}\big)\thinspace\frac{p\thinspace k}{(\sqrt p + \sqrt k)^2} - d \qquad\qquad\text{(1.11)}
 $$
 
 If $\lambda^{\ast}$ is negative, no list of these two parts can live in this bath. There is a threshold in the push $X$ as well. It lies above zero, because parts decay: a cell in a bath only slightly better than equilibrium can build, but not fast enough.
@@ -203,7 +203,7 @@ If $\lambda^{\ast}$ is negative, no list of these two parts can live in this bat
 Take two cells of the same size and different composition. Both settle into the growing state, and from then on their contents stand in a constant ratio. Let $V(z)$ be this lasting size, relative to a cell that was in the growing state from the start. It is the cell’s **prospects**: its descendants in the long run, against those of the average cell. Prospects grow at the rate $\lambda$ along any course the cell takes, so
 
 $$
-F(z)\cdot\nabla V = \lambda\thinspace V, \qquad V(sz) = s\thinspace V(z) \tag{1.12}
+F(z)\cdot\nabla V = \lambda\thinspace V, \qquad V(sz) = s\thinspace V(z) \qquad\qquad\text{(1.12)}
 $$
 
 In the growing state, $\nabla V$ is the left eigenvector of $K$ belonging to $\lambda$. The right eigenvector says how much of each part there is. The left one says how much a little more of it would be worth.
@@ -211,7 +211,7 @@ In the growing state, $\nabla V$ is the left eigenvector of $K$ belonging to $\l
 For the least cell (1.12) can be solved:
 
 $$
-V \propto M^{\alpha}\thinspace W^{1-\alpha}, \qquad\alpha= \frac{p(1-f)}{p(1-f)+kf} \tag{1.13}
+V \propto M^{\alpha}\thinspace W^{1-\alpha}, \qquad\alpha= \frac{p(1-f)}{p(1-f)+kf} \qquad\qquad\text{(1.13)}
 $$
 
 The share $\alpha$ of the cell’s worth is held in its machines. It is also the share of control that machines have over building: raise $k$ by one per cent, and $J$ rises by $\alpha$ per cent. A part is worth much when it is the one that holds the others up. If either part is wholly missing, $V = 0$. **A dead cell is one without prospects.** This is a statement about its future, and no inventory of its contents replaces it.
@@ -223,7 +223,7 @@ On the best list $\alpha= f$. The share of building given to each part then equa
 Let $G$ be the free energy of the contents, $\dot W$ the free energy taken from food per unit time and $D$ the rate at which free energy is dissipated, all in units of $kT$. Then
 
 $$
-\lambda\thinspace G = \dot W - D, \qquad D \ge0 \tag{1.14}
+\lambda\thinspace G = \dot W - D, \qquad D \ge0 \qquad\qquad\text{(1.14)}
 $$
 
 In the least cell let each part store $g$. Building at the rate $J$ takes $J(g + X)$ from food. The dissipation is $JX$ in building, and $g$ for every part that falls apart. When the cell stands still, building just matches loss, and $D$ equals the whole of what is taken in. **Nothing is stored, nothing changes, and the food is spent all the same.** The cost of existing is $d(g + X)$ per unit time for each part.
@@ -235,7 +235,7 @@ This is what sets a cell apart from a crystal. A crystal in a saturated solution
 A single cell is not quite described by (1.4). Its molecules are counted in whole numbers, reactions happen by chance, its genome is copied at one moment and not gradually, and at some moment it divides. Put all of this into the internal state, and let $x$ be the label of that state. Now consider not one cell but a large number, so dilute that none affects another. Let $n_{x}$ be the mean number in state $x$. Twice as many cells do twice as much, whatever each is doing, so
 
 $$
-\frac{dn}{dt} = L\thinspace n, \qquad L\thinspace n = \lambda\thinspace n \ \text{ in steady growth} \tag{1.15}
+\frac{dn}{dt} = L\thinspace n, \qquad L\thinspace n = \lambda\thinspace n \ \text{ in steady growth} \qquad\qquad\text{(1.15)}
 $$
 
 This equation is linear, and exactly so. It is linear because cells are independent of one another. Equation (1.4) is linear only in appearance, because the parts of one cell are not.
@@ -257,7 +257,7 @@ The two are one theory. In passing from the amounts $z$ to the numbers of cells 
 In the other direction, take (1.15), multiply by the contents of each state and add over all cells. Division shares contents out and changes no sum. If cells do not die whole,
 
 $$
-\lambda\thinspace\langle z\rangle= \langle F(z)\rangle\tag{1.16}
+\lambda\thinspace\langle z\rangle= \langle F(z)\rangle\qquad\qquad\text{(1.16)}
 $$
 
 exactly, with averages over the cells of the population. Equation (1.4) follows if the average of $F$ is replaced by $F$ of the average. **$L$ is the many-body problem, and $K$ is its mean field.** What the replacement costs is worked out in Chapter 2.
@@ -271,7 +271,7 @@ If (1.2) held without limit, a cell would never need to divide. It is geometry t
 Let a cell be born as a sphere of area $A_{0}$, and let area and volume both grow by the factor $s$. A sphere holding the new volume needs only the area $s^{2/3}A_{0}$. The membrane in excess is
 
 $$
-\frac{\Delta A}{A_0} = s - s^{2/3} \tag{1.17}
+\frac{\Delta A}{A_0} = s - s^{2/3} \qquad\qquad\text{(1.17)}
 $$
 
 which is zero at birth and grows steadily (Figure 1.2). When $s = 2$ the cell has the area and the volume of exactly two spheres like the first. **Growth in fixed proportions makes the membrane of the next cell, and division is the shape in which the proportions fit again.** Whether the membrane finds that shape unaided is a question about its mechanics, and it is open (Chapter 13).
@@ -348,7 +348,7 @@ $$
 By the Cauchy–Schwarz inequality,
 
 $$
-\Big(\sum_i \frac{1}{k_i f_i}\Big)\Big(\sum_i f_i\Big) \thickspace\ge\thickspace  \Big(\sum_i \frac{1}{\sqrt{k_i}}\Big)^2
+\Big(\sum_i \frac{1}{k_i f_i}\Big)\Big(\sum_i f_i\Big) \ \ge\  \Big(\sum_i \frac{1}{\sqrt{k_i}}\Big)^2
 $$
 
 with equality when $f_{i}$ is proportional to $1/\sqrt{k_{i}}$. This is the best list, and it gives the stated $\lambda^{\ast}$. Each further part adds $1/\sqrt{k}$ to $(\lambda^{\ast} + d)^{-1/2}$. For $n$ parts of equal rate, $\lambda^{\ast} + d = k/n^{2}$. Twice as many steps in series make growth four times slower, once because there are twice as many parts to build and once because each has half the share.
@@ -413,7 +413,7 @@ The definition of a state looks harmless and carries most of the weight. If the 
 For two dilute substances $A$ and $B$ in a volume $V$, an event needs one molecule of each to meet. The number of pairs is the product of the counts, and a given pair meets the more rarely the larger the volume:
 
 $$
-\text{rate} = k\thinspace\frac{n_A\thinspace n_B}{V} \tag{2.1}
+\text{rate} = k\thinspace\frac{n_A\thinspace n_B}{V} \qquad\qquad\text{(2.1)}
 $$
 
 This is the law of mass action, for counts. If all counts and the volume are doubled, the rate doubles. That is the property of degree one on which Chapter 1 rests.
@@ -423,7 +423,7 @@ This is the law of mass action, for counts. If all counts and the volume are dou
 It says nothing about how fast an event is. It fixes the ratio of an event to its reverse. Let $L_{yx}$ be the rate of going from $x$ to $y$, $G$ the free energy of a cell in a given state, and $w$ the free energy the bath gives up in the event. Then
 
 $$
-\frac{L_{yx}}{L_{xy}} = e^{\sigma_{yx}}, \qquad\sigma_{yx} = w_{yx} - (G_y - G_x) \tag{2.2}
+\frac{L_{yx}}{L_{xy}} = e^{\sigma_{yx}}, \qquad\sigma_{yx} = w_{yx} - (G_y - G_x) \qquad\qquad\text{(2.2)}
 $$
 
 The reason is short. Close the box and wait. At equilibrium the states have probabilities proportional to $e^{-G}$, bath included, and each event is as frequent as its reverse. That fixes the ratio. But a molecule about to react doesn’t know whether the box is closed, so the ratio is the same when it is open.
@@ -433,7 +433,7 @@ The quantity $\sigma$ is the free energy dissipated in the event. **Each event i
 Counting and thermodynamics are not independent. For dilute contents the free energy is
 
 $$
-G(n) = \sum_i \Big[\thinspace  n_i\thinspace\mu_i^\circ+ \ln n_i! - n_i \ln\frac{V}{v_0} \Big] \tag{2.3}
+G(n) = \sum_i \Big[\thinspace  n_i\thinspace\mu_i^\circ+ \ln n_i! - n_i \ln\frac{V}{v_0} \Big] \qquad\qquad\text{(2.3)}
 $$
 
 with $v_{0}$ a fixed reference volume. The term $\ln n!$ is there because molecules of a kind are alike. Put (2.3) in (2.2), and the factors of $n$ in (2.1) come out of it. Mass action and the ideal free energy are the same assumption.
@@ -441,7 +441,7 @@ with $v_{0}$ a fixed reference volume. The term $\ln n!$ is there because molecu
 **Cycles.** Follow a series of events that brings the cell back to its starting state. $G$ returns to its first value, so all its changes cancel, and
 
 $$
-\prod_{\text{cycle}} \frac{L_{yx}}{L_{xy}} = e^{A}, \qquad A = \sum_{\text{cycle}} w_{yx} \tag{2.4}
+\prod_{\text{cycle}} \frac{L_{yx}}{L_{xy}} = e^{A}, \qquad A = \sum_{\text{cycle}} w_{yx} \qquad\qquad\text{(2.4)}
 $$
 
 The drive $A$ of a cycle is what the bath gives up in one turn. If the bath is at equilibrium with itself $A$ is zero, and the cycle turns as often one way as the other, whatever catalysts are present. An enzyme can choose which cycles are fast. It can’t choose which way they run. Chapter 9 builds the theory of enzymes on this.
@@ -453,7 +453,7 @@ For a system that doesn’t divide, the probability $p$ of each state obeys $dp/
 Let the system now be a cell in a dilute, held bath. An event may take away one cell and leave two, or none. The mean numbers of cells in each state obey the same equation,
 
 $$
-\frac{dn}{dt} = L\thinspace n, \qquad\sum_y L_{yx} = b_x - \delta_x \tag{2.5}
+\frac{dn}{dt} = L\thinspace n, \qquad\sum_y L_{yx} = b_x - \delta_x \qquad\qquad\text{(2.5)}
 $$
 
 and only the columns have changed. They add up to the rate $b$ at which a cell in state $x$ divides, less the rate $\delta$ at which it dies. **Probability is the special case of number in which nothing multiplies.** The familiar steady state is the eigenvector of $L$ with eigenvalue zero. The growing state is the eigenvector with eigenvalue $\lambda$, and nothing requires $\lambda$ to be zero.
@@ -465,7 +465,7 @@ Equation (2.5) is exact for means at any numbers, even for a single founding cel
 Consider one kind of event in the whole population. Let it occur $a$ times per unit time, and its reverse $b$ times. The force behind it is $\ln(a/b)$, and the rate of dissipation is
 
 $$
-D = \sum_{\text{events}} (a-b)\thinspace\ln\frac{a}{b} \thickspace\ge\thickspace  0 \tag{2.6}
+D = \sum_{\text{events}} (a-b)\thinspace\ln\frac{a}{b} \ \ge\  0 \qquad\qquad\text{(2.6)}
 $$
 
 Every term is positive or zero, since the two factors always have the same sign. This $D$ is the one that stands in $\lambda G = \dot W - D$. It belongs to the population as a whole, dying cells included, at one moment.
@@ -475,7 +475,7 @@ There is a second quantity, the $\sigma$ of (2.2) added up along the history of 
 Now suppose that some states can’t be told apart, or that we choose not to. Their events are added together, and $a$ and $b$ become sums. The function $(a - b)\thinspace\ln(a/b)$ is convex and of degree one, and for such a function the value at a sum never exceeds the sum of the values:
 
 $$
-\Big(\sum_i a_i-\sum_i b_i\Big)\ln\frac{\sum_i a_i}{\sum_i b_i} \thickspace\le\thickspace  \sum_i (a_i-b_i)\ln\frac{a_i}{b_i} \tag{2.7}
+\Big(\sum_i a_i-\sum_i b_i\Big)\ln\frac{\sum_i a_i}{\sum_i b_i} \ \le\  \sum_i (a_i-b_i)\ln\frac{a_i}{b_i} \qquad\qquad\text{(2.7)}
 $$
 
 **What is left out of a description goes on dissipating unseen.** A simplified model may give the right rates and the right growth. The dissipation it shows is a lower bound. The two sides of (2.7) agree when all the events that were joined had the same force, and in particular when the states that were merged are at equilibrium with one another and the joined events take the same free energy from the bath.
@@ -485,7 +485,7 @@ $$
 Most of what happens in a cell is finished long before anything we care about. Let some events be fast and others slow. The fast ones settle into a steady distribution $\pi(u)$ over the fast variables $u$, at each value of the slow ones. A slow event then proceeds at its average rate:
 
 $$
-\bar k = \sum_u \pi(u)\thinspace k(u) \tag{2.8}
+\bar k = \sum_u \pi(u)\thinspace k(u) \qquad\qquad\text{(2.8)}
 $$
 
 The fast variables have gone from the state. Their effect remains in the way $\bar{k}$ depends on the slow ones. This was done for the food inside the least cell, which vanished from the state and left behind a building rate that is no longer mass action. Every law of saturation in this book arises so.
@@ -495,7 +495,7 @@ A variable may be removed when it turns over many times while the slow ones chan
 It may be objected that a pool of a few molecules can’t be replaced by an average. Whether it can depends on the waiting time. Let a pool hold $n$ molecules on average, each staying for a time $\tau$ at random. The relative variance of its average over a time $T$ is
 
 $$
-\frac{2\tau}{n\thinspace T} \tag{2.9}
+\frac{2\tau}{n\thinspace T} \qquad\qquad\text{(2.9)}
 $$
 
 The number that must be large is $nT/\tau$, the number that pass through. **What makes a quantity definite is not how many molecules are present but how many come and go while it is being read.** A bacterium holds some 15 free protons, each for about a microsecond. Over a millisecond its acidity is definite to about one per cent.
@@ -505,7 +505,7 @@ The number that must be large is $nT/\tau$, the number that pass through. **What
 Multiply (2.5) by the contents of each state and add. Division shares contents out without changing their sum, so if cells don’t die whole,
 
 $$
-\lambda\thinspace\langle z\rangle= \langle F(z)\rangle\tag{2.10}
+\lambda\thinspace\langle z\rangle= \langle F(z)\rangle\qquad\qquad\text{(2.10)}
 $$
 
 The equation of Chapter 1, $F(z) = \lambda z$, has the function outside the average. How far apart are the two?
@@ -515,7 +515,7 @@ First, size makes no difference. $F$ is of degree one, so cells of the same comp
 Second, the error often has a definite sign. Let every component of $F$ be concave, as it is when rates saturate or need two different parts, and let more of one part never slow the making of another. Then the average of $F$ is no greater than $F$ at the average, and so $F(\langle z\rangle) \ge\lambda\langle z\rangle$. A large cell started with the contents $\langle z\rangle$ therefore grows at least as fast as $\lambda$, and goes on doing so. Writing $\lambda_{K}$ for its growth rate in the growing state,
 
 $$
-\lambda\thickspace\le\thickspace  \lambda_K \tag{2.11}
+\lambda\ \le\  \lambda_K \qquad\qquad\text{(2.11)}
 $$
 
 **In such a cell chance never helps.** Molecules that arrive in unequal numbers leave some cells with machines they can’t feed, and others with food they can’t use. Where a rate curves upwards, as when several copies of one part must act together, chance may help.
@@ -523,13 +523,13 @@ $$
 Third, the size of the error is known. Take the least cell of Chapter 1, now counted molecule by molecule, with parts dealt at random at division. Let it hold $s$ parts of which $M$ are machines. To leading order the scatter of $M$ is that of $s$ parts each drawn as a machine with probability $f$:
 
 $$
-\big\langle(M - f s)^2 \big\rangle= f(1-f)\thinspace s \tag{2.12}
+\big\langle(M - f s)^2 \big\rangle= f(1-f)\thinspace s \qquad\qquad\text{(2.12)}
 $$
 
 This holds at every size between birth and division. Growth adds parts by drawing them, loss removes them blindly, and division deals them blindly, and a random draw is left random by all three. Let $j(y)$ be the rate of building per part at machine share $y$. Then
 
 $$
-\lambda= \lambda_K + \frac{f(1-f)\thinspace j''(f)}{2\thinspace\langle s\rangle} + \dots\tag{2.13}
+\lambda= \lambda_K + \frac{f(1-f)\thinspace j''(f)}{2\thinspace\langle s\rangle} + \dots\qquad\qquad\text{(2.13)}
 $$
 
 ![Figure 2.1](figures/counted-cell.png)
@@ -545,7 +545,7 @@ The expansion in $1/\langle s\rangle$ hides two effects, because both are expone
 **Nothing left.** Let a part that can’t be made without itself be present in $N$ copies at division, each dealt at random. A daughter gets none with probability $2^{-N}$. If division takes a time $T$ and such daughters are lost,
 
 $$
-\lambda\thinspace T = \ln\big[\thinspace2\thinspace(1-2^{-N})\thinspace\big] \tag{2.14}
+\lambda\thinspace T = \ln\big[\thinspace2\thinspace(1-2^{-N})\thinspace\big] \qquad\qquad\text{(2.14)}
 $$
 
 With $N = 1$ this is zero. The copy is handed on, and nothing multiplies. With $N = 2$ a quarter of the daughters are lost, where a mean field would see one copy each and no loss. With $N = 20$ the loss is one in a million. A cell with many such parts, $K$ kinds in all, needs $N$ well above $\log_{2}K$ of each. For 4,000 kinds, $\log_{2}K$ is 12.
@@ -559,7 +559,7 @@ A genome is present in two copies at division. **It can’t be left to chance, a
 So far a cell has been a point. It has positions as well, and they too can be put in the state. They may be left out when mixing is one of the fast events of Section 2.5. A molecule with diffusion constant $D_{A}$ that lasts for a time $\tau$ travels
 
 $$
-\ell= \sqrt{D_A\thinspace\tau} \tag{2.15}
+\ell= \sqrt{D_A\thinspace\tau} \qquad\qquad\text{(2.15)}
 $$
 
 If $\ell$ is much greater than the cell, the substance is uniform. If it is less, the substance has a map and not merely an amount, and $D\nabla^{2}c$ must be added to its equation. Chapter 4 applies this to bacteria, which are uniform for nearly everything.
@@ -567,7 +567,7 @@ If $\ell$ is much greater than the cell, the substance is uniform. If it is less
 Even in a uniform cell diffusion sets a limit. Two molecules react no faster than they meet. In three dimensions, if they react on touching at distance $r$,
 
 $$
-k \thickspace\le\thickspace  4\pi\thinspace(D_A + D_B)\thinspace r \tag{2.16}
+k \ \le\  4\pi\thinspace(D_A + D_B)\thinspace r \qquad\qquad\text{(2.16)}
 $$
 
 This is the greatest value of the constant in (2.1). That it is a constant at all depends on the number of dimensions. In space, two molecules that miss each other have a fair chance of never meeting again. In a plane they always meet again. For reactions between parts within a membrane there is strictly no rate constant: $k$ falls slowly, as one over the logarithm of the distance between partners. **The mean field is at its weakest in the membrane.** The phenomenon is known from the theory of phase transitions, where fluctuations matter more the fewer the dimensions.
@@ -577,7 +577,7 @@ This is the greatest value of the constant in (2.1). That it is a constant at al
 The inside of a cell isn’t dilute. Large molecules occupy between a third and a half of the interior of *E. coli*. Each excludes the others from its own neighbourhood, and the free energy (2.3) gains a term. For equal hard spheres that fill a fraction $\varphi$ of the volume, the free energy of adding one more rises by
 
 $$
-\ln\gamma= \frac{8\varphi- 9\varphi^2 + 3\varphi^3}{(1-\varphi)^3} \tag{2.17}
+\ln\gamma= \frac{8\varphi- 9\varphi^2 + 3\varphi^3}{(1-\varphi)^3} \qquad\qquad\text{(2.17)}
 $$
 
 At $\varphi= 0.34$ this is 6.2, so such a molecule behaves as if it were some 500 times as concentrated. Crowding of this strength is no small correction.
@@ -652,7 +652,7 @@ $$
 The probability of having died out by time $t$ rises from zero and can’t pass the smaller root, so $\varepsilon= \delta/b$, and the line lasts with probability $1 - \delta/b$. Equation (2.5) has a single state here and gives the mean number $e^{(b - \delta)t}$. This mean includes the lines that have ended. The lines that last carry all of it at late times, so their mean size is
 
 $$
-\frac{b}{b-\delta}\thickspace e^{(b-\delta)t}
+\frac{b}{b-\delta}\ e^{(b-\delta)t}
 $$
 
 When $b$ is only slightly greater than $\delta$, a few lines are very large and most have ended. The mean describes neither.
@@ -709,13 +709,13 @@ The theory of entropy production is built on steady states, which look the same 
 Consider cells in a large bath held at fixed composition, far enough apart to act independently. Let $n_{x}$ be the mean number of cells in internal state $x$. Independence makes the dynamics linear:
 
 $$
-\frac{dn}{dt} = L\thinspace n \tag{3.1}
+\frac{dn}{dt} = L\thinspace n \qquad\qquad\text{(3.1)}
 $$
 
 The matrix $L$ does not depend on time. In steady growth $n$ is its leading eigenvector, with eigenvalue $\lambda$, and
 
 $$
-n(t+\tau) = e^{\lambda\tau}\thinspace  n(t) \tag{3.2}
+n(t+\tau) = e^{\lambda\tau}\thinspace  n(t) \qquad\qquad\text{(3.2)}
 $$
 
 Time translation therefore acts as a rescaling. Every ratio is constant and no total is. The ordinary steady state is the special case $\lambda= 0$, where the rescaling is trivial.
@@ -729,13 +729,13 @@ The entry $L_{\gamma x}$ is the mean rate at which a cell in state $x$ yields ce
 Every microscopic step can run backwards. The reverse of division is the fusion of two cells. In a dilute bath fusion is extremely rare, but its rate is not zero, and that is all the argument needs. The rates of a step and its reverse are tied together by the free energy the step dissipates, $\sigma$, measured in units of $kT$:
 
 $$
-\frac{L_{yx}}{L_{xy}} = e^{\sigma_{yx}} \tag{3.3}
+\frac{L_{yx}}{L_{xy}} = e^{\sigma_{yx}} \qquad\qquad\text{(3.3)}
 $$
 
 Let $G$ be the free energy of a cell. For a step that takes free energy $w$ from food, $\sigma= w - (G_{\gamma} - G_{x})$. For division of $x$ into $y$ and a sister $z$, the sister joins the bath, so
 
 $$
-\sigma= G_x - G_y - \mu_z, \qquad\mu_z = G_z + \ln(c_z v_0) \tag{3.4}
+\sigma= G_x - G_y - \mu_z, \qquad\mu_z = G_z + \ln(c_z v_0) \qquad\qquad\text{(3.4)}
 $$
 
 where $c$ is the concentration of such cells in the bath and $v_{0}$ is a fixed reference volume. The dilute limit is $c \to0$. There $\sigma$ for division grows without bound, but only as the logarithm of the dilution.
@@ -743,13 +743,13 @@ where $c$ is the concentration of such cells in the bath and $v_{0}$ is a fixed 
 Now follow one line of descent through states $x_{0}$, $x_{1}$, …, $x_{m}$, waiting a time $\tau_{i}$ in each. The expected number of descendants with this history is a product of exponential waiting factors and entries of $L$:
 
 $$
-N[\gamma] = e^{\sum_i L_{x_i x_i}\tau_i}\thinspace\prod_i L_{x_{i+1}x_i} \tag{3.5}
+N[\gamma] = e^{\sum_i L_{x_i x_i}\tau_i}\thinspace\prod_i L_{x_{i+1}x_i} \qquad\qquad\text{(3.5)}
 $$
 
 The reversed history waits the same times in the same states, so the exponential factors are identical. They cancel in the ratio, and equation (3.3) gives
 
 $$
-\frac{N[\gamma]}{N[\tilde\gamma]} = e^{\sigma[\gamma]} \tag{3.6}
+\frac{N[\gamma]}{N[\tilde\gamma]} = e^{\sigma[\gamma]} \qquad\qquad\text{(3.6)}
 $$
 
 **The fluctuation theorem holds for expected numbers of descendants, exactly as it does for probabilities.** Conservation of probability was never needed. Death is included even when it is strictly one-way, because it enters only through the waiting factors. The dissipation of the dying cells themselves is not counted in $\sigma$, which follows only lines that survive.
@@ -759,13 +759,13 @@ $$
 Weight each descendant by $e^{-\chi\sigma}$, where $\sigma$ is the total dissipated along its history. The weighted count obeys equation (3.1) with a modified matrix, whose off-diagonal entries are
 
 $$
-L_{yx}(\chi) = L_{yx}\thinspace e^{-\chi\sigma_{yx}} \tag{3.7}
+L_{yx}(\chi) = L_{yx}\thinspace e^{-\chi\sigma_{yx}} \qquad\qquad\text{(3.7)}
 $$
 
 and whose diagonal is unchanged. Equation (3.3) turns $\chi\to1 - \chi$ into a transposition, $L(1 - \chi) = L(\chi)^{T}$. A matrix and its transpose have the same eigenvalues. Let $\Lambda(\chi)$ be the leading one, the growth rate of the weighted count. Then
 
 $$
-\Lambda(\chi) = \Lambda(1-\chi) \tag{3.8}
+\Lambda(\chi) = \Lambda(1-\chi) \qquad\qquad\text{(3.8)}
 $$
 
 ![Figure 3.1](figures/growth-symmetry.png)
@@ -775,7 +775,7 @@ $$
 At $\chi= 0$ the weight is 1, so $\Lambda(0) = \lambda$. The symmetry then fixes the other end:
 
 $$
-\sum_{\text{descendants}} e^{-\sigma} \thickspace\sim\thickspace  e^{\lambda t} \tag{3.9}
+\sum_{\text{descendants}} e^{-\sigma} \ \sim\  e^{\lambda t} \qquad\qquad\text{(3.9)}
 $$
 
 In an ordinary steady state the average of $e^{-\sigma}$ stays of order one for ever. Here the sum over descendants keeps pace with their number. The one statement contains the other, with $\lambda= 0$.
@@ -783,7 +783,7 @@ In an ordinary steady state the average of $e^{-\sigma}$ stays of order one for 
 The second law follows from the shape of the curve. $\Lambda(\chi)$ is convex, and a convex function symmetric about $\chi= \tfrac12$ cannot rise at $\chi= 0$. The slope there is minus the mean rate of dissipation along the histories of the cells now alive, so
 
 $$
-\dot\sigma= -\Lambda'(0) \thickspace\ge\thickspace  0 \tag{3.10}
+\dot\sigma= -\Lambda'(0) \ \ge\  0 \qquad\qquad\text{(3.10)}
 $$
 
 ## 3.4 Division turns scale into number
@@ -793,13 +793,13 @@ A lump of growing matter has $\sigma= W - \Delta G$, where $W$ is the free energ
 Now let the matter come in cells. Along any line of descent the contents double and halve, and so stay bounded. All of the growth leaves as finished cells, one sister at each division. After $K$ divisions, with newborn cells all alike,
 
 $$
-\sigma= W - K\mu+ (\text{bounded}) \tag{3.11}
+\sigma= W - K\mu+ (\text{bounded}) \qquad\qquad\text{(3.11)}
 $$
 
 The rescaling in equation (3.2) has become an integer. A cell is an engine that returns to its starting point once per division, and its product is another cell. Equation (3.10) then bounds its fuel:
 
 $$
-\langle W\rangle\thickspace\ge\thickspace  \mu\thinspace\langle K\rangle\tag{3.12}
+\langle W\rangle\ \ge\  \mu\thinspace\langle K\rangle\qquad\qquad\text{(3.12)}
 $$
 
 For each division a cell must take in at least the free energy of one newborn cell in the bath. This is the second law for replication.
@@ -811,7 +811,7 @@ What is counted matters. If one daughter is chosen at random at each division, a
 Suppose a full-grown cell can become two newborn cells by several routes, with rates $a_{i}$ and reverse rates $b_{i} = a_{i}e^{-\sigma_{i}}$. The total rate of fusing back, divided by the total rate of dividing, is the average of $e^{-\sigma}$ over routes. Since the exponential is convex,
 
 $$
-\langle\sigma_{\text{div}}\rangle\thickspace\ge\thickspace  \ln\frac{\text{rate of dividing}}{\text{rate of fusing back}} \tag{3.13}
+\langle\sigma_{\text{div}}\rangle\ \ge\  \ln\frac{\text{rate of dividing}}{\text{rate of fusing back}} \qquad\qquad\text{(3.13)}
 $$
 
 Fusion requires two cells to meet, so its rate is proportional to their concentration. **Each tenfold dilution raises the least dissipation per division by $2.3\thinspace kT$.** One-way division is the limit of infinite dilution. It would cost infinite free energy, and the dilute world approaches it only logarithmically.
@@ -838,7 +838,7 @@ The stored energy is a function of state, so it joins the bounded term in equati
 **Topology.** The bending energy of a closed fluid membrane contains a term that depends only on how many closed surfaces there are. For a membrane with no preferred curvature, one sphere becoming two costs
 
 $$
-\Delta G = 4\pi(2\kappa+ \bar\kappa) \tag{3.14}
+\Delta G = 4\pi(2\kappa+ \bar\kappa) \qquad\qquad\text{(3.14)}
 $$
 
 whatever its size. Here $\kappa$ is the bending stiffness and $\bar{\kappa}$ the stiffness against changes of topology. With $\kappa= 20\thinspace kT$ and $\bar{\kappa} = -0.9\thinspace\kappa$ this is about $280\thinspace kT$. It is the one contribution that belongs to membranes alone, and it appears once per division, like $\mu$.
@@ -880,7 +880,7 @@ P(M\to M+1) = M\thinspace e^{-kMt}\thinspace(1-e^{-kt}), \qquad P(M\to M-1) = (M
 $$
 
 $$
-\frac{P(M\to M+1)}{P(M\to M-1)} = \frac{M}{M-1}\thickspace e^{\thinspace x-kt}
+\frac{P(M\to M+1)}{P(M\to M-1)} = \frac{M}{M-1}\ e^{\thinspace x-kt}
 $$
 
 This is not $e^{x}$ even at the start, and it falls as time passes. A lump that has gained has a larger rate of gaining again, and so is less likely to be found just one part up. The fluctuation theorem in its familiar form compares equal gains and losses from one starting point. That form needs a system that looks the same after a step, and a growing lump doesn’t.
@@ -913,7 +913,7 @@ A growing cell is never at rest, and nothing in it is held constant except ratio
 Let $X$ be the amount of any conserved quantity in a population of cells: atoms of one element, electric charge, mass. It can change only by crossing the boundary, so $dX/dt$ equals the net inflow $I$. In steady growth every amount rises as $e^{\lambda t}$, and therefore
 
 $$
-I_X = \lambda\thinspace X \tag{4.1}
+I_X = \lambda\thinspace X \qquad\qquad\text{(4.1)}
 $$
 
 This holds whatever happens inside, and needs no knowledge of it. **A growing thing is made of its net inflows, in proportion.** The ratio of nitrogen to carbon in a cell is the ratio of their net flows across its surface.
@@ -921,7 +921,7 @@ This holds whatever happens inside, and needs no knowledge of it. **A growing th
 The rule survives chance. Division shares out contents without changing their sum, so for a population with mean inflow $\langle I\rangle$ and mean content $\langle X\rangle$ per cell, dying at a rate $\delta$ that may depend on the state of the cell,
 
 $$
-\langle I_X\rangle= \lambda\thinspace\langle X\rangle+ \langle\delta\thinspace X\rangle\tag{4.2}
+\langle I_X\rangle= \lambda\thinspace\langle X\rangle+ \langle\delta\thinspace X\rangle\qquad\qquad\text{(4.2)}
 $$
 
 A conserved quantity that cannot enter cannot be present. An ordinary steady state may keep a fixed stock of something for ever. A growing one dilutes it to nothing, whether it is an element or a catalyst that the cell does not make.
@@ -931,7 +931,7 @@ Matter that enters and never leaves has a simple history. The share of it that h
 For a substance that is made and used inside, the reactions join the balance. Let $z$ be the list of amounts, and let step $r$ run at rate $f_{r}$ and change them by the column $S_{r}$, crossings of the boundary included. Then
 
 $$
-\lambda\thinspace z = \sum_r S_r\thinspace f_r \tag{4.3}
+\lambda\thinspace z = \sum_r S_r\thinspace f_r \qquad\qquad\text{(4.3)}
 $$
 
 This is Kirchhoff’s law of currents with one extra branch at every node, a branch to ground that carries $\lambda z$.
@@ -941,7 +941,7 @@ This is Kirchhoff’s law of currents with one extra branch at every node, a bra
 Seen from within, growth is an expansion. Matter that grows alike everywhere moves with a velocity $u$ whose divergence is $\lambda$. A substance of concentration $c$ and diffusion constant $D_{c}$, made at the net rate $h$ per volume, obeys
 
 $$
-\frac{\partial c}{\partial t} + u\cdot\nabla c = D_c\nabla^2 c + h - \lambda c, \qquad\nabla\cdot u = \lambda\tag{4.4}
+\frac{\partial c}{\partial t} + u\cdot\nabla c = D_c\nabla^2 c + h - \lambda c, \qquad\nabla\cdot u = \lambda\qquad\qquad\text{(4.4)}
 $$
 
 The term $-\lambda c$ is the dilution of matter in an expanding universe, where $\lambda= 3H$ and $H$ is the Hubble rate. To hold its density constant while expanding, matter must appear everywhere at the rate $\lambda c$. The steady-state cosmology asked for creation to supply this. In a cell it is supplied through the boundary.
@@ -949,7 +949,7 @@ The term $-\lambda c$ is the dilution of matter in an expanding universe, where 
 An expanding medium limits how far anything can travel. Two points fixed in the medium separate as $e^{Ht}$, and a molecule that diffuses between them is slowed, relative to the medium, by the stretching of the ground it has yet to cross. Its mean square displacement, referred back to the medium at the start, is
 
 $$
-\int_0^\infty2dD_c\thinspace e^{-2Ht}\thinspace dt = \frac{dD_c}{H} \tag{4.5}
+\int_0^\infty2dD_c\thinspace e^{-2Ht}\thinspace dt = \frac{dD_c}{H} \qquad\qquad\text{(4.5)}
 $$
 
 in $d$ dimensions. It is finite. For a rod that grows along its axis, $d = 1$ and $H = \lambda$, and the typical distance reached in unlimited time is $\sqrt{D_{c}/\lambda}$. **Growing matter has a horizon, and what lies well beyond it is never mixed in.** For a protein in a bacterium the horizon is more than a hundred micrometres and the cell is well inside it. For the largest aggregates of damaged protein it is shorter than the cell. Such aggregates are indeed found to stay at the old end of the cell, although obstruction by the chromosome also helps to keep them there.
@@ -959,7 +959,7 @@ in $d$ dimensions. It is finite. For a rod that grows along its axis, $d = 1$ an
 A flow that is to persist must come from somewhere and go somewhere. Let the bath hold $N$ forms of matter that the cell exchanges, at chemical potentials $\mu_{\alpha}$. A form is a species in a place, so one substance on two sides of a wall counts as two. Let there be $C$ conserved quantities, independent of one another among these forms, and let $E$ be the table of how much of each quantity a form carries. Equation (4.1) becomes
 
 $$
-\sum_\alpha E_{e\alpha}\thinspace I_\alpha= \lambda\thinspace Z_e, \qquad e = 1,\dots,C \tag{4.6}
+\sum_\alpha E_{e\alpha}\thinspace I_\alpha= \lambda\thinspace Z_e, \qquad e = 1,\dots,C \qquad\qquad\text{(4.6)}
 $$
 
 where $Z$ is the content of conserved quantities. At a given growth rate, $N - C$ of the flows remain free. Call these the through-flows: matter that enters in one form and leaves in another.
@@ -981,7 +981,7 @@ Two reservoirs at the same potential are of no use, so what drives a cell is nev
 The free energy of steady growth obeys $\lambda G = \Sigma\mu_{\alpha}I_{\alpha} - D$, where $G$ is the free energy of the contents and $D$ the dissipation, in units of $kT$ per unit time. Choose $C$ of the forms, enough to build everything, and call them the basis $b$. Solve (4.6) for their flows and insert the result:
 
 $$
-D = \lambda\thinspace A_{\mathrm{grow}} + \sum_{k=1}^{N-C} I_k\thinspace A_k \tag{4.7}
+D = \lambda\thinspace A_{\mathrm{grow}} + \sum_{k=1}^{N-C} I_k\thinspace A_k \qquad\qquad\text{(4.7)}
 $$
 
 $$
@@ -995,7 +995,7 @@ A bacterium that lives on glucose exchanges glucose, oxygen, carbon dioxide, wat
 At fixed composition the burning is nearly linear in growth, with a part that remains at rest. For *E. coli* the measured glucose uptake is
 
 $$
-I_{\mathrm{glc}} = \frac{\lambda}{Y} + m, \qquad Y \approx76\ \mathrm{g/mol}, \qquad m \approx0.37\ \mathrm{mmol\ g^{-1}\thinspace h^{-1}} \tag{4.8}
+I_{\mathrm{glc}} = \frac{\lambda}{Y} + m, \qquad Y \approx76\ \mathrm{g/mol}, \qquad m \approx0.37\ \mathrm{mmol\ g^{-1}\thinspace h^{-1}} \qquad\qquad\text{(4.8)}
 $$
 
 The intercept $m$ is the through-flow of Section 4.3. At rest it dissipates about 0.3 W per gram of dry matter, or $2 \times10^{7}\thinspace kT$ per second in one cell. Upkeep and growth use equal amounts of glucose when a doubling takes about a day.
@@ -1005,13 +1005,13 @@ The intercept $m$ is the through-flow of Section 4.3. At rest it dissipates abou
 Charge is conserved, so it obeys (4.1) like everything else. What sets it apart is how little of it a cell can hold. Let $q_{i}$ be the charge of an ion and $I_{i}$ its net inflow. Then
 
 $$
-\sum_i q_i\thinspace I_i = \lambda\thinspace Q \tag{4.9}
+\sum_i q_i\thinspace I_i = \lambda\thinspace Q \qquad\qquad\text{(4.9)}
 $$
 
 where $Q$ is the net charge of the cell. It sits on the membrane and is limited by the capacitance. For a cell of 1 µm³ at 100 mV, $Q$ is about $3 \times10^{4}$ elementary charges, against $10^{8}$ potassium ions. The right side of (4.9) may be set to zero with an error of a few parts in ten thousand:
 
 $$
-\sum_i q_i\thinspace I_i = 0 \tag{4.10}
+\sum_i q_i\thinspace I_i = 0 \qquad\qquad\text{(4.10)}
 $$
 
 **No ion flows alone.** Every pump and every channel works under one common constraint, however far apart they lie and however little they have to do with each other chemically. The membrane potential enforces it. If inward positive flow exceeds outward by a small amount, the potential rises until they agree. For the flows of a growing bacterium this takes milliseconds. On all longer times the potential plays the part of a Lagrange multiplier: it takes the value that makes (4.10) true.
@@ -1019,7 +1019,7 @@ $$
 The constraint reaches the world outside. A cell that builds itself from ions must give back their net charge, and the only ion that water supplies without limit is the proton. Counting $\mathrm{H^{+}}$ entering less $\mathrm{OH^{-}}$ entering,
 
 $$
-I_{\mathrm{H}} = -\sum_{i\neq\mathrm{H}} q_i\thinspace I_i \tag{4.11}
+I_{\mathrm{H}} = -\sum_{i\neq\mathrm{H}} q_i\thinspace I_i \qquad\qquad\text{(4.11)}
 $$
 
 For every other ion that enters and stays, $I_{i}$ is $\lambda$ times the amount held. Nitrogen is by far the most abundant element that enters as an ion. A cell fed on ammonium must therefore release close to one proton for each nitrogen atom it keeps, and a cell fed on nitrate must take up about one. **The first turns its medium acid and the second alkaline, whatever kind of cell it is and whatever the pathway.** This is the observed rule, in the sea as in a flask.
@@ -1031,7 +1031,7 @@ Acidity is often pictured as a stock of protons. A cell of 1 µm³ at pH 7.6 hol
 Let an unbalanced proton flow $J$ enter. It is taken up by the groups that bind protons, with buffer capacity $\beta$ per volume $V$, and its charge goes to the membrane of area $A$, capacitance $C_{m}$ per area and voltage $\Delta\varphi$:
 
 $$
-\beta V\thinspace\frac{d\thinspace\mathrm{pH}}{dt} = -J, \qquad C_m A\thinspace\frac{d\thinspace\Delta\varphi}{dt} = e\thinspace J \tag{4.12}
+\beta V\thinspace\frac{d\thinspace\mathrm{pH}}{dt} = -J, \qquad C_m A\thinspace\frac{d\thinspace\Delta\varphi}{dt} = e\thinspace J \qquad\qquad\text{(4.12)}
 $$
 
 The two capacities are very unequal. One pH unit takes about $3 \times10^{7}$ protons in this cell, and 100 mV takes $3 \times10^{4}$. Protons pumped out alone would raise the voltage by 100 mV before they had changed the pH by 0.001. Therefore **a cell cannot change its pH by moving protons. It must move another ion as well.** Bacteria that have been stripped of potassium can raise their inner pH only a little until potassium is allowed to enter.
@@ -1057,7 +1057,7 @@ So far the cell has been a point. It may be treated so when its flows are not li
 **Inside.** Let a substance enter at the surface of a sphere of radius $R$, and be used and diluted at the uniform rate $c/\tau$, where $\tau$ is its mean time of stay. By (4.3), $1/\tau$ is never less than $\lambda$. Diffusion supports this flow with a difference between surface and centre of
 
 $$
-\frac{\Delta c}{c} = \frac{R^2}{6D_c\tau} \tag{4.13}
+\frac{\Delta c}{c} = \frac{R^2}{6D_c\tau} \qquad\qquad\text{(4.13)}
 $$
 
 **The interior is well mixed when a substance diffuses across it many times during its stay.** The size of the cell alone decides nothing. A large cell may be uniform for its proteins, which stay for a generation, and uneven for ATP, which stays for less than a second. For *E. coli* the difference is about $10^{-3}$ for ATP and $10^{-6}$ for a protein. The equations of Chapter 2 without space are then safe.
@@ -1065,7 +1065,7 @@ $$
 **Outside.** The bath can bring matter to a sphere no faster than $4\pi D_{c}\thinspace R c_{\infty}$. The cell needs $\lambda cV$, where $c$ is the amount that must enter per volume made. So
 
 $$
-\frac{c}{c_\infty} \thickspace\le\thickspace  \frac{3D_c}{\lambda R^2} \tag{4.14}
+\frac{c}{c_\infty} \ \le\  \frac{3D_c}{\lambda R^2} \qquad\qquad\text{(4.14)}
 $$
 
 This is the greatest enrichment a growing sphere can achieve over its bath, and no property of its surface can improve on it. Growth is a volume and supply is a radius, so a cell has to be small, or slow, or live in a rich medium. A cell that doubles in an hour and has to collect some 4 moles of glucose per litre of itself could be no larger than about 5 µm in radius in a bath of 10 µM. Bacteria that live on micromolar food are smaller than this, and must be.
@@ -1167,7 +1167,7 @@ If $A_{\mathrm{grow}}$ is positive, growth at $\lambda> 0$ has positive dissipat
 More can be said if the cell must hold its parts far above their levels at equilibrium. They then fall apart at a definite rate, however slow the growth, and the cycle of falling apart and rebuilding dissipates at some least rate $D_{0} > 0$. So $\lambda A_{\mathrm{grow}}$ must be at least $D_{0}$, and
 
 $$
-\lambda\thickspace\ge\thickspace  \frac{D_0}{A_{\mathrm{grow}}}
+\lambda\ \ge\  \frac{D_0}{A_{\mathrm{grow}}}
 $$
 
 **Without a sink such a cell can’t grow slowly.** It must grow fast enough for its own growth to serve as the sink, or its parts sink towards equilibrium. The lower cell of Figure 4.1 does grow slowly without a sink, but only because its parts are allowed to reach their equilibrium levels as growth stops.
@@ -1182,7 +1182,7 @@ Which step in a cell sets how fast it grows? Metabolic control theory answers fo
 Cells in a held, dilute bath act independently, so the mean number $n_{i}$ of cells in internal state $i$ obeys a linear equation, and in steady growth
 
 $$
-L\thinspace n = \lambda\thinspace n, \qquad v\thinspace L = \lambda\thinspace v, \qquad v\cdot n = 1 \tag{5.1}
+L\thinspace n = \lambda\thinspace n, \qquad v\thinspace L = \lambda\thinspace v, \qquad v\cdot n = 1 \qquad\qquad\text{(5.1)}
 $$
 
 The left vector $v$ gives the prospects of a cell: the descendants it leaves in the long run, relative to the average cell. Take $n$ to sum to one.
@@ -1190,25 +1190,25 @@ The left vector $v$ gives the prospects of a cell: the descendants it leaves in 
 Let the elementary events in and around a cell be of kinds $r$, each with one rate constant $k_{r}$. An event takes away a cell in one state and yields cells in others: one after a reaction, two after a division, none after a death. So
 
 $$
-L = \sum_r k_r\thinspace(B_r - D_r) \tag{5.2}
+L = \sum_r k_r\thinspace(B_r - D_r) \qquad\qquad\text{(5.2)}
 $$
 
 where $B_{r}$ holds the yields and the diagonal matrix $D_{r}$ holds how readily each state undergoes the event. Now make every rate $s$ times faster. Nothing has happened except that the clock runs differently:
 
 $$
-\lambda(s\thinspace k) = s\thinspace\lambda(k) \tag{5.3}
+\lambda(s\thinspace k) = s\thinspace\lambda(k) \qquad\qquad\text{(5.3)}
 $$
 
 Define the control of step $r$ as the change in growth rate per relative change in its rate constant. Because $n$ and $v$ are eigenvectors, their own changes cancel to first order, and
 
 $$
-c_r \equiv\frac{\partial\lambda}{\partial\ln k_r} = k_r\thinspace v\thinspace(B_r - D_r)\thinspace n \tag{5.4}
+c_r \equiv\frac{\partial\lambda}{\partial\ln k_r} = k_r\thinspace v\thinspace(B_r - D_r)\thinspace n \qquad\qquad\text{(5.4)}
 $$
 
 Differentiating (5.3) with respect to $s$ gives
 
 $$
-\sum_r c_r = \lambda\tag{5.5}
+\sum_r c_r = \lambda\qquad\qquad\text{(5.5)}
 $$
 
 The shares $C_{r} = c_{r}/\lambda$ add up to one. The sum runs over everything that has a rate, decay and death included. Losses have negative shares, so the shares of the productive steps add up to more than one. No assumption was made about noise, about the kinetics inside the cell, or about which part does what.
@@ -1220,7 +1220,7 @@ At $\lambda= 0$ the controls add up to zero. **A cell that stands still is contr
 Pick a living cell and trace its line of descent far back. An ancestor is found in state $i$ with probability $a_{i} = v_{i}n_{i}$. Two rates can be read off along the line. $J_{r}$ is how often events of kind $r$ occur in it. $k_{r}T_{r}$ is how often they would occur by chance, given only the states the ancestors pass through:
 
 $$
-J_r = k_r\thinspace v\thinspace B_r\thinspace n, \qquad T_r = v\thinspace D_r\thinspace n, \qquad c_r = J_r - k_r T_r \tag{5.6}
+J_r = k_r\thinspace v\thinspace B_r\thinspace n, \qquad T_r = v\thinspace D_r\thinspace n, \qquad c_r = J_r - k_r T_r \qquad\qquad\text{(5.6)}
 $$
 
 The two differ because the ancestors of living cells are not typical cells. They are the ones whose lines survived. A step that matters to survival is overrepresented in their past, and the excess is its control.
@@ -1232,7 +1232,7 @@ Death is the clearest case. No ancestor of a living cell ever died, so $J = 0$, 
 Let the cell be large, so that chance can be ignored. Its state is a list $z$ of amounts, volume included among the things the amounts determine. Step $r$ runs at the rate $f_{r}(z)$ and changes the contents by the column $S_{r}$. Doubling a cell doubles all its rates, so $f$ is of degree one in $z$. Steady growth and control become
 
 $$
-\lambda\thinspace z = \sum_r S_r f_r(z), \qquad c_r = (\nabla V\cdot S_r)\thinspace f_r, \qquad\nabla V\cdot z = 1 \tag{5.7}
+\lambda\thinspace z = \sum_r S_r f_r(z), \qquad c_r = (\nabla V\cdot S_r)\thinspace f_r, \qquad\nabla V\cdot z = 1 \qquad\qquad\text{(5.7)}
 $$
 
 Here $V(z)$ is the prospects of a cell with contents $z$, and its gradient $\nabla V$ is the worth of one more molecule of each kind. A step has control in proportion to the worth of what it makes, less the worth of what it uses.
@@ -1240,7 +1240,7 @@ Here $V(z)$ is the prospects of a cell with contents $z$, and its gradient $\nab
 Let $\varepsilon^{r}_ {i} = \partial\ln f_{r}/\partial\ln z_{i}$ be the elasticity of step $r$ towards substance $i$. Since $\nabla V$ is a left eigenvector of the linearised motion,
 
 $$
-\sum_r C_r\thinspace\varepsilon^r_i = z_i\thinspace\frac{\partial V}{\partial z_i} \tag{5.8}
+\sum_r C_r\thinspace\varepsilon^r_i = z_i\thinspace\frac{\partial V}{\partial z_i} \qquad\qquad\text{(5.8)}
 $$
 
 **The right side is the fraction of the cell’s worth held in substance $i$.** In the classical connectivity theorem it is zero. The difference is dilution: a growing cell must keep filling its pools. These fractions add up to one over all substances, which is the sum rule again, because the elasticities of a rate of degree one add up to one.
@@ -1250,7 +1250,7 @@ For a pool through which the flow passes once, the fraction is of the order of t
 The classical flux theorems are the limit of slow growth. Hold the enzymes of a pathway fixed, and let each molecule of product add a small amount $\eta$ of new cell. Then
 
 $$
-\lambda= \eta\thinspace j + O(\eta^2) \tag{5.9}
+\lambda= \eta\thinspace j + O(\eta^2) \qquad\qquad\text{(5.9)}
 $$
 
 where $j$ is the flux. The shares of control of growth become those of the flux, they add up to one, and (5.8) becomes zero for every pool. This holds for a single fluctuating enzyme molecule as well as for a large pathway.
@@ -1260,7 +1260,7 @@ where $j$ is the flux. The shares of control of growth become those of the flux,
 Equation (5.4) is a derivative. Let the change now be as large as we please, from $L$ to $L'$, and let primes mark the new steady state. Multiply $L'n' = \lambda'n'$ from the left by the old $v$. Without approximation,
 
 $$
-\lambda' - \lambda= \frac{v\thinspace(L'-L)\thinspace n'}{v\cdot n'} \tag{5.10}
+\lambda' - \lambda= \frac{v\thinspace(L'-L)\thinspace n'}{v\cdot n'} \qquad\qquad\text{(5.10)}
 $$
 
 **The effect of a large change is the change in the rates, valued by the prospects of the old cell, in the population of the new one.** Control theory is the case $n' \approx n$. The contributions of the several steps still add up exactly.
@@ -1270,7 +1270,7 @@ The right side is an average, over states, of the gain $g_{i} = [v(L'-L)]_ {i}/v
 For a large cell the same law reads
 
 $$
-\lambda' - \lambda= \sum_r \big[f'_ r(z') - f_r(z')\big]\thickspace  S_r\cdot\nabla\ln V(z') \tag{5.11}
+\lambda' - \lambda= \sum_r \big[f'_ r(z') - f_r(z')\big]\  S_r\cdot\nabla\ln V(z') \qquad\qquad\text{(5.11)}
 $$
 
 Here $V$ is needed at the new composition $z'$, away from the old steady state. It can be measured there without making the change: bring an old cell to that composition and count the descendants it leaves. The law is silent if $V(z') = 0$, that is, if the old cell could not live from the new composition.
@@ -1280,13 +1280,13 @@ Here $V$ is needed at the new composition $z'$, away from the old steady state. 
 Equation (5.10) needs the new population. A bound needs only the old ancestry. Let $h_{i} = n'_ {i}/n_{i}$, and let $F$ be the flow $v_{j}L_{ji}n_{i}$ of ancestors from state $i$ to state $j$. The new steady state satisfies
 
 $$
-\lambda' = \sum_{i\to j} F_{ji}\thinspace\frac{k'}{k}\thinspace\frac{h_i}{h_j} \thickspace-\thickspace  \sum_r k'_ r T_r
+\lambda' = \sum_{i\to j} F_{ji}\thinspace\frac{k'}{k}\thinspace\frac{h_i}{h_j} \ -\  \sum_r k'_ r T_r
 $$
 
 with the sum taken over the separate events. An arithmetic mean is never less than a geometric one. In the geometric mean the factors $h$ cancel, because ancestors enter each state as often as they leave it. With $J$ the sum of the $J_{r}$,
 
 $$
-\lambda' \thickspace\ge\thickspace  J\thinspace\prod_r\Big(\frac{k'_ r}{k_r}\Big)^{J_r/J} \thickspace-\thickspace  \sum_r k'_ r\thinspace T_r \tag{5.12}
+\lambda' \ \ge\  J\thinspace\prod_r\Big(\frac{k'_ r}{k_r}\Big)^{J_r/J} \ -\  \sum_r k'_ r\thinspace T_r \qquad\qquad\text{(5.12)}
 $$
 
 This holds for any change of any number of rates. It is exact when all rates change together, and when only a uniform death rate changes. For small changes it gives back (5.6).
@@ -1300,7 +1300,7 @@ Figure 5.1 shows it for one step of a small cell with invented rates.
 One may go further. Let $N_{r}$ count the events of kind $r$ along an old line of descent during a time $t$, and let $A_{r}$ be the chance number of them for unit rate constant. Then
 
 $$
-\lambda' - \lambda= \lim_{t\to\infty}\frac{1}{t}\thinspace\ln\Big\langle\prod_r \Big(\frac{k'_ r}{k_r}\Big)^{N_r} e^{-(k'_ r-k_r)A_r} \Big\rangle\tag{5.13}
+\lambda' - \lambda= \lim_{t\to\infty}\frac{1}{t}\thinspace\ln\Big\langle\prod_r \Big(\frac{k'_ r}{k_r}\Big)^{N_r} e^{-(k'_ r-k_r)A_r} \Big\rangle\qquad\qquad\text{(5.13)}
 $$
 
 The average is over the ancestry of the unchanged cell. **The response to every large change is already written in the histories of the cell before the change.** This is the counterpart of finding a free energy difference by averaging over one of the two states, and it has the same weakness: for a large change the average is ruled by rare histories.
@@ -1322,7 +1322,7 @@ What can’t be escaped is information. A derivative needs the old steady state 
 Its weakness can be stated. If step $r$ occurs $N$ times in the ancestry per generation and its rate changes by the small fraction $\delta$, the bound falls below the estimate from (5.4) by up to about $J_{r}\delta^{2}/2$. That is small compared with $\lambda$ only if
 
 $$
-\delta\thickspace\ll\thickspace  \sqrt{\frac{2\ln2}{N}} \tag{5.14}
+\delta\ \ll\  \sqrt{\frac{2\ln2}{N}} \qquad\qquad\text{(5.14)}
 $$
 
 So the bound is informative for rare events, such as dividing, starting a round of copying or switching state. It is empty for a reaction that runs billions of times per generation. Such reactions must first be averaged out, which leaves an $L$ among slow states whose rates may depend on $k$ in any way. The bound then applies to those rates.
@@ -1379,7 +1379,7 @@ Since $\ln\lambda= \tfrac12\thinspace\ln a + \tfrac12\thinspace\ln b$, each step
 The part that does the making is not used up, so count each event as adding one new part and taking nothing away. Then $T = 0$ for both steps, and by (5.6) $J_{1} = J_{2} = \lambda/2$, with sum $J = \lambda$. The bound (5.12) reads
 
 $$
-\lambda' \thickspace\ge\thickspace  \lambda\thinspace\Big(\frac{a'}{a}\Big)^{1/2}\Big(\frac{b'}{b}\Big)^{1/2} = \sqrt{a'b'}
+\lambda' \ \ge\  \lambda\thinspace\Big(\frac{a'}{a}\Big)^{1/2}\Big(\frac{b'}{b}\Big)^{1/2} = \sqrt{a'b'}
 $$
 
 and the right side is the exact $\lambda'$. Along any line of descent the two steps alternate strictly, whatever the rates, so the ancestry of the old system is also that of the new.
@@ -1389,7 +1389,7 @@ One may also count the maker as taken away and returned. This adds the same amou
 **5.2 A step to remove.** Let step $r$ be abolished, $k'_ {r} = 0$, with the other rates unchanged. If $J_{r} = 0$, its factor in the product has the exponent zero and equals one. The product is then one, and
 
 $$
-\lambda' \thickspace\ge\thickspace  J - \sum_{q\neq r} k_q T_q = \lambda+ k_r T_r \thickspace\ge\thickspace  \lambda
+\lambda' \ \ge\  J - \sum_{q\neq r} k_q T_q = \lambda+ k_r T_r \ \ge\  \lambda
 $$
 
 using $\lambda= J - \Sigma kT$. Growth can’t slow, and it speeds up by at least the exposure of the ancestors to the step. Death is the obvious example.
@@ -1399,19 +1399,19 @@ If $J_{r} > 0$ the product contains the factor 0 raised to a positive power, and
 **5.3 Le Chatelier.** Since $e^{y} \ge1 + y$, the first term of (5.12) is at least $J + \Sigma J_{r}\thinspace\ln(k'_ {r}/k_{r})$. With $\lambda= J - \Sigma k_{r}T_{r}$ this gives the simpler form. Exchange the two cells, so that $J'$ and $T'$ belong to the ancestry of the changed one:
 
 $$
-\lambda- \lambda' \thickspace\ge\thickspace  \sum_r \Big[ -J'_ r \ln\frac{k'_ r}{k_r} + (k'_ r - k_r)\thinspace T'_ r \Big]
+\lambda- \lambda' \ \ge\  \sum_r \Big[ -J'_ r \ln\frac{k'_ r}{k_r} + (k'_ r - k_r)\thinspace T'_ r \Big]
 $$
 
 The sum of the two inequalities is
 
 $$
-\sum_r \Big[ (J'_ r - J_r)\ln\frac{k'_ r}{k_r} - (k'_ r - k_r)(T'_ r - T_r) \Big] \thickspace\ge\thickspace  0
+\sum_r \Big[ (J'_ r - J_r)\ln\frac{k'_ r}{k_r} - (k'_ r - k_r)(T'_ r - T_r) \Big] \ \ge\  0
 $$
 
 Let a single rate be raised, and let $\bar{k} = (k' - k)/\ln(k'/k)$, a mean that lies between $k$ and $k'$. Then
 
 $$
-J' - J \thickspace\ge\thickspace  \bar k\thinspace(T' - T)
+J' - J \ \ge\  \bar k\thinspace(T' - T)
 $$
 
 The number of times the step occurs, less $\bar{k}$ times the exposure to it, can’t fall. If the ancestors of the new cell are more exposed to the step, it must also occur more often in their past. If it occurs less often, they must have been less exposed to it. **When a step is made faster, the surviving lines come to use it more or to avoid it.** For a rate of death, $J = J' = 0$, and the result is that ancestors avoid the states in which death has become more likely.
@@ -1432,7 +1432,7 @@ The membrane is described by its permeabilities $P$, one for each substance, and
 Let the bath be held, let nothing react, and wait. Every substance that can cross moves until its free energy per particle is the same on both sides:
 
 $$
-\ln c^{\rm in}_ i + q_i\psi= \ln c^{\rm out}_ i, \qquad\psi= \frac{e(\varphi_{\rm in}-\varphi_{\rm out})}{kT} \tag{6.1}
+\ln c^{\rm in}_ i + q_i\psi= \ln c^{\rm out}_ i, \qquad\psi= \frac{e(\varphi_{\rm in}-\varphi_{\rm out})}{kT} \qquad\qquad\text{(6.1)}
 $$
 
 Here $q_{i}$ is the charge of substance $i$. The permeabilities have dropped out. They decide how long the wait is, and not where it ends.
@@ -1440,7 +1440,7 @@ Here $q_{i}$ is the charge of substance $i$. The permeabilities have dropped out
 The end state need not be uniform. Suppose the inside holds particles that can’t cross, at concentration $X$, each with charge $-q$, in a bath with a salt of single charges at concentration $c_{0}$. Neutrality of the inside then requires
 
 $$
-\sinh\psi= -\frac{qX}{2c_0} \tag{6.2}
+\sinh\psi= -\frac{qX}{2c_0} \qquad\qquad\text{(6.2)}
 $$
 
 This is Donnan’s equilibrium. There is a voltage, and there are unequal concentrations of every ion. Yet no ion gains anything by crossing, so the voltage can drive nothing. **A voltage is not a battery.** What can do work is the distance from (6.1), and at rest that distance is zero.
@@ -1448,7 +1448,7 @@ This is Donnan’s equilibrium. There is a voltage, and there are unequal concen
 Water crosses too. The solutes inside outnumber those outside by
 
 $$
-X + 2c_0(\cosh\psi- 1) \thickspace>\thickspace  0 \tag{6.3}
+X + 2c_0(\cosh\psi- 1) \ >\  0 \qquad\qquad\text{(6.3)}
 $$
 
 which is positive for any $X$, charged or not. Water enters, $X$ falls, and the sum stays positive however far it falls. **A soft bag of contents in a bath whose solutes all cross has no equilibrium short of bursting.** Something must oppose the water: a stiff wall, a solute outside that can’t enter, or a process that is not at equilibrium.
@@ -1464,7 +1464,7 @@ When can a membrane move a substance from one side to the other, with the substa
 Near equilibrium the second argument is Curie’s principle. Write the flow $J$ and the rate of burning $r$ as linear in the two forces, the free energy $\Delta\mu$ gained by crossing inwards and the free energy $A$ released by the fuel:
 
 $$
-J = \mathcal L_{11}\thinspace\Delta\mu+ \mathcal L_{12}\thinspace A, \qquad r = \mathcal L_{12}\thinspace\Delta\mu+ \mathcal L_{22}\thinspace A \tag{6.4}
+J = \mathcal L_{11}\thinspace\Delta\mu+ \mathcal L_{12}\thinspace A, \qquad r = \mathcal L_{12}\thinspace\Delta\mu+ \mathcal L_{22}\thinspace A \qquad\qquad\text{(6.4)}
 $$
 
 Reflection reverses $J$ and $\Delta\mu$ but not $r$ and $A$. Hence $\mathcal{L}_ {12} = 0$ unless the membrane has two different faces.
@@ -1476,13 +1476,13 @@ Reflection reverses $J$ and $\Delta\mu$ but not $r$ and $A$. Hence $\mathcal{L}_
 Let food be present in the bath at concentration $c_{0}$, and let the inside turn food into contents. Count the contents in units of food, at concentration $m$. They leak out with permeability $P_{p}$, into a bath that has none, and food enters with permeability $P_{f}$. In steady growth at rate $\lambda$, inflow equals growth times the amount held:
 
 $$
-\lambda\thinspace(m + c) = s\thinspace\big[P_f\thinspace(c_0 - c) - P_p\thinspace m\big] \tag{6.5}
+\lambda\thinspace(m + c) = s\thinspace\big[P_f\thinspace(c_0 - c) - P_p\thinspace m\big] \qquad\qquad\text{(6.5)}
 $$
 
 The food inside, $c$, lies below $c_{0}$ by as much as the reactions can draw it down. At best $c$ is negligible, and then growth is possible if and only if
 
 $$
-\frac{P_f}{P_p} \thickspace>\thickspace  \frac{m}{c_0} \tag{6.6}
+\frac{P_f}{P_p} \ >\  \frac{m}{c_0} \qquad\qquad\text{(6.6)}
 $$
 
 **A membrane must be at least as selective as the cell is concentrated.** Size does not enter, and neither does the speed of the reactions. A smaller cell gains food faster in proportion to its surface, and loses its contents faster in the same proportion. If the reactions can’t draw food down to nothing, $c_{0}$ in (6.6) is replaced by $c_{0} - c$.
@@ -1492,7 +1492,7 @@ Condition (6.6) says what the boundary is for. The food’s free energy is avail
 When (6.6) is well satisfied, size sets the pace:
 
 $$
-\lambda\thickspace<\thickspace  \frac{s\thinspace P_f\thinspace c_0}{m}, \qquad\text{or for a sphere}\qquad R \thickspace<\thickspace  \frac{3P_f\thinspace c_0}{\lambda\thinspace  m} \tag{6.7}
+\lambda\ <\  \frac{s\thinspace P_f\thinspace c_0}{m}, \qquad\text{or for a sphere}\qquad R \ <\  \frac{3P_f\thinspace c_0}{\lambda\thinspace  m} \qquad\qquad\text{(6.7)}
 $$
 
 The permeability to food limits the speed of growth. The ratio of permeabilities decides whether there is any.
@@ -1502,7 +1502,7 @@ The permeability to food limits the speed of growth. The ratio of permeabilities
 Consider a substance that crosses the membrane but is neither made nor used. Its concentration inside obeys
 
 $$
-\frac{dc}{dt} = Ps\thinspace(c_0 - c) - \lambda c, \qquad c = \frac{c_0}{1 + \lambda/Ps} \tag{6.8}
+\frac{dc}{dt} = Ps\thinspace(c_0 - c) - \lambda c, \qquad c = \frac{c_0}{1 + \lambda/Ps} \qquad\qquad\text{(6.8)}
 $$
 
 A growing cell holds it below its level in the bath. New volume appears and has to be filled, and filling takes time. **Growth acts as a pump that drives everything outwards at the rate $\lambda$, whatever it is.** A growing cell is therefore never at the equilibrium (6.1), even for substances it ignores.
@@ -1510,7 +1510,7 @@ A growing cell holds it below its level in the bath. New volume appears and has 
 This pump opposes the water. Let the contents be uncharged, and let water cross freely, so that $X + c = c_{0}$. With (6.8),
 
 $$
-X = c_0\thinspace\frac{\lambda}{\lambda+ Ps} \tag{6.9}
+X = c_0\thinspace\frac{\lambda}{\lambda+ Ps} \qquad\qquad\text{(6.9)}
 $$
 
 The concentration of the contents is now definite. No wall and no pump was needed. The cell takes in water until its contents are diluted to the level that its own growth can hold. Fast growth past a tight membrane gives a dense cell, and slow growth past a leaky one gives a dilute one (Figure 6.1, left).
@@ -1522,7 +1522,7 @@ The concentration of the contents is now definite. No wall and no pump was neede
 As $\lambda$ goes to zero, so does $X$, and the volume grows without bound. **A bare cell that stops growing swells until it bursts.** The time it has is set by its spare surface. Let contents and membrane both stop increasing when the volume is $V$, and let the membrane be able to enclose at most $\xi V$. Solute now leaks in and water follows it, so that $V^{2}$ rises linearly, and the limit is reached after
 
 $$
-t = \frac{\xi^2 - 1}{2}\left(\frac{1}{\lambda} + \frac{1}{Ps}\right) \tag{6.10}
+t = \frac{\xi^2 - 1}{2}\left(\frac{1}{\lambda} + \frac{1}{Ps}\right) \qquad\qquad\text{(6.10)}
 $$
 
 where $\lambda$ is the rate at which it had been growing. A cell about to divide into two spheres has $\xi= \sqrt{2}$, and $t$ is at least $1/2\lambda$, about 0.7 of a generation. A newborn sphere has $\xi= 1$ and no time at all.
@@ -1534,7 +1534,7 @@ For a bare cell, then, standing still is not a resting state. To stop growing an
 Equation (6.8) also gives the speed at which the inside follows the bath. A disturbance decays at the rate
 
 $$
-k = Ps + \lambda\tag{6.11}
+k = Ps + \lambda\qquad\qquad\text{(6.11)}
 $$
 
 A tight membrane makes this small, but never smaller than $\lambda$. No concentration in a growing cell outlasts a generation unless something restores it.
@@ -1542,7 +1542,7 @@ A tight membrane makes this small, but never smaller than $\lambda$. No concentr
 *Shelter.* Let the bath fluctuate with correlation time $\tau$. The relative variance inside is that outside multiplied by
 
 $$
-\frac{k\tau}{1 + k\tau} \tag{6.12}
+\frac{k\tau}{1 + k\tau} \qquad\qquad\text{(6.12)}
 $$
 
 The inside averages over the changes that are faster than itself. Conditions there are steadier than anywhere in the bath.
@@ -1550,7 +1550,7 @@ The inside averages over the changes that are faster than itself. Conditions the
 *Ratchets.* The average need not be the ordinary one. Take a membrane with no fuel and two identical faces, through which the flow is
 
 $$
-J = g(c_0) - g(c) \tag{6.13}
+J = g(c_0) - g(c) \qquad\qquad\text{(6.13)}
 $$
 
 with $g$ any increasing function. For a simple leak $g$ is proportional to $c$. For a carrier that saturates, $g$ bends down. For a substance that crosses in pairs, $g$ is proportional to $c^{2}$ and bends up. In a steady bath all of these end at $c = c_{0}$, as they must.
@@ -1558,7 +1558,7 @@ with $g$ any increasing function. For a simple leak $g$ is proportional to $c$. 
 Now let $c_{0}$ vary quickly compared with the inside, and neglect growth. Then $c$ hardly moves, the flow must vanish on average, and
 
 $$
-g(c) = \big\langle g(c_0)\big\rangle\tag{6.14}
+g(c) = \big\langle g(c_0)\big\rangle\qquad\qquad\text{(6.14)}
 $$
 
 **The inside is a mean of the outside, and the membrane decides which mean.** If $g$ bends up, the inside settles above the average of the bath. If $g$ bends down, it settles below. Only a membrane with $g$ proportional to $c$ is indifferent (Figure 6.1, right).
@@ -1572,7 +1572,7 @@ The limits of the ratchet are equally plain. By (6.14) the inside never exceeds 
 A membrane with capacitance $C$ per unit area holds the charge $C\Delta\varphi$. Charge moves when ions cross, and so does concentration, but the two settle at very different speeds. Let the ions that cross have total concentration $c$ and permeability $P$. The voltage settles in the time $CkT/(e^{2}Pc)$ and the composition in the time $1/(Ps)$. The ratio is
 
 $$
-\frac{\tau_{\rm voltage}}{\tau_{\rm composition}} = \frac{s\thinspace C\thinspace kT}{e^2 c} \tag{6.15}
+\frac{\tau_{\rm voltage}}{\tau_{\rm composition}} = \frac{s\thinspace C\thinspace kT}{e^2 c} \qquad\qquad\text{(6.15)}
 $$
 
 The permeability has cancelled. **Voltage is fast and composition is slow, however leaky or tight the membrane.** The ratio is, up to a factor of order one, the fraction of the ions that must cross to change the voltage by $kT/e$. For a cell of radius 0.5 µm with 0.2 M of ions it is $8 \times10^{-5}$.
@@ -1580,13 +1580,13 @@ The permeability has cancelled. **Voltage is fast and composition is slow, howev
 The voltage can therefore be found at each moment by holding the composition fixed and asking that no net current flow. If the field inside the membrane is uniform, the inward flow of an ion is
 
 $$
-J_i = P_i\thinspace  q_i\psi\thickspace\frac{c^{\rm out}_ i - c^{\rm in}_ i\thinspace e^{q_i\psi}}{e^{q_i\psi} - 1} \tag{6.16}
+J_i = P_i\thinspace  q_i\psi\ \frac{c^{\rm out}_ i - c^{\rm in}_ i\thinspace e^{q_i\psi}}{e^{q_i\psi} - 1} \qquad\qquad\text{(6.16)}
 $$
 
 For ions of single charge, with no pump that carries current, zero total current gives Goldman’s formula:
 
 $$
-\psi= \ln\frac{\sum_+ P_i\thinspace c^{\rm out}_ i + \sum_- P_i\thinspace c^{\rm in}_ i}{\sum_+ P_i\thinspace c^{\rm in}_ i + \sum_- P_i\thinspace c^{\rm out}_ i} \tag{6.17}
+\psi= \ln\frac{\sum_+ P_i\thinspace c^{\rm out}_ i + \sum_- P_i\thinspace c^{\rm in}_ i}{\sum_+ P_i\thinspace c^{\rm in}_ i + \sum_- P_i\thinspace c^{\rm out}_ i} \qquad\qquad\text{(6.17)}
 $$
 
 The most permeant ion has the largest say. A cell that opens a channel to one ion moves its voltage towards that ion’s equilibrium, at almost no cost in ions.
@@ -1594,7 +1594,7 @@ The most permeant ion has the largest say. A cell that opens a channel to one io
 A growing cell needs a net current after all, because it adds membrane that must be charged. In steady growth that current per unit area is
 
 $$
-i = \lambda\thinspace  C\thinspace\Delta\varphi\tag{6.18}
+i = \lambda\thinspace  C\thinspace\Delta\varphi\qquad\qquad\text{(6.18)}
 $$
 
 It is about one elementary charge per square micrometre per second, and can be neglected in (6.17).
@@ -1606,7 +1606,7 @@ It is about one elementary charge per square micrometre per second, and can be n
 Let a cell keep an uncharged substance at $c$, above its level $c_{0}$ in the bath. What leaks out and what growth dilutes must both be replaced, and each particle brought in costs at least $\ln(c/c_{0})$. The least power, per unit volume, is
 
 $$
-\dot w = \big[\thinspace Ps\thinspace(c - c_0) + \lambda\thinspace c\thinspace\big]\thinspace\ln\frac{c}{c_0} \tag{6.19}
+\dot w = \big[\thinspace Ps\thinspace(c - c_0) + \lambda\thinspace c\thinspace\big]\thinspace\ln\frac{c}{c_0} \qquad\qquad\text{(6.19)}
 $$
 
 The two terms differ in kind. The first is dissipated, and is paid for as long as the difference is kept. The second is stored, and leaves as part of the next cell. Their ratio is $(Ps/\lambda)(1 - c_{0}/c)$. **Leaks are dear to a slow cell and cheap to a fast one.** At rest only the leak remains, and it alone sets the cost of staying as one is.
@@ -1681,7 +1681,7 @@ $$
 The reaction stops at $c = c_{w}$, and therefore
 
 $$
-r \thickspace<\thickspace  c_w\thinspace(\lambda+ P_w s) = c_w\Big(\lambda+ \frac{3P_w}{R}\Big)
+r \ <\  c_w\thinspace(\lambda+ P_w s) = c_w\Big(\lambda+ \frac{3P_w}{R}\Big)
 $$
 
 with the last form for a sphere. The smaller the cell, the more surface it has for each unit of volume, and the faster it can burn. Growth helps as well, because new volume makes room for waste. At rest this help is gone, and only the membrane can remove waste.
@@ -1723,7 +1723,7 @@ To obtain a flow $J$, a cell with controlled insertion needs $J/j$ pumps, and on
 **6.5 Curvature.** When $R$ is infinite the two faces are alike, and $\mathcal{L}_ {12}$ is zero by reflection. Turning the membrane inside out changes $R$ to $-R$ and changes the sign of $\mathcal{L}_ {12}$. So the leading term is odd in $1/R$, and the only length to compare $R$ with is the thickness $d$. Dimensions then suggest
 
 $$
-\mathcal L_{12} \thickspace\sim\thickspace  \frac{d}{R}\thinspace\sqrt{\mathcal L_{11}\thinspace\mathcal L_{22}}
+\mathcal L_{12} \ \sim\  \frac{d}{R}\thinspace\sqrt{\mathcal L_{11}\thinspace\mathcal L_{22}}
 $$
 
 up to a numerical factor. The square root is the natural unit, since the second law requires $\mathcal{L}_ {12}^{2} \le\mathcal{L}_ {11}\mathcal{L}_ {22}$. With $d = 4$ nm the ratio $d/R$ is 0.8% for $R = 0.5$ µm and 20% for $R = 20$ nm. Curvature alone is of no use to a bacterium. It might matter for vesicles some tens of nanometres across, whose membrane is lopsided simply because it is closed.
@@ -1740,7 +1740,7 @@ The notation is that of Chapter 3. Free energies are in units of $kT$ and inform
 Let a list $s$ have $n$ letters drawn from an alphabet of $m$. There are $m^{n}$ lists. To say that a list is copied whatever it says is to say that the free energy of a newborn cell does not change when one list is exchanged for another:
 
 $$
-G_s = G \quad\text{for every list } s \tag{7.1}
+G_s = G \quad\text{for every list } s \qquad\qquad\text{(7.1)}
 $$
 
 This is a symmetry, and heredity needs it. If some lists were much lower in free energy than others, copies would drift towards the cheap lists and report the energies of the letters instead of the parent.
@@ -1748,7 +1748,7 @@ This is a symmetry, and heredity needs it. If some lists were much lower in free
 The symmetry has a price. At equilibrium all $m^{n}$ lists are equally likely, so equilibrium remembers nothing. A cell with one definite list therefore lies above a cell whose list is left to chance, of free energy $G_{0}$, by the entropy given up:
 
 $$
-G = G_0 + n\ln m \tag{7.2}
+G = G_0 + n\ln m \qquad\qquad\text{(7.2)}
 $$
 
 ## 7.2 The theorem with many kinds
@@ -1756,19 +1756,19 @@ $$
 Call cells with the same list a kind. Let the bath hold cells at total concentration $c$, a fraction $p_{s}$ of them of kind $s$. The chemical potential of a newborn cell of kind $s$ is
 
 $$
-\mu_s = G + \ln(c\thinspace v_0) + \ln p_s \tag{7.3}
+\mu_s = G + \ln(c\thinspace v_0) + \ln p_s \qquad\qquad\text{(7.3)}
 $$
 
 Follow a line of descent. The list is part of the state of a cell, so the argument of Chapter 3 applies without change, and the ratio of the numbers of descendants with a history and with its reverse is still $e^{\sigma}$. At each division a sister leaves for the bath. Let $K_{s}$ be the number of sisters of kind $s$ released along the line, less those taken back. Then
 
 $$
-\sigma= W - \sum_s K_s\thinspace\mu_s + (\text{bounded}) \tag{7.4}
+\sigma= W - \sum_s K_s\thinspace\mu_s + (\text{bounded}) \qquad\qquad\text{(7.4)}
 $$
 
 Without heredity the history of a line was summed up by one integer. With heredity there is one integer for each kind. **The form of the theorem is unchanged.** Written with the total number of divisions $K$ and the chemical potential $\mu= G + \ln(cv_{0})$ of a cell in a bath of its own kind, it reads
 
 $$
-\frac{N[\gamma]}{N[\tilde\gamma]} = \exp\Big( W - K\mu+ \sum_{\text{sisters}} \ln\frac{1}{p_s} \Big) \tag{7.5}
+\frac{N[\gamma]}{N[\tilde\gamma]} = \exp\Big( W - K\mu+ \sum_{\text{sisters}} \ln\frac{1}{p_s} \Big) \qquad\qquad\text{(7.5)}
 $$
 
 The new term is the surprise of meeting each sister’s list in the bath. It has the same origin as the logarithm of the dilution. A cell can undo a division only with a cell of the right kind, and what matters is the concentration of that kind, $cp_{s}$. A list carried by one cell in ten is, to its owner, the same as a tenfold dilution: $2.3\thinspace kT$ more dissipated at each division.
@@ -1784,13 +1784,13 @@ Take a newborn cell with list $s$ and follow it until it next divides, releasing
 The reverse of a route that yields $t$ begins by fusing with a cell that carries $t$. If $\beta$ is the rate constant of fusion, such encounters occur at the rate $\beta cp_{t}$. Not every encounter leads back to the start, so the $b_{i}$ for list $t$ sum to at most $\beta cp_{t}$. The logarithm being concave, the mean of $\sigma_{i} = \ln(a_{i}/b_{i})$ obeys
 
 $$
-\langle\sigma\rangle_s \thickspace\ge\thickspace  \ln\frac{a}{\beta c} + \sum_t q(t|s)\ln\frac{q(t|s)}{p_t} \tag{7.6}
+\langle\sigma\rangle_s \ \ge\  \ln\frac{a}{\beta c} + \sum_t q(t|s)\ln\frac{q(t|s)}{p_t} \qquad\qquad\text{(7.6)}
 $$
 
 Now average both sides over parents drawn from the bath. The last term becomes at least the mutual information of parent and daughter, $I(s;\thinspace t)$, and equals it when the daughters’ lists are distributed like those of the bath:
 
 $$
-\langle\sigma\rangle\thickspace\ge\thickspace  \ln\frac{a}{\beta c} + I(s;t) \tag{7.7}
+\langle\sigma\rangle\ \ge\  \ln\frac{a}{\beta c} + I(s;t) \qquad\qquad\text{(7.7)}
 $$
 
 The first term compares the rate of dividing with the rate of meeting anyone at all. It was there before. The second is the whole contribution of heredity. The bound is reached when copying is accurate, every route takes the same free energy from food, and division is slow compared with the undoing of a matched pair.
@@ -1798,7 +1798,7 @@ The first term compares the rate of dividing with the rate of meeting anyone at 
 In the dilute limit divisions far outnumber encounters, and $a/\beta c$ exceeds one. Then
 
 $$
-I(s;t) \thickspace\le\thickspace  \langle\sigma\rangle\tag{7.8}
+I(s;t) \ \le\  \langle\sigma\rangle\qquad\qquad\text{(7.8)}
 $$
 
 **A dilute line of cells can’t pass on more information than it dissipates.** At equilibrium it can neither grow nor remember.
@@ -1808,7 +1808,7 @@ $$
 The information in equation (7.7) isn’t the length of the list. It can’t exceed the entropy of the lists in the bath:
 
 $$
-0 \thickspace\le\thickspace  I(s;t) \thickspace\le\thickspace  H(p) = -\sum_s p_s \ln p_s \tag{7.9}
+0 \ \le\  I(s;t) \ \le\  H(p) = -\sum_s p_s \ln p_s \qquad\qquad\text{(7.9)}
 $$
 
 In a bath of a single kind it is zero, however long the list. Every cell met is then as good a partner as the sister that left. With $M$ kinds, equally common and copied without error, it is $\ln M$.
@@ -1816,7 +1816,7 @@ In a bath of a single kind it is zero, however long the list. Every cell met is 
 It also has a ceiling. A sister that has just been released is itself a cell in the bath, so in a world of $N$ cells $p_{t}$ is never less than $1/N$, and
 
 $$
-I(s;t) \thickspace\le\thickspace  \ln N \tag{7.10}
+I(s;t) \ \le\  \ln N \qquad\qquad\text{(7.10)}
 $$
 
 The Earth holds about $4 \times10^{30}$ bacteria and archaea, for which $\ln N$ is 70. **However long the genome, heredity adds no more than about $70\thinspace kT$ to the least dissipation of a division.**
@@ -1828,13 +1828,13 @@ The loss occurs when the sisters scatter, not when the list is copied. While the
 From one birth to the next, the followed cell returns to its starting point and one daughter is added to the bath. So $\sigma= w - \mu_{t}$, where $w$ is the free energy taken from food. Put this in (7.6) with the help of (7.2) and (7.3). The concentration $c$ cancels, and so does the composition $p$:
 
 $$
-\langle w\rangle\thickspace\ge\thickspace  G_0 + \ln\frac{a v_0}{\beta} + \big[\thinspace n\ln m - H(t|s)\thinspace\big] \tag{7.11}
+\langle w\rangle\ \ge\  G_0 + \ln\frac{a v_0}{\beta} + \big[\thinspace n\ln m - H(t|s)\thinspace\big] \qquad\qquad\text{(7.11)}
 $$
 
 Here $H(t|s)$ is the entropy of the copying errors. The bracket is the number of nats by which copying narrows the choice of list, and every one of them must be paid for in food. The price is the same whether a cell is alone in the world, among its own kind, or among strangers. The company it keeps decides only where the payment goes:
 
 $$
-n\ln m - H(t|s) \thickspace=\thickspace  \underbrace{\big[\thinspace n\ln m - H(t)\thinspace\big]}_ {\text{stored in the population}} \thickspace+\thickspace  \underbrace{I(s;t)}_ {\text{dissipated by scattering}} \tag{7.12}
+n\ln m - H(t|s) \ =\  \underbrace{\big[\thinspace n\ln m - H(t)\thinspace\big]}_ {\text{stored in the population}} \ +\  \underbrace{I(s;t)}_ {\text{dissipated by scattering}} \qquad\qquad\text{(7.12)}
 $$
 
 The stored part is free energy of the ordinary kind, held in the newborn cells like the rest of their substance, and lost when they fall apart. For lists copied without error:
@@ -1854,7 +1854,7 @@ In the last case the population is at equilibrium as far as its lists are concer
 The second law is almost indifferent to accuracy. If each letter is miscopied with probability $\varepsilon$, and all wrong letters are equally likely, the errors enter (7.11) only through
 
 $$
-H(t|s) = n\thinspace\big[\thinspace  -\varepsilon\ln\varepsilon- (1-\varepsilon)\ln(1-\varepsilon) + \varepsilon\ln(m-1) \thinspace\big] \tag{7.13}
+H(t|s) = n\thinspace\big[\thinspace  -\varepsilon\ln\varepsilon- (1-\varepsilon)\ln(1-\varepsilon) + \varepsilon\ln(m-1) \thinspace\big] \qquad\qquad\text{(7.13)}
 $$
 
 With four letters and $\varepsilon= 10^{-3}$ this is 0.009 per letter, against $\ln4 = 1.386$ for the letter itself. Going from one error in a thousand to none at all raises the least price by less than 1%.
@@ -1947,19 +1947,19 @@ Information is in nats and free energy in units of $kT$, as in Chapter 7.
 Let a cell of kind $s$ multiply at the rate $g_{s}$, counting every birth, right or wrong, less deaths. By errors of copying it yields cells of kind $t$ at the rate $k_{ts}$. Cells are independent, in a large bath. The number $n_{s}$ of kind $s$ then obeys
 
 $$
-\frac{dn_s}{dt} = g_s n_s + \sum_{t\neq s}\big(k_{st}\thinspace n_t - k_{ts}\thinspace n_s\big) \tag{8.1}
+\frac{dn_s}{dt} = g_s n_s + \sum_{t\neq s}\big(k_{st}\thinspace n_t - k_{ts}\thinspace n_s\big) \qquad\qquad\text{(8.1)}
 $$
 
 The errors alone, with every $g$ equal, would carry a line at random from kind to kind. Call this the free line. Give each history $\gamma$, the sequence of kinds a line passes through, the probability $p_{0}[\gamma]$ it would have in the free line. Selection changes only the number of cells that share the history:
 
 $$
-N[\gamma] = N_0\thinspace p_0[\gamma]\thinspace\exp\negthinspace\int_0^T g\thinspace dt \tag{8.2}
+N[\gamma] = N_0\thinspace p_0[\gamma]\thinspace\exp\negthinspace\int_0^T g\thinspace dt \qquad\qquad\text{(8.2)}
 $$
 
 Now take all the cells alive at time $T$, trace each back to its ancestor at time 0 (Figure 8.1), and let $p[\gamma]$ be the share with history $\gamma$. Dividing (8.2) by the total number $N_{T}$ gives
 
 $$
-\ln\frac{p[\gamma]}{p_0[\gamma]} = \int_0^T g\thinspace dt \thickspace-\thickspace  \ln\frac{N_T}{N_0} \tag{8.3}
+\ln\frac{p[\gamma]}{p_0[\gamma]} = \int_0^T g\thinspace dt \ -\  \ln\frac{N_T}{N_0} \qquad\qquad\text{(8.3)}
 $$
 
 ![Figure 8.1](figures/two-readings.png)
@@ -1973,7 +1973,7 @@ Average this over the surviving lines. The left side becomes a relative entropy,
 In steady growth each term of (8.3) is proportional to time. Let $a_{s}$ be the fraction of time that surviving lines spent as kind $s$ (the $v_{s}n_{s}$ of Chapter 5), and let $\rho$ be the relative entropy per unit time. Then
 
 $$
-\lambda= \langle g\rangle_a - \rho, \qquad\rho= \lim_{T\to\infty}\frac{1}{T}\thinspace D\big(p\thinspace\Vert \thinspace p_0\big)\thickspace\ge\thickspace0 \tag{8.4}
+\lambda= \langle g\rangle_a - \rho, \qquad\rho= \lim_{T\to\infty}\frac{1}{T}\thinspace D\big(p\thinspace\Vert \thinspace p_0\big)\ \ge\ 0 \qquad\qquad\text{(8.4)}
 $$
 
 The ancestors multiplied at the mean rate $\langle g\rangle_{a}$. The population grows only at $\lambda$. **The difference is the rent $\rho$, and one nat of information costs one nat of growth.** No exchange rate is needed between the two, because both count cells.
@@ -1981,7 +1981,7 @@ The ancestors multiplied at the mean rate $\langle g\rangle_{a}$. The population
 The surviving lines also make the best of the bargain. For any other way of moving among the kinds, with occupation $b$ and information rate $\rho[b]$,
 
 $$
-\lambda= \max_b\thinspace\big(\langle g\rangle_b - \rho[b]\big) \tag{8.5}
+\lambda= \max_b\thinspace\big(\langle g\rangle_b - \rho[b]\big) \qquad\qquad\text{(8.5)}
 $$
 
 Growth is a compromise between living as the best kinds and paying to stay there.
@@ -1989,7 +1989,7 @@ Growth is a compromise between living as the best kinds and paying to stay there
 When the errors obey detailed balance, $q_{s}k_{ts} = q_{t}k_{st}$, the rent has a closed form:
 
 $$
-\rho= \tfrac12\sum_{s\neq t}\Big(\sqrt{a_s\thinspace k_{ts}}-\sqrt{a_t\thinspace k_{st}}\Big)^2 \tag{8.6}
+\rho= \tfrac12\sum_{s\neq t}\Big(\sqrt{a_s\thinspace k_{ts}}-\sqrt{a_t\thinspace k_{st}}\Big)^2 \qquad\qquad\text{(8.6)}
 $$
 
 With $\theta= \sqrt{a}$ and errors that act as unbiased diffusion with coefficient $D_{k}$, this is $D_{k}\int(\nabla\theta)^{2}$, and (8.5) is the variational principle for the ground state of a quantum particle in the potential $-g$. **The rent is the zero-point energy of a lineage.** A particle can’t be confined without kinetic energy, and a line can’t be confined to a few kinds without rent.
@@ -2001,7 +2001,7 @@ Let $u$ be the total error rate of the best kind and $g_{\mathrm{max}}$ its rate
 *Stay at the best kind.* A line that never leaves it pays $u$, so $\lambda\ge g_{\mathrm{max}} - u$. The shortfall from the best, $g_{\mathrm{max}} - \lambda$, is what population genetics calls the load. Since no ancestor does better than $g_{\mathrm{max}}$,
 
 $$
-0 \thickspace\le\thickspace  \rho\thickspace\le\thickspace  g_{\max}-\lambda\thickspace\le\thickspace  u \tag{8.7}
+0 \ \le\  \rho\ \le\  g_{\max}-\lambda\ \le\  u \qquad\qquad\text{(8.7)}
 $$
 
 A line never pays more than its error rate. The three are equal when every error is fatal. The rent is less when a damaged copy can still leave descendants.
@@ -2009,7 +2009,7 @@ A line never pays more than its error rate. The three are equal when every error
 *Pay nothing.* A free line occupies the kinds in proportions $q$ and has no rent, so $\lambda\ge\langle g\rangle_{q}$. Hence
 
 $$
-\rho\thickspace\le\thickspace  \langle g\rangle_a - \langle g\rangle_q \tag{8.8}
+\rho\ \le\  \langle g\rangle_a - \langle g\rangle_q \qquad\qquad\text{(8.8)}
 $$
 
 **Information is never held at a loss.** What it earns in growth is at least its rent. For weak selection it earns exactly twice its rent. As errors become more frequent the margin closes, and there the information is let go (Figure 8.2, left). This is Eigen’s error threshold.
@@ -2017,7 +2017,7 @@ $$
 *Do without one part.* Let a part be written in $n$ letters, each miscopied at the rate $\varepsilon$, and let any error destroy it. Cells that have it multiply faster by $\Delta$. Lines that keep it grow at $\Delta - n\varepsilon$ relative to lines that have lost it. The part is kept if
 
 $$
-\Delta > n\thinspace\varepsilon\tag{8.9}
+\Delta > n\thinspace\varepsilon\qquad\qquad\text{(8.9)}
 $$
 
 This is the housekeeping information of a part. Its size is set by the length of the instructions and the accuracy of copying. The benefit doesn’t enter: a part that is worth more is not dearer to keep.
@@ -2027,13 +2027,13 @@ This is the housekeeping information of a part. Its size is set by the length of
 Let conditions change, so that $g$ depends on time. At each moment the cell has a steady growth rate $\lambda(t)$, with the rent already deducted. Growth that falls short of its integral is the excess:
 
 $$
-X = \int_0^T \lambda(t)\thinspace dt \thickspace-\thickspace  \ln\frac{N_T}{N_0} \tag{8.10}
+X = \int_0^T \lambda(t)\thinspace dt \ -\  \ln\frac{N_T}{N_0} \qquad\qquad\text{(8.10)}
 $$
 
 The rent is paid for as long as the information is held. The excess is paid for changing it. To bound $X$, let $p_{s}$ be the shares of the living population and measure its distance from the free line by
 
 $$
-I_2 = \ln\sum_s \frac{p_s^2}{q_s} \tag{8.11}
+I_2 = \ln\sum_s \frac{p_s^2}{q_s} \qquad\qquad\text{(8.11)}
 $$
 
 This is an information, Rényi’s of order two. It is zero when $p = q$, and it is $\ln(1/q)$ for a population of a single kind.
@@ -2041,7 +2041,7 @@ This is an information, Rényi’s of order two. It is zero when $p = q$, and it
 Suppose again that the errors obey detailed balance. In the variables $\varphi_{s} = n_{s}/\sqrt{q_{s}}$, equation (8.1) reads $d\varphi/dt = A(t)\varphi$ with $A$ symmetric, and $\lambda(t)$ is the largest eigenvalue of $A$. The length of $\varphi$ can’t grow faster than that. The square of the length is $N^{2}\thinspace\exp(I_{2})$, so
 
 $$
-X \thickspace\ge\thickspace  \tfrac12\thinspace\Delta I_2 \tag{8.12}
+X \ \ge\  \tfrac12\thinspace\Delta I_2 \qquad\qquad\text{(8.12)}
 $$
 
 **No program of selection gains information for less than half a nat of growth per nat of $I_{2}$.** This is a Clausius inequality. It holds for any course of conditions and any starting population, and it becomes an equality when the change is slow. A slow cycle therefore costs nothing beyond rent.
@@ -2049,7 +2049,7 @@ $$
 Haste costs more. Switch selection on suddenly in a population that nothing has selected, and $X$ is the whole of $I_{2}$, twice the least (Figure 8.2, right). For one good kind present at a small share $f$, with rare errors, the sudden price is
 
 $$
-X = \ln\frac1f \tag{8.13}
+X = \ln\frac1f \qquad\qquad\text{(8.13)}
 $$
 
 This is Haldane’s cost of selection. It is the price of finding a part, paid once.
@@ -2063,13 +2063,13 @@ This is Haldane’s cost of selection. It is the price of finding a part, paid o
 Rearrange (8.10) as an account of the number of cells:
 
 $$
-\ln N_T = \Phi - X, \qquad\Phi = \ln N_0 + \int_0^T\big(\langle g\rangle_a - \rho\big)\thinspace dt \tag{8.14}
+\ln N_T = \Phi - X, \qquad\Phi = \ln N_0 + \int_0^T\big(\langle g\rangle_a - \rho\big)\thinspace dt \qquad\qquad\text{(8.14)}
 $$
 
 Here $\langle g\rangle_{a}$ and $\rho$ take their steady values for the conditions at each moment. $\Phi$ is the search potential: the logarithm of the cells in hand, plus all the growth left over after rent. The chance that any line survives can’t exceed the expected number of survivors, so
 
 $$
-\Pr(\text{survival}) \thickspace\le\thickspace  e^{\thinspace\Phi - X} \tag{8.15}
+\Pr(\text{survival}) \ \le\  e^{\thinspace\Phi - X} \qquad\qquad\text{(8.15)}
 $$
 
 **A population can’t expect to find what costs more than its search potential.** A population whose steady growth rate is zero has only $\ln N_{0}$ to spend. By (8.12), it can’t expect to raise $I_{2}$ by more than $2\thinspace\ln N_{0}$.
@@ -2091,13 +2091,13 @@ Growing matter carries its own clock. Each turn runs from birth through growth a
 A family tree can be read in two directions. To read it down, start from a founder and follow either daughter with equal chance at each division. A line with $K$ divisions then has weight $2^{-K}$. To read it up, start from any living cell with equal chance, so that every line has weight $1/N$. For one founder and no deaths,
 
 $$
-\frac{p_{\text{up}}}{p_{\text{down}}} = \frac{2^K}{N} = e^{K\ln2-\lambda T} \tag{8.16}
+\frac{p_{\text{up}}}{p_{\text{down}}} = \frac{2^K}{N} = e^{K\ln2-\lambda T} \qquad\qquad\text{(8.16)}
 $$
 
 Read down, the lists change by errors alone. Read up, they are those of the lines that lasted. Let $\langle\tau\rangle$ be the mean time between divisions, read up. The average of the logarithm of (8.16), per generation, is $\ln2 - \lambda\langle\tau\rangle$. With deaths allowed, the same quantity splits without remainder into three costs, none of them negative:
 
 $$
-\ln2 - \lambda\langle\tau\rangle= r + r_\tau+ r_d \tag{8.17}
+\ln2 - \lambda\langle\tau\rangle= r + r_\tau+ r_d \qquad\qquad\text{(8.17)}
 $$
 
 The first, $r$, is the information that separates the lists read up from the lists read down. It is the rent per generation. The second is the same quantity for the timing of divisions, since lines that happened to divide early are over-represented among the living. The third is the mean of −ln(chance of living to divide).
@@ -2105,7 +2105,7 @@ The first, $r$, is the information that separates the lists read up from the lis
 If every kind divides on a fixed schedule and none dies, the last two vanish, and
 
 $$
-r = \ln2 - \lambda\langle\tau\rangle, \qquad\rho= \frac{r}{\langle\tau\rangle} \tag{8.18}
+r = \ln2 - \lambda\langle\tau\rangle, \qquad\rho= \frac{r}{\langle\tau\rangle} \qquad\qquad\text{(8.18)}
 $$
 
 **The rent is then the whole difference between reading a family tree up and reading it down.** In general it is the part of the difference that is written in the lists. Cells of a single kind that divide at irregular times show a difference and pay no rent.
@@ -2113,7 +2113,7 @@ $$
 Since no term in (8.17) is negative, a population that isn’t shrinking obeys
 
 $$
-r \thickspace\le\thickspace  \ln2 \tag{8.19}
+r \ \le\  \ln2 \qquad\qquad\text{(8.19)}
 $$
 
 **A cell that divides in two can pay at most one bit of rent per generation.** When errors are fatal this says that, on average, at least one of the two daughters must be sound.
@@ -2131,13 +2131,13 @@ So far a list has been no more than the name of a kind. In fact it is written in
 Let no sequence outlast a turn, and let each working one leave $M$ finished copies. Let $n_{\ast}$ of its letters be essential, so that the function is lost if any of them is wrong, and let each letter be miscopied with chance $\varepsilon$. A copy works with chance $(1 - \varepsilon)$ to the power $n_{\ast}$. The rent per turn is therefore
 
 $$
-r = n_\ast\ln\frac{1}{1-\varepsilon} \thickspace\approx\thickspace  n_\ast\thinspace\varepsilon\tag{8.20}
+r = n_\ast\ln\frac{1}{1-\varepsilon} \ \approx\  n_\ast\thinspace\varepsilon\qquad\qquad\text{(8.20)}
 $$
 
 It is the logarithm of a ratio of two counts, copies made to copies that work, and it grows in proportion to the length. The argument of Section 8.7 holds with $M$ branches in place of two. If each cell keeps the same number of the sequence and turns and generations keep step, then
 
 $$
-r \thickspace\le\thickspace  \ln M - \lambda\langle\tau\rangle\tag{8.21}
+r \ \le\  \ln M - \lambda\langle\tau\rangle\qquad\qquad\text{(8.21)}
 $$
 
 The rent on a sequence can be paid in two ways: by the cells, which then grow more slowly, or by making more copies inside each cell. For cells to double every generation, each working sequence must leave $2e^{r}$ copies. If the copier can’t tell a working sequence from a ruined one, the ruined ones take their share of its work, and $M$ falls.
@@ -2145,7 +2145,7 @@ The rent on a sequence can be paid in two ways: by the cells, which then grow mo
 At best the cells only hold their number, $\lambda= 0$, and then
 
 $$
-n_\ast  \thickspace\le\thickspace  \frac{\ln M}{\varepsilon} \tag{8.22}
+n_\ast  \ \le\  \frac{\ln M}{\varepsilon} \qquad\qquad\text{(8.22)}
 $$
 
 This is Eigen’s limit on the length of a message. **The one bit of Section 8.7 has become a length: with two copies a turn, no more than $0.7/\varepsilon$ essential letters can be kept.** More copies help little, because they enter as a logarithm. A thousand copies a turn allow only ten times the length that two do. Better copying helps in proportion (Figure 8.3).
@@ -2153,7 +2153,7 @@ This is Eigen’s limit on the length of a message. **The one bit of Section 8.7
 What a sequence says doesn’t matter, only how much of it must be right. The essential letters, from an alphabet of $m$, hold $n_{\ast}\thinspace\ln m$ nats. The ratio of the rent to the information it keeps is
 
 $$
-\frac{r}{n_\ast\ln m} \thickspace\approx\thickspace  \frac{\varepsilon}{\ln m} \tag{8.23}
+\frac{r}{n_\ast\ln m} \ \approx\  \frac{\varepsilon}{\ln m} \qquad\qquad\text{(8.23)}
 $$
 
 per turn, whatever the length. The second law is almost indifferent to accuracy. The rent on a nat depends on little else.
@@ -2161,7 +2161,7 @@ per turn, whatever the length. The second law is almost indifferent to accuracy.
 *Tolerance.* Letters that may be anything cost nothing, and $n_{\ast}$ leaves them out. More generally, let many sequences of $n$ letters work equally well and all others fail. Let $\nu$ be the share of single changes that do no harm, averaged over the working sequences alive. For rare errors the loss per copy, and so the rent, is
 
 $$
-r \thickspace\approx\thickspace  n\thinspace\varepsilon\thinspace(1-\nu) \tag{8.24}
+r \ \approx\  n\thinspace\varepsilon\thinspace(1-\nu) \qquad\qquad\text{(8.24)}
 $$
 
 so $n(1 - \nu)$ takes the place of $n_{\ast}$ in (8.22). Working sequences breed best where most of their neighbours also work, and the living gather there. They pay less than a working sequence chosen at random would.
@@ -2247,7 +2247,7 @@ To compare earnings with rent, scale the best $\beta$ by a factor $z$. The brack
 **8.3 Seasons in reverse.** Use the variables $\varphi_{s} = n_{s}/\sqrt{q_{s}}$ of Section 8.4. In season $i$ the matrix $A_{i}$ is symmetric, and so is its effect over the season, $U_{i} = \exp(A_{i}t_{i})$. A population that nothing has selected has $n_{s} = N_{0}q_{s}$, or $\varphi= N_{0}\sqrt{q}$. The total number is $N = \Sigma\sqrt{q_{s}}\varphi_{s}$. After the seasons 1 to $m$,
 
 $$
-\frac{N_T}{N_0} = \sqrt q\thickspace U_m \cdots U_2\thinspace U_1\thinspace\sqrt q
+\frac{N_T}{N_0} = \sqrt q\ U_m \cdots U_2\thinspace U_1\thinspace\sqrt q
 $$
 
 where $\sqrt{q}$ stands at both ends as a vector. This is a single number, so it equals its own transpose. Transposing reverses the order of symmetric matrices and changes nothing else, which proves the statement. Both conditions are needed. If errors circulate, the matrices aren’t symmetric. If the population starts with a history of selection, the vectors at the two ends differ.
@@ -2293,7 +2293,7 @@ The reason is plain. When the best kind moves with the errors, the stray copies 
 **8.6 The old sequence.** After one turn a working sequence is represented by $S + Cf$ working ones on average. Cells that only hold their number need $S + Cf \ge1$, and cells that double need $S + Cf \ge2$. With $f = \exp(-n_{\ast}\varepsilon)$ the two conditions are
 
 $$
-n_\ast\thinspace\varepsilon\thickspace\le\thickspace  \ln\frac{C}{1-S}, \qquad n_\ast\thinspace\varepsilon\thickspace\le\thickspace  \ln\frac{C}{2-S}
+n_\ast\thinspace\varepsilon\ \le\  \ln\frac{C}{1-S}, \qquad n_\ast\thinspace\varepsilon\ \le\  \ln\frac{C}{2-S}
 $$
 
 For $S = 0$ these are (8.22) and (8.21) with $M = C$. For $S = 1$ the first condition always holds: a sequence that never falls apart is never lost, however badly it is copied. But it is then one object that lasts, and not a message that is passed on. As soon as the cells grow it is diluted. The second condition becomes $n_{\ast}\varepsilon\le\ln C$, and the limit on length is back.
@@ -2331,7 +2331,7 @@ The bath of a machine is the inside of the cell. In steady growth every concentr
 After a turn the machine is as it was, but one molecule of substrate has gone from the bath and one of product has come. To describe machine and bath together, count the net turns $n$ as well as the state. The free energy of the whole is then
 
 $$
-G(i,n) = G_i - n\thinspace A \tag{9.1}
+G(i,n) = G_i - n\thinspace A \qquad\qquad\text{(9.1)}
 $$
 
 The picture is a staircase that repeats for ever (Figure 9.1), each flight like the last and lower by $A$. The rates depend on $i$ and not on $n$. **The symmetry of a machine is that nothing about it changes when $n$ goes up by one.** A cell has a symmetry under a shift in time combined with a change of scale. A machine has one under a shift by a turn combined with a fall in the free energy of its bath.
@@ -2343,7 +2343,7 @@ The picture is a staircase that repeats for ever (Figure 9.1), each flight like 
 The ratio of each rate to its reverse is fixed by the free energy the step gives up. In the product over a whole turn, everything that belongs to the machine cancels:
 
 $$
-A = \ln\frac{\Pi_+}{\Pi_-}, \qquad\Pi_\pm= \prod_{i=1}^{N} k_i^{\pm} \tag{9.2}
+A = \ln\frac{\Pi_+}{\Pi_-}, \qquad\Pi_\pm= \prod_{i=1}^{N} k_i^{\pm} \qquad\qquad\text{(9.2)}
 $$
 
 For a machine that turns $S$ into $P$, the drive is $A = \mu_{S} - \mu_{P}$. It vanishes when the two are at equilibrium with one another.
@@ -2357,7 +2357,7 @@ Watch one machine from the moment it is in some state, until it has made one net
 Split the history in two. At first the machine wanders out and comes back to its starting state, any number of times. Then it leaves for the last time and goes round. The wandering is the same whichever way the turn ends. The final passage forward, read backwards in time, is a final passage backward. It visits the same states and waits the same times in them, and each step is replaced by its reverse. By (9.2) the two passages differ in probability by the factor $e^{A}$, and the waiting times don't come into it. Let $f_{+}(t)$ and $f_{-}(t)$ be the probabilities, per unit time, that the turn is completed at time $t$ in one direction or the other. Then for every $t$
 
 $$
-\frac{f_+(t)}{f_-(t)} = e^{A} \tag{9.3}
+\frac{f_+(t)}{f_-(t)} = e^{A} \qquad\qquad\text{(9.3)}
 $$
 
 **A turn against the drive takes no longer than a turn with it. It is only rarer.** Both directions have the same distribution of times, down to the last detail. This is the result of Qian and Xie.
@@ -2365,7 +2365,7 @@ $$
 A machine is therefore two independent things. One is a **coin**, which decides the direction of each turn and falls forward or backward with probability
 
 $$
-p_\pm= \frac{e^{\pm A/2}}{2\cosh(A/2)} \tag{9.4}
+p_\pm= \frac{e^{\pm A/2}}{2\cosh(A/2)} \qquad\qquad\text{(9.4)}
 $$
 
 The other is a **clock**, which decides when the turn is complete and knows nothing of the coin. The bias of the coin depends on the drive alone and is set by the bath. The molecule has a say only in the clock.
@@ -2381,7 +2381,7 @@ If a chance event of a given kind is made faster in both directions, as every ca
 Let the machine run for a time $t$, counting from a moment when it is in the starting state, and let $n$ be the number of net turns it has completed. For a given number of turns of either kind, the clock contributes the same factor to every sequence of directions. Hence, at all times and without approximation,
 
 $$
-\frac{P(n,t)}{P(-n,t)} = e^{\thinspace nA} \tag{9.5}
+\frac{P(n,t)}{P(-n,t)} = e^{\thinspace nA} \qquad\qquad\text{(9.5)}
 $$
 
 This is the fluctuation theorem in its most familiar form. In Part One it was not available. A gain and a loss of equal size could not be compared there, because a growing lump is no longer the same after a step (Problem 3.1). A machine is the same after a turn, so for machines the familiar form holds.
@@ -2389,13 +2389,13 @@ This is the fluctuation theorem in its most familiar form. In Part One it was no
 The form that growth does obey holds here as well. Weight each history by $e^{-\chi\sigma}$, where $\sigma= nA$ is what it has dissipated in its turns. Let $\Lambda(\chi)$ be the rate at which the weighted total grows. It is an eigenvalue of the rates of the ring, with the step that closes the ring weighted by $e^{\mp\chi A}$. In the determinant that fixes the eigenvalues, $\chi$ can enter only through products that go right round. There are two of these, $\Pi_{+}$ and $\Pi_{-}$, so that
 
 $$
-Q(\Lambda) = \Pi_+e^{-\chi A} + \Pi_-e^{\chi A} = 2\sqrt{\Pi_+\Pi_-}\thinspace\cosh\negthinspace\big[A(\chi-\tfrac12)\big] \tag{9.6}
+Q(\Lambda) = \Pi_+e^{-\chi A} + \Pi_-e^{\chi A} = 2\sqrt{\Pi_+\Pi_-}\thinspace\cosh\negthinspace\big[A(\chi-\tfrac12)\big] \qquad\qquad\text{(9.6)}
 $$
 
 where $Q$ is a polynomial of degree $N$ that doesn't contain $\chi$. The coin is on the right of this equation and the clock is on the left. The right side is unchanged when $\chi$ is replaced by $1 - \chi$. Hence so is $\Lambda$:
 
 $$
-\Lambda(\chi) = \Lambda(1-\chi), \qquad\Lambda(0) = 0 \tag{9.7}
+\Lambda(\chi) = \Lambda(1-\chi), \qquad\Lambda(0) = 0 \qquad\qquad\text{(9.7)}
 $$
 
 The first of these is the law found for dividing cells, letter for letter. The second is the difference between the two. For a cell $\Lambda(0)$ is $\lambda$, the growth rate. A machine doesn't multiply, and its growth rate is zero.
@@ -2407,7 +2407,7 @@ The polynomial also says what the clock does. If a machine may be lost at any mo
 The slope of $\Lambda$ at $\chi= 0$ gives the mean rate of dissipation, which is $A$ times the number of net turns per unit time, $J$. From (9.6),
 
 $$
-J = \frac{\Pi_+ - \Pi_-}{\Sigma} = \frac{\tanh(A/2)}{\tau}, \qquad\Sigma = Q'(0) \tag{9.8}
+J = \frac{\Pi_+ - \Pi_-}{\Sigma} = \frac{\tanh(A/2)}{\tau}, \qquad\Sigma = Q'(0) \qquad\qquad\text{(9.8)}
 $$
 
 $\Sigma$ is a sum of $N^{2}$ products of $N - 1$ rates. Each product is a way of leading every state into one of them without closing the ring. The numerator is the coin's. All the detail of the mechanism is in the denominator.
@@ -2415,13 +2415,13 @@ $\Sigma$ is a sum of $N^{2}$ products of $N - 1$ rates. Each product is a way of
 Now let $S$ enter the ring at one step and $P$ at another. The rate of binding is proportional to the concentration $c_{S}$ or $c_{P}$. If the other steps don't involve them, $\Sigma$ is linear in each, and if the binding of one excludes the other it has no term in their product. Then (9.8) can only take the form
 
 $$
-J = \frac{k_S\thinspace c_S/K_S \thickspace-\thickspace  k_P\thinspace c_P/K_P}{1 + c_S/K_S + c_P/K_P} \tag{9.9}
+J = \frac{k_S\thinspace c_S/K_S \ -\  k_P\thinspace c_P/K_P}{1 + c_S/K_S + c_P/K_P} \qquad\qquad\text{(9.9)}
 $$
 
 This is the equation of Michaelis and Menten, with the reverse reaction kept. The number of states in the ring has disappeared. It affects only the four constants, and these aren't independent. $J$ must vanish at equilibrium, where $c_{P}/c_{S}$ is the equilibrium constant $K_{\mathrm{eq}}$, so
 
 $$
-\frac{k_S\thinspace K_P}{k_P\thinspace K_S} = K_{\rm eq} \tag{9.10}
+\frac{k_S\thinspace K_P}{k_P\thinspace K_S} = K_{\rm eq} \qquad\qquad\text{(9.10)}
 $$
 
 This is Haldane's relation. The right side has nothing to do with the enzyme. Evolution may change any three of the constants, and the fourth follows.
@@ -2429,7 +2429,7 @@ This is Haldane's relation. The right side has nothing to do with the enzyme. Ev
 With (9.10), the rate separates into three factors:
 
 $$
-J = k_S \thickspace\times\thickspace  \frac{c_S/K_S}{1 + c_S/K_S + c_P/K_P} \thickspace\times\thickspace  \big(1-e^{-A}\big) \tag{9.11}
+J = k_S \ \times\  \frac{c_S/K_S}{1 + c_S/K_S + c_P/K_P} \ \times\  \big(1-e^{-A}\big) \qquad\qquad\text{(9.11)}
 $$
 
 They are the greatest speed, the extent to which substrate fills the machines, and the excess of forward turns over backward ones. The last is the factor that stood in front of the rate of building in the least cell. It is 63% for a drive of $1\thinspace kT$, 95% for $3\thinspace kT$ and 99.3% for $5\thinspace kT$. **The first few $kT$ buy nearly all the speed that can be bought.** Near equilibrium $J$ is proportional to $A$, and an enzyme passes many molecules both ways for each one it gains.
@@ -2439,13 +2439,13 @@ They are the greatest speed, the extent to which substrate fills the machines, a
 Two machines with the same $J$ may differ in how evenly they turn. Let the variance of $n$ grow as $FJt$. For events that come at random $F$ is one, and for a perfect clock with no backward turns it is zero. Let $c^{2}$ be the variance of the time of one turn, divided by the square of its mean. The coin and the clock each contribute:
 
 $$
-F = \coth\frac A2 - (1-c^2)\tanh\frac A2 \tag{9.12}
+F = \coth\frac A2 - (1-c^2)\tanh\frac A2 \qquad\qquad\text{(9.12)}
 $$
 
 The drive limits the evenness. For a ring of $N$ states,
 
 $$
-F \thickspace\ge\thickspace  \frac1N\coth\frac{A}{2N} \thickspace\ge\thickspace  \frac2A \tag{9.13}
+F \ \ge\  \frac1N\coth\frac{A}{2N} \ \ge\  \frac2A \qquad\qquad\text{(9.13)}
 $$
 
 The first bound is reached when all steps are alike. When the drive is strong it becomes $F \ge1/N$, so that a machine more regular than $1/N$ has more than $N$ states. In this way the unevenness of its turning shows states that can't be seen. When the number of states is large only the drive is left, and $F$ can't be less than $2/A$.
@@ -2453,7 +2453,7 @@ The first bound is reached when all steps are alike. When the drive is strong it
 The count $n$ over a long time has the relative error $\varepsilon$, with $\varepsilon^{2} = F/n$. By (9.13), the free energy spent on a count obeys
 
 $$
-n\thinspace A \thickspace\ge\thickspace  \frac{2}{\varepsilon^2} \tag{9.14}
+n\thinspace A \ \ge\  \frac{2}{\varepsilon^2} \qquad\qquad\text{(9.14)}
 $$
 
 **Precision has a price, and the price doesn't depend on the mechanism.** An error of one per cent costs at least $20{,}000\thinspace kT$.
@@ -2467,13 +2467,13 @@ Near equilibrium there is no good clock at all. From (9.12) and (9.13), $c^{2}$ 
 What can a molecule do to turn faster? It can't alter $A$. It can alter where along the ring $A$ is spent. Let $x_{i}$ be the free energy dissipated at step $i$, so that the $x_{i}$ add up to $A$, and let $p_{i}$ be the share of its time that the machine spends in state $i$. Each step passes the same net flow, $J = k_{i}^{+}p_{i}(1 - e^{-x_{i}})$. The shares $p_{i}$ add up to one, so
 
 $$
-\frac1J = \sum_i \frac{1}{k_i^+\thinspace\big(1-e^{-x_i}\big)}, \qquad\sum_i x_i = A \tag{9.15}
+\frac1J = \sum_i \frac{1}{k_i^+\thinspace\big(1-e^{-x_i}\big)}, \qquad\sum_i x_i = A \qquad\qquad\text{(9.15)}
 $$
 
 Suppose the forward rates are already as great as they can be, limited for instance by diffusion, and only the depths of the states can still be changed. The depths move push from one step to another. The turning is fastest when
 
 $$
-\sinh\frac{x_i}{2} \thickspace\propto\thickspace  \frac{1}{\sqrt{k_i^+}}, \qquad\text{and for small } A \qquad J = \frac{A}{\big(\sum_i 1/\sqrt{k_i^+}\big)^2} \tag{9.16}
+\sinh\frac{x_i}{2} \ \propto\  \frac{1}{\sqrt{k_i^+}}, \qquad\text{and for small } A \qquad J = \frac{A}{\big(\sum_i 1/\sqrt{k_i^+}\big)^2} \qquad\qquad\text{(9.16)}
 $$
 
 **The slowest step should be given the most push.** A deep state spoils this. It makes the step into it steep and the step out of it shallow, and the machine spends its time in the hole. To grip well and to let go are two demands on one energy, a theme of Chapter 10.
@@ -2485,13 +2485,13 @@ The sum of inverse square roots has been met before. The best rate of building o
 A machine need not make or move anything to be of use. Let a protein have two forms, 1 and 2. An enzyme present in the amount a takes it from 1 to 2 with rate $ak_{1}$ and back with rate $ak_{1}'$. A second enzyme, in the amount $b$, takes it from 2 to 1 with rate $bk_{2}$ and back with rate $bk_{2}'$. In cells the first commonly puts a phosphate on, taken from ATP, and the second takes it off again. The protein goes round a ring of two states, and what matters is not how often it turns but where it stands. The ratio of the two forms is
 
 $$
-R = \frac{a\thinspace k_1 + b\thinspace k_2'}{a\thinspace k_1' + b\thinspace k_2} \tag{9.17}
+R = \frac{a\thinspace k_1 + b\thinspace k_2'}{a\thinspace k_1' + b\thinspace k_2} \qquad\qquad\text{(9.17)}
 $$
 
 As $a$ is raised from nothing to a great excess, $R$ goes from $k_{2}'/k_{2}$ to $k_{1}/k_{1}'$. Divide the second by the first:
 
 $$
-\frac{R_{\max}}{R_{\min}} = \frac{k_1k_2}{k_1'k_2'} = e^{A}, \qquad\frac{\partial\ln R}{\partial\ln a} \thickspace\le\thickspace  \tanh\frac A4 \tag{9.18}
+\frac{R_{\max}}{R_{\min}} = \frac{k_1k_2}{k_1'k_2'} = e^{A}, \qquad\frac{\partial\ln R}{\partial\ln a} \ \le\  \tanh\frac A4 \qquad\qquad\text{(9.18)}
 $$
 
 **The range of the switch is the exponential of the drive.** At equilibrium the range is one. The enzymes may be present in any amounts and the protein won't take notice, because catalysts don't move an equilibrium. With a drive the ratio of the forms reports the amount of an enzyme, and the cell can use it as a signal.
@@ -2505,7 +2505,7 @@ So far the return of the machine has served as well as the growth of the cell. N
 A cell has prospects. In the equation $Ln = \lambda n$ the left eigenvector $v$ says how many descendants each state will leave, and it differs from state to state. For a machine, probability is conserved, the columns of $L$ add up to zero, and the left eigenvector with eigenvalue zero is
 
 $$
-v = (1, 1, \dots, 1) \tag{9.19}
+v = (1, 1, \dots, 1) \qquad\qquad\text{(9.19)}
 $$
 
 **To the machine, no state is better than another.** Nor does it matter to the machine whether it turns quickly, slowly or backwards. A cell that grows faster becomes more numerous, whereas an enzyme that turns faster doesn't. There is nothing within the molecule from which a purpose could be read. A theory of machines that looks for one there will not find it.
@@ -2513,7 +2513,7 @@ $$
 The worth comes from the cell. Let $V(z)$ be the prospects of a cell with contents $z$, as in Chapter 1, and let $u$ be the worth of one turn: the worth $\partial V/\partial z$ of the products, less that of the substrates. A cell with one more machine gains $J$ turns per unit time, for as long as the machine stays. It leaves by breaking, at the rate $d$, and by dilution, at the rate $\lambda$. Since $\nabla V$ is the left eigenvector of the growing state,
 
 $$
-(\lambda+ d)\thinspace\frac{\partial V}{\partial z_E} = J\thinspace u \tag{9.20}
+(\lambda+ d)\thinspace\frac{\partial V}{\partial z_E} = J\thinspace u \qquad\qquad\text{(9.20)}
 $$
 
 where $E$ stands for the machine, which is assumed to act on its own step only and to take up negligible room. **A machine is worth what its turns are worth, summed over its stay.** The number of these turns is $J/(\lambda+ d)$, and it must repay what the machine cost to make.
@@ -2523,7 +2523,7 @@ Two ledgers are kept for each turn. The bath gives up $A$, which is positive in 
 Multiply (9.20) by the amount of the machine, $z_{E}$. The product $z_{E}\thinspace J u$ is the control of its step over growth, in the sense of Chapter 5. If $C$ is its share of the control,
 
 $$
-C = \frac{\lambda+ d}{\lambda}\thickspace z_E\frac{\partial V}{\partial z_E} \tag{9.21}
+C = \frac{\lambda+ d}{\lambda}\ z_E\frac{\partial V}{\partial z_E} \qquad\qquad\text{(9.21)}
 $$
 
 For machines that last, $d = 0$, and the share of control is equal to the share of the cell's worth that the machine holds.
@@ -2537,7 +2537,7 @@ The symmetry of (9.1) is as good as the return, and it can fail in several ways.
 *More than one cycle.* If the states form a network and not a ring, there are several independent ways of coming back, each with its own count and its own drive. The theorem (9.5) becomes, at long times,
 
 $$
-\frac{P(n_1, n_2, \dots)}{P(-n_1, -n_2, \dots)} \thickspace\sim\thickspace  e^{\thinspace n_1A_1 + n_2A_2 + \dots} \tag{9.22}
+\frac{P(n_1, n_2, \dots)}{P(-n_1, -n_2, \dots)} \ \sim\  e^{\thinspace n_1A_1 + n_2A_2 + \dots} \qquad\qquad\text{(9.22)}
 $$
 
 Only the sum in the exponent must be positive on average. One cycle can be made to run backwards by another. Pumps and motors do this, and they are the subject of Chapter 10. Equation (9.3) still holds for each cycle by itself, if a turn is counted whenever the machine closes that cycle, and other loops closed on the way are struck out.
@@ -2660,7 +2660,7 @@ The equation for $r$ is the one for the dying out of a line of cells, in Problem
 **9.3 Counting hidden states.** All turns are forward, so (9.12) gives $F = c^{2}$. The time of a turn is a sum of $N$ independent waiting times, with means $1/k_{i}$ and variances $1/k_{i}^{2}$. Therefore
 
 $$
-F = \frac{\sum_i 1/k_i^2}{\big(\sum_i 1/k_i\big)^2} \thickspace\ge\thickspace  \frac1N
+F = \frac{\sum_i 1/k_i^2}{\big(\sum_i 1/k_i\big)^2} \ \ge\  \frac1N
 $$
 
 since the mean of the squares of $N$ numbers is not less than the square of their mean. They are equal only when all the $k_{i}$ are. If $F = 0.22$, then $N \ge1/0.22 = 4.5$, and the enzyme passes through at least five states in a turn. It may have more. By (9.13) it also needs a drive of at least 2/0.22, about $9\thinspace kT$.
@@ -2691,7 +2691,7 @@ A growing cell returns to itself enlarged. A machine returns to itself unchanged
 A machine takes part in a process and is not used up by it. After each turn it is back in the state it started from. Its own free energy has then returned to its first value, and
 
 $$
-\ln\frac{\text{forward turns}}{\text{backward turns}} = A - w \tag{10.1}
+\ln\frac{\text{forward turns}}{\text{backward turns}} = A - w \qquad\qquad\text{(10.1)}
 $$
 
 where $A$ is the free energy that the fuel gives up in a turn and $w$ is the free energy that the load gains. Nothing in (10.1) belongs to the machine. Its shape, the strength of its fold and the firmness of its grip have all cancelled.
@@ -2705,13 +2705,13 @@ The Second Law allows fuel to be burned beside a load without lifting it. For a 
 Consider a machine that can bind both. Among its states there are three kinds of cycle. In the first, one unit of fuel is burned and one unit of load is raised. In the second, fuel is burned and nothing is raised. In the third, load runs down and nothing is made. Let $C$, $F$ and $S$ be the net rates of these turns, with $S$ counted downhill. The flows of fuel and load are
 
 $$
-J_f = C + F, \qquad J_l = C - S \tag{10.2}
+J_f = C + F, \qquad J_l = C - S \qquad\qquad\text{(10.2)}
 $$
 
 and the free energy dissipated is what the fuel gives less what the load gains:
 
 $$
-D = J_f\thinspace A - J_l\thinspace w = C\thinspace(A - w) + F\thinspace A + S\thinspace w \thickspace\ge\thickspace  0 \tag{10.3}
+D = J_f\thinspace A - J_l\thinspace w = C\thinspace(A - w) + F\thinspace A + S\thinspace w \ \ge\  0 \qquad\qquad\text{(10.3)}
 $$
 
 Only the first cycle is wanted. The other two are downhill for any load between 0 and $A$, so they will run if they can, and no free energy needs to be spent to make them. **Coupling is a matter of what a machine refuses to do.** It consists in steps that are absent, or too slow to count.
@@ -2727,13 +2727,13 @@ How heavy a load should a tight machine carry? If it is too light, the free ener
 Let one step limit the rate, and let it be the step on which the load is moved. Raising the load slows the forward rate and hastens the backward one. How the two share it depends on how far the load has been moved when the barrier is reached. Call this fraction $\theta$:
 
 $$
-J = k\thinspace\big[e^{-\theta w} - e^{-A + (1-\theta)w}\big] \tag{10.4}
+J = k\thinspace\big[e^{-\theta w} - e^{-A + (1-\theta)w}\big] \qquad\qquad\text{(10.4)}
 $$
 
 The ratio of the two terms is $e^{A - w}$ for every $\theta$, as (10.1) requires. Thermodynamics is indifferent to $\theta$, but the power $Jw$ is not. If $\theta= 0$ the load is met only after the barrier has been passed, and the forward rate doesn’t feel it. Power is then greatest where
 
 $$
-A - w = \ln(1 + w) \tag{10.5}
+A - w = \ln(1 + w) \qquad\qquad\text{(10.5)}
 $$
 
 **A machine working at its greatest power need waste only a logarithm.** For $A = 20$ the best load is 17.1, and 2.9 is lost.
@@ -2741,7 +2741,7 @@ $$
 For larger $\theta$, when $\theta A$ is large, the best load is
 
 $$
-w \simeq\frac{1}{\theta} \tag{10.6}
+w \simeq\frac{1}{\theta} \qquad\qquad\text{(10.6)}
 $$
 
 however large $A$ is. A machine that must climb the whole load to reach its barrier delivers most power when it carries $1\thinspace kT$. The other 19 are lost. To carry a heavy load quickly, a machine must move first and take up the load afterwards. Thermal motion does the moving, and the fuel sees to it that the motion isn’t undone.
@@ -2753,19 +2753,19 @@ Near equilibrium none of this matters. The best load is then $A/2$ for every $\t
 A pump binds its load on one side of a membrane, where the concentration is $c_{o}$, and releases it on the other, where it is $c_{i}$. Raising one particle costs $w = \ln(c_{i}/c_{o})$. Let the machine have two shapes. In the first its site faces out and binds with dissociation constant $K_{1}$. In the second it faces in and binds with $K_{2}$. The **change of grip** is
 
 $$
-\Delta\varepsilon= \ln\frac{K_2}{K_1} \tag{10.7}
+\Delta\varepsilon= \ln\frac{K_2}{K_1} \qquad\qquad\text{(10.7)}
 $$
 
 A turn has two binding steps, one on each side, and two changes of shape, one with the load and one without. Add up what each pair gives:
 
 $$
-\text{both binding steps:}\thickspace\thickspace  \ln\frac{c_o}{K_1} + \ln\frac{K_2}{c_i} = \Delta\varepsilon- w, \qquad\text{both changes of shape:}\thickspace\thickspace  A - \Delta\varepsilon\tag{10.8}
+\text{both binding steps:}\ \  \ln\frac{c_o}{K_1} + \ln\frac{K_2}{c_i} = \Delta\varepsilon- w, \qquad\text{both changes of shape:}\ \  A - \Delta\varepsilon\qquad\qquad\text{(10.8)}
 $$
 
 The sum is $A - w$, as it must be. The grip has cancelled from the total but not from its parts. If neither pair is to run uphill,
 
 $$
-w \thickspace<\thickspace  \Delta\varepsilon\thickspace<\thickspace  A \tag{10.9}
+w \ <\  \Delta\varepsilon\ <\  A \qquad\qquad\text{(10.9)}
 $$
 
 **The change of grip lies between the load and the fuel.** The load is never pushed. It is held tightly where it is scarce and loosely where it is plentiful, and it comes and goes by itself. The fuel is spent on changing the hand. Outside the range (10.9) a pump may still turn, but it has to wait for chance to carry it over the uphill part.
@@ -2775,19 +2775,19 @@ $$
 Many machines can’t afford a change of grip, and hold with the same strength throughout. Let something arrive and bind at the rate $a$, be worked on at the rate $k$, and be released at the rate $r$. A grip of $\varepsilon$ slows release:
 
 $$
-r = r_0\thinspace e^{-\varepsilon} \tag{10.10}
+r = r_0\thinspace e^{-\varepsilon} \qquad\qquad\text{(10.10)}
 $$
 
 Release is wanted after the work and unwanted before it, but the grip can’t tell which is which. The mean time for a completed turn is
 
 $$
-\frac1J = \frac1a + \frac1k + \frac{r}{a k} + \frac1r \tag{10.11}
+\frac1J = \frac1a + \frac1k + \frac{r}{a k} + \frac1r \qquad\qquad\text{(10.11)}
 $$
 
 The third term is time lost to letting go too soon, the fourth to letting go too late. Together they are least when
 
 $$
-r = \sqrt{a\thinspace k}, \qquad\frac{1}{J} = \Big(\frac{1}{\sqrt a} + \frac{1}{\sqrt k}\Big)^2 \tag{10.12}
+r = \sqrt{a\thinspace k}, \qquad\frac{1}{J} = \Big(\frac{1}{\sqrt a} + \frac{1}{\sqrt k}\Big)^2 \qquad\qquad\text{(10.12)}
 $$
 
 **The best grip lets go at the geometric mean of the rate of arrival and the rate of work.** A machine that held as firmly as it could would stay stuck to its first customer.
@@ -2803,7 +2803,7 @@ The optimum is not sharp. Away from it, the last two terms of (10.11) grow as th
 Some machines do nothing but choose: one sequence among many, one letter out of four, one of two shapes. Picking one of $M$ equally likely states reduces the entropy of the machine by $\ln M$. The surroundings must gain at least as much, so
 
 $$
-\sigma\thickspace\ge\thickspace  \ln M \tag{10.13}
+\sigma\ \ge\  \ln M \qquad\qquad\text{(10.13)}
 $$
 
 which is $\ln2$ for each bit. How near can a real machine come, when thermal motion blurs its states?
@@ -2811,13 +2811,13 @@ which is $\ln2$ for each bit. How near can a real machine come, when thermal mot
 Let the machine have $m$ independent moving parts, each with one coordinate and one momentum. Thermal motion gives them the energy $N = m$ in all. In the space of these $2m$ variables, a state is not a point but a ball, whose squared radius is proportional to $N$. If the machine is primed with an energy $P$, which it dissipates in choosing, all its states lie in a ball whose squared radius is proportional to $P + N$. The number of small balls that fit into the large one is at most the ratio of their volumes, and its logarithm is
 
 $$
-\ln M \thickspace\le\thickspace  m\thinspace\ln\Big(1 + \frac PN\Big) \tag{10.14}
+\ln M \ \le\  m\thinspace\ln\Big(1 + \frac PN\Big) \qquad\qquad\text{(10.14)}
 $$
 
 This is Schneider’s **machine capacity**. It is Shannon’s formula for a noisy channel, with molecular parts in place of independent signals. In units of the bound (10.13), the efficiency of the choice is at most
 
 $$
-\eta= \frac{\ln(1+\rho)}{\rho}, \qquad\rho= \frac PN \tag{10.15}
+\eta= \frac{\ln(1+\rho)}{\rho}, \qquad\rho= \frac PN \qquad\qquad\text{(10.15)}
 $$
 
 It approaches one only when $\rho$ is small. But then the balls overlap: the state before the choice and the state after can’t be told apart. For the two to be distinct the energy must exceed the noise, $\rho> 1$. **A machine that can tell its own two states apart chooses with an efficiency of at most $\ln2$, or 69%.** Schneider found values near this for proteins that bind DNA and for the pigment of the eye.
@@ -2833,7 +2833,7 @@ By Section 10.1 the fold can’t help to drive the machine. It cancels from ever
 Let the chain fold at the rate $k_{f}$ and open at the rate $k_{u}$. Its stability is
 
 $$
-\Delta G = \ln\frac{k_f}{k_u} \tag{10.16}
+\Delta G = \ln\frac{k_f}{k_u} \qquad\qquad\text{(10.16)}
 $$
 
 **Stability is the logarithm of a ratio of two times**, that of staying folded to that of folding. It says nothing about either alone.
@@ -2841,13 +2841,13 @@ $$
 Let chains be made at the rate $h$, and let an open chain be destroyed at the rate $d$. A folded chain is safe. Growth dilutes both at the rate $\lambda$. In steady growth the folded amount $z$ is
 
 $$
-z = \frac{h\thinspace k_f/Q}{\lambda+ k_u\thinspace(d+\lambda)/Q}, \qquad Q = k_f + d + \lambda\tag{10.17}
+z = \frac{h\thinspace k_f/Q}{\lambda+ k_u\thinspace(d+\lambda)/Q}, \qquad Q = k_f + d + \lambda\qquad\qquad\text{(10.17)}
 $$
 
 When folding is much faster than either loss, and the fold is favoured, this is simply
 
 $$
-z = \frac{h}{\lambda+ d\thinspace e^{-\Delta G}} \tag{10.18}
+z = \frac{h}{\lambda+ d\thinspace e^{-\Delta G}} \qquad\qquad\text{(10.18)}
 $$
 
 If the cell didn’t grow, $z$ would increase as $e^{\Delta G}$, and a stable enough protein would fill the cell. Growth puts an end to this. **No fold, however stable, lets a cell hold more than $h/\lambda$.** The most that stability can do is to make a chain last until it is diluted, and by then the cell has had to make another in any case.
@@ -2859,7 +2859,7 @@ What is asked of a fold can now be written down. Every demand sets $k_{u}$ again
 *It must last.* The amount held is half of the most possible when
 
 $$
-\Delta G_1 = \ln\frac d\lambda\tag{10.19}
+\Delta G_1 = \ln\frac d\lambda\qquad\qquad\text{(10.19)}
 $$
 
 Below this the cell makes chains to destroy them. Above it, the fraction lost falls by a factor of $e$ for each further $kT$.
@@ -2867,7 +2867,7 @@ Below this the cell makes chains to destroy them. Above it, the fraction lost fa
 *It need not outlast the cell.* A fold opens less than once in the time $1/\lambda$ if
 
 $$
-\Delta G > \Delta G_2 = \ln\frac{k_f}\lambda\tag{10.20}
+\Delta G > \Delta G_2 = \ln\frac{k_f}\lambda\qquad\qquad\text{(10.20)}
 $$
 
 From here on the fate of open chains is of no consequence, because there are none. **Beyond $\Delta G_{2}$ growth is blind to stability.** For a one-hour doubling and folding at rates between 1 and $10^{4}$ per second, $\Delta G_{2}$ lies between 8.6 and $17.8\thinspace kT$, or 5 and 10.5 kcal/mol. The stabilities of most natural proteins are between 5 and 10.
@@ -2875,13 +2875,13 @@ From here on the fate of open chains is of no consequence, because there are non
 *It may have to open.* Some machines let go of what they hold by coming apart, wholly or in part, and folding again. If this happens at every turn, and $J$ turns are needed per unit time, then
 
 $$
-\Delta G < \ln\frac{k_f}J \tag{10.21}
+\Delta G < \ln\frac{k_f}J \qquad\qquad\text{(10.21)}
 $$
 
 Such a machine passes through the open state $J/\lambda$ times in its life, and each time it is destroyed with the chance $d/k_{f}$. It survives its own work only if
 
 $$
-k_f \thickspace>\thickspace  \frac{J\thinspace d}\lambda\tag{10.22}
+k_f \ >\  \frac{J\thinspace d}\lambda\qquad\qquad\text{(10.22)}
 $$
 
 **A fold has to be fast, not deep.** Depth is no protection to a machine that must open, but speed is. With one turn a second, and an open chain lasting a minute, a cell that doubles in an hour needs folding at 90 per second or faster.
@@ -2895,7 +2895,7 @@ What is made must sometimes be unmade: a protein that is no longer wanted, a cop
 Let a machine pull on the fold and supply the free energy $u$ while it opens. The opening and its reverse are now in the ratio $e^{u - \Delta G}$. The reverse is folding against the pull, which is no faster than folding freely. So opening proceeds at the rate $k_{f}\thinspace e^{u - \Delta G}$ at best, and to have it done at the rate $r$ takes
 
 $$
-u \thickspace\ge\thickspace  \Delta G - \ln\frac{k_f}{r} \tag{10.23}
+u \ \ge\  \Delta G - \ln\frac{k_f}{r} \qquad\qquad\text{(10.23)}
 $$
 
 **The price of undoing is the stability in excess of what time would undo for nothing.** For removal within a generation, $r = \lambda$, it is the stability beyond $\Delta G_{2}$. The same $kT$ that no longer protects the machine is the first that has to be paid for.
@@ -2905,7 +2905,7 @@ The free energy gained when the chain folded is of no help here. It went to the 
 A single event can’t draw on more than one unit of fuel. So a structure that has to be undone in one step must satisfy
 
 $$
-\Delta G < A + \ln\frac{k_f}{r} \tag{10.24}
+\Delta G < A + \ln\frac{k_f}{r} \qquad\qquad\text{(10.24)}
 $$
 
 With $A = 20$, $k_{f} = 10^{3}$ per second and an hour to wait, this is $35\thinspace kT$, or 21 kcal/mol. Anything deeper has to be taken apart piece by piece, each piece within the reach of one unit of fuel. **What is held by many weak bonds can always be undone, and what is held by one strong bond may not be.** Double helices are opened one pair at a time.
@@ -2985,7 +2985,7 @@ with $\Delta\mu_{0}$ the value at unit concentrations. The barrier has dropped o
 (b) The velocity is $v = L(\alpha- \gamma)$. Write $f = F/F_{m}$ and $c = \gamma_{0}/\alpha_{0} = e^{-F_{m}L/kT}$, which is small when the fuel is strong. In units of the velocity without load,
 
 $$
-\frac{v}{v_0} = \frac{c^{f} - c}{1-c} \thickspace\thickspace  (\delta= L), \qquad\frac{v}{v_0} = \frac{1 - c^{\thinspace1-f}}{1-c} \thickspace\thickspace  (\delta= 0)
+\frac{v}{v_0} = \frac{c^{f} - c}{1-c} \ \  (\delta= L), \qquad\frac{v}{v_0} = \frac{1 - c^{\thinspace1-f}}{1-c} \ \  (\delta= 0)
 $$
 
 The first falls off exponentially, and most of the speed is gone long before the motor stands still. The second stays near one until the load is close to $F_{m}$, and then drops sharply. The two motors have the same fuel, the same step and the same force at rest. They differ only in where the barrier lies. The one that meets its load after the barrier keeps its speed better. This is the model of Section 10.3 with $\theta= \delta/L$. For $F_{m}L = 10\thinspace kT$ the greatest power comes at a load of $7.8\thinspace kT$ for $\delta= 0$, and of $1.0\thinspace kT$ for $\delta= L$.
@@ -3046,7 +3046,7 @@ Let $s$ be a sequence of $n$ letters from an alphabet of $m$. There are $m^{n}$ 
 To count, we need to say how common each sequence is before anything has been selected. Call this the reference, $q(s)$. If letters are joined at random from a bath in which letter $a$ has the share $q_{a}$, then
 
 $$
-q(s) = \prod_{i=1}^{n} q_{s_i} \tag{11.1}
+q(s) = \prod_{i=1}^{n} q_{s_i} \qquad\qquad\text{(11.1)}
 $$
 
 Equal shares, $q_{a} = 1/m$, are a special case.
@@ -3054,7 +3054,7 @@ Equal shares, $q_{a} = 1/m$, are a special case.
 Now name a function: to bind a given molecule at least so tightly, or to speed a given reaction at least so much. Let $W$ be the set of sequences that can do it. The information the function needs is
 
 $$
-I = -\ln q(W), \qquad q(W) = \sum_{s\in W} q(s) \tag{11.2}
+I = -\ln q(W), \qquad q(W) = \sum_{s\in W} q(s) \qquad\qquad\text{(11.2)}
 $$
 
 The share $q(W)$ is the designability of the function. It counts sequences by what they do, not by how they fold. The same reaction can be carried on many folds, and all of them belong to $W$.
@@ -3068,7 +3068,7 @@ Equation (11.2) contains $q$, and $q$ was chosen by whoever asked. Take a functi
 **What you take as the reference decides how much information you see.** For a cloud of sequences with shares $p(s)$, the information relative to $q$ is $I_{q} = \Sigma p\thinspace\ln(p/q)$, and between two references it differs by
 
 $$
-I_{q}[p] - I_{q'}[p] = \sum_s p(s)\thinspace\ln\frac{q'(s)}{q(s)} \tag{11.3}
+I_{q}[p] - I_{q'}[p] = \sum_s p(s)\thinspace\ln\frac{q'(s)}{q(s)} \qquad\qquad\text{(11.3)}
 $$
 
 This has the form of a mean energy in an outside field. Changing the reference is like changing the zero of a potential. One may weight the letters equally, or by their abundance, or by their free energy of formation. Each answers a different question, and none is wrong.
@@ -3080,7 +3080,7 @@ It may seem then that information is in the eye of the observer. It would be, if
 Put the cloud in an environment, and let sequence $s$ leave $w(s)$ copies. Afterwards the shares are
 
 $$
-p'(s) = p(s)\thinspace\frac{w(s)}{\bar w}, \qquad\bar w = \sum_s p(s)\thinspace w(s) \tag{11.4}
+p'(s) = p(s)\thinspace\frac{w(s)}{\bar w}, \qquad\bar w = \sum_s p(s)\thinspace w(s) \qquad\qquad\text{(11.4)}
 $$
 
 No reference appears. An observer’s zero has no effect on what happens, here as elsewhere in physics.
@@ -3088,7 +3088,7 @@ No reference appears. An observer’s zero has no effect on what happens, here a
 The environment does not read letters. It meets a molecule that folds so well, binds so tightly and works so fast. Call the list of all such properties $\xi(s)$. Two sequences with the same $\xi$ leave the same number of copies, however different their letters. So $w$ depends on $s$ only through $\xi$, and the change that selection makes is
 
 $$
-\sum_s p'(s)\thinspace\ln\frac{p'(s)}{p(s)} \thickspace=\thickspace  \sum_\xi P'(\xi)\thinspace\ln\frac{P'(\xi)}{P(\xi)} \tag{11.5}
+\sum_s p'(s)\thinspace\ln\frac{p'(s)}{p(s)} \ =\  \sum_\xi P'(\xi)\thinspace\ln\frac{P'(\xi)}{P(\xi)} \qquad\qquad\text{(11.5)}
 $$
 
 where $P(\xi)$ is the share of the cloud with properties $\xi$. The left side is the information written into the sequences. The right side knows nothing of sequences. **An environment can write into a sequence only what it can tell apart.**
@@ -3096,7 +3096,7 @@ where $P(\xi)$ is the share of the cloud with properties $\xi$. The left side is
 The same holds when the environment is noisy. Let it respond to $s$ with $y$, perhaps with errors, and let the sequence survive or not according to $y$. If a share $f$ of all sequences survives, then
 
 $$
-f\thinspace\sum_s p'\ln\frac{p'}{p} \thickspace\le\thickspace  I(s;\text{fate}) \thickspace\le\thickspace  I(s;y) \tag{11.6}
+f\thinspace\sum_s p'\ln\frac{p'}{p} \ \le\  I(s;\text{fate}) \ \le\  I(s;y) \qquad\qquad\text{(11.6)}
 $$
 
 The first step drops what is learned from the dead. The second says that no processing of $y$ can add to what $y$ holds about $s$. What is gained for each sequence tried is at most the mutual information between the sequence and the response of its environment. Since a fate is one of two, it is also at most one bit.
@@ -3110,7 +3110,7 @@ It also says what a landscape is. We shall picture function as a height above th
 Suppose an environment can make a single distinction among the letters: this group, or the rest. Which one tells it most? If the group makes up the share $x$ of the letters, the answer to one such question is worth
 
 $$
-H(x) = -x\ln x - (1-x)\ln(1-x) \tag{11.7}
+H(x) = -x\ln x - (1-x)\ln(1-x) \qquad\qquad\text{(11.7)}
 $$
 
 This is greatest when the split is even.
@@ -3130,7 +3130,7 @@ A working sequence was so far one above some threshold. The threshold is ours. W
 Let $\xi$ be a single number, the larger the better, such as a binding energy in $kT$. The information needed to reach $\xi$ or better is
 
 $$
-I(\xi) = -\ln\int_\xi^\infty\Omega(\xi')\thinspace d\xi', \qquad\beta(\xi) = \frac{dI}{d\xi} \tag{11.8}
+I(\xi) = -\ln\int_\xi^\infty\Omega(\xi')\thinspace d\xi', \qquad\beta(\xi) = \frac{dI}{d\xi} \qquad\qquad\text{(11.8)}
 $$
 
 The slope $\beta$ is the price of improvement, in nats for each $kT$. It stands to information as the inverse temperature stands to entropy.
@@ -3138,7 +3138,7 @@ The slope $\beta$ is the price of improvement, in nats for each $kT$. It stands 
 *Refinements add.* To do $A$ and then, among the sequences that do $A$, to do $B$ as well, takes
 
 $$
-I(A\text{ and }B) = I(A) + I(B\thinspace|\thinspace A) \tag{11.9}
+I(A\text{ and }B) = I(A) + I(B\thinspace|\thinspace A) \qquad\qquad\text{(11.9)}
 $$
 
 A refinement is a share within a share. Any function, however elaborate, can be laid out as a tree of such conditions, and the information it needs is the sum along one path.
@@ -3146,7 +3146,7 @@ A refinement is a share within a share. Any function, however elaborate, can be 
 *Improvement grows dear.* If $\xi$ is a sum of many small contributions from the letters, with total variance $V$ over the reference, $\Omega$ is close to a Gaussian about its mean. Measured from there, and for functions neither common nor extreme,
 
 $$
-I \approx\frac{\xi^2}{2V}, \qquad\beta\approx\frac{\xi}{V}, \qquad\xi\approx\sqrt{2VI} \tag{11.10}
+I \approx\frac{\xi^2}{2V}, \qquad\beta\approx\frac{\xi}{V}, \qquad\xi\approx\sqrt{2VI} \qquad\qquad\text{(11.10)}
 $$
 
 Function grows only as the square root of information. The first improvements are cheap and the later ones are not. It ends where the best letter stands at every place.
@@ -3154,7 +3154,7 @@ Function grows only as the square root of information. The first improvements ar
 *Most of what works, barely works.* Above any threshold $\Omega$ falls off nearly as $e^{-\beta\xi}$. A working sequence taken at random therefore exceeds the threshold by about
 
 $$
-\langle\xi\rangle- \xi_0 \approx\frac1\beta\tag{11.11}
+\langle\xi\rangle- \xi_0 \approx\frac1\beta\qquad\qquad\text{(11.11)}
 $$
 
 This can be measured. RNA molecules that bind GTP need about 10 more bits for each tenfold in affinity. That is 6.9 nats for $2.3\thinspace kT$, so $\beta= 3$. Of all RNAs that bind as well as some standard, the typical one is better by a third of a $kT$.
@@ -3166,7 +3166,7 @@ No one can count $W$. But it can be caught between two bounds, and both come fro
 *From above, by design.* Draw sequences by some rule $P$, and let the share $x$ of them work. The working ones follow $P$ restricted to $W$. No distribution confined to $W$ has less information than $-\ln q(W)$, so
 
 $$
-I \thickspace\le\thickspace  \ln\frac1x + \Big\langle\ln\frac{P(s)}{q(s)}\Big\rangle_{\text{working}} \tag{11.12}
+I \ \le\  \ln\frac1x + \Big\langle\ln\frac{P(s)}{q(s)}\Big\rangle_{\text{working}} \qquad\qquad\text{(11.12)}
 $$
 
 The last term is the information in the rule itself. A sound rule for design is therefore a measurement. Bundles of four helices that bind heme can be made in this way. Five places in each helix of 26 are fixed, and the others need only be oily or not in the right pattern. This leaves some $10^{60}$ sequences of 104 letters out of $10^{135}$, or 250 bits, against the 450 it would take to fix them all. If only one design in a hundred worked, it would add 7 bits. The heme binders of every other fold can only lower the figure.
@@ -3174,7 +3174,7 @@ The last term is the information in the rule itself. A sound rule for design is 
 *From below, by comparison.* Take a fair sample of working sequences and ask of each place separately how far its letters depart from the reference. If the letters of the reference are independent, then
 
 $$
-\sum_{i=1}^n \sum_a p_i(a)\ln\frac{p_i(a)}{q_a} \thickspace\le\thickspace  I \tag{11.13}
+\sum_{i=1}^n \sum_a p_i(a)\ln\frac{p_i(a)}{q_a} \ \le\  I \qquad\qquad\text{(11.13)}
 $$
 
 What is missed is whatever the letters do in concert. The sample must be fair. Sequences taken from living things share ancestors as well as functions, and may seem to need more than they do.
@@ -3182,7 +3182,7 @@ What is missed is whatever the letters do in concert. The sample must be fair. S
 *From what is asked.* The information needed is sometimes known beforehand. Let a protein have to find $\gamma$ places in a genome of $G$. By chance alone, a pattern of information $I$ occurs at $Ge^{-I}$ places. The true ones can be told from the false only if these are no more than $\gamma$:
 
 $$
-I \thickspace\approx\thickspace  \ln\frac{G}{\gamma} \tag{11.14}
+I \ \approx\  \ln\frac{G}{\gamma} \qquad\qquad\text{(11.14)}
 $$
 
 The left side is measured from the letters of the sites, by (11.13). The right side is measured by counting, and it contains no letters at all. Schneider found that the two agree for many proteins. The sites that mark the end of an intron in human genes carry 9.4 bits, and 9.7 are needed to find them. Here the surroundings are the genome, and it is they who set how much must be told apart. In a genome twice as long, the same protein would need sites with one bit more.
@@ -3192,7 +3192,7 @@ The left side is measured from the letters of the sites, by (11.13). The right s
 Let $N$ sequences be drawn from the reference, afresh each time. The chance that at least one of them works is
 
 $$
-1-(1-e^{-I})^N \thickspace\approx\thickspace  1-\exp(-N e^{-I}) \tag{11.15}
+1-(1-e^{-I})^N \ \approx\  1-\exp(-N e^{-I}) \qquad\qquad\text{(11.15)}
 $$
 
 It is near one if $\ln N$ exceeds $I$ and near zero if it falls short. The size of the space, $m^{n}$, has dropped out. **That the space of sequences is too large to be searched is true and beside the point.** What matters is the share of it that will do. The vastness is even a help: it leaves room for a large share to be a tiny one, so that many functions can each have many sequences.
@@ -3206,7 +3206,7 @@ Here $q$ is the reference the supply provides. In one experiment $6 \times10^{12
 How often does a single change do no harm? Take letters equally common, and let $\nu$ be the share of all single changes that leave a working sequence working, averaged over $W$. Then
 
 $$
-\nu\thickspace\le\thickspace  1 - \frac{I}{n\ln m} \tag{11.16}
+\nu\ \le\  1 - \frac{I}{n\ln m} \qquad\qquad\text{(11.16)}
 $$
 
 The proof is short. Draw $s$ at random from $W$. Its entropy, $n\thinspace\ln m - I$, is at least the sum over places of the entropy of one letter when all others are given. If $k_{i}$ letters are allowed at place $i$, given the others, that entropy is the mean of $\ln k_{i}$. And since the logarithm is concave, $\ln k$ is at least $(k - 1)\thinspace\ln m/(m - 1)$ for $k$ between 1 and $m$. The sum of the $k_{i} - 1$ is the number of harmless changes, and (11.16) follows.
@@ -3220,19 +3220,19 @@ A sequence that is copied is miscopied. Let each letter, at each copying, be red
 Selection holds the cloud against this, and pays the rent $\rho$. Time is counted here in turns, so $\rho$ is the rent per turn, written $r$ in Part One. By equation (8.6), if $a(s)$ is the share of ancestors that had sequence $s$, and $f = \sqrt{a/q}$,
 
 $$
-\rho= \tfrac12\sum_{s,t} q_s\thinspace k_{ts}\thinspace\big(f_s - f_t\big)^2 \tag{11.17}
+\rho= \tfrac12\sum_{s,t} q_s\thinspace k_{ts}\thinspace\big(f_s - f_t\big)^2 \qquad\qquad\text{(11.17)}
 $$
 
 where $k_{ts}$ is the chance per turn that $s$ is miscopied as $t$. This is a kinetic energy. It is small if $f$ changes little from each sequence to its neighbours. But a cloud with much information is confined to a small part of the space, and there $f$ must fall to zero over a short way. The two demands conflict, as they do for a particle in a box, and there is a theorem that says by how much. It is the logarithmic Sobolev inequality, and for sequences it reads
 
 $$
-\rho\thickspace\ge\thickspace  \kappa\thinspace\alpha\thinspace  \sum_s a_s\ln\frac{a_s}{q_s}, \qquad\alpha= \frac{1-2q_{\min}}{\ln(1/q_{\min}-1)} \tag{11.18}
+\rho\ \ge\  \kappa\thinspace\alpha\thinspace  \sum_s a_s\ln\frac{a_s}{q_s}, \qquad\alpha= \frac{1-2q_{\min}}{\ln(1/q_{\min}-1)} \qquad\qquad\text{(11.18)}
 $$
 
 Here $q_{\mathrm{min}}$ is the share of the rarest letter, and $\alpha= \tfrac12$ for two equal letters. The length doesn’t appear. If only working sequences leave lasting lines, the sum is at least $I$. So
 
 $$
-\rho\thickspace\ge\thickspace  \kappa\thinspace\alpha\thinspace I \tag{11.19}
+\rho\ \ge\  \kappa\thinspace\alpha\thinspace I \qquad\qquad\text{(11.19)}
 $$
 
 **Every nat a function needs costs at least $\kappa\alpha$ per turn, whatever the function and however its sequences are arranged.** For four equal letters the rent is at least $0.61\thinspace\varepsilon I$, and for twenty $0.32\thinspace\varepsilon I$. If every letter is essential, it is $\varepsilon I/\ln m$, which is $0.72\thinspace\varepsilon I$ and $0.33\thinspace\varepsilon I$. Tolerance, neutral paths, and crowding into the safest corner can save a little of that, and no more (Figure 11.2).
@@ -3246,7 +3246,7 @@ So finding and keeping are not two unrelated prices. The first is paid once and 
 The rent per turn can’t exceed $\ln M - \lambda\langle\tau\rangle$, where each working sequence leaves $M$ copies. Hence
 
 $$
-I \thickspace\le\thickspace  \frac{\ln M-\lambda\langle\tau\rangle}{\kappa\thinspace\alpha} \tag{11.20}
+I \ \le\  \frac{\ln M-\lambda\langle\tau\rangle}{\kappa\thinspace\alpha} \qquad\qquad\text{(11.20)}
 $$
 
 Eigen’s limit was a limit on the length of a message, or on the number of its essential letters. Here it is a limit on function. **With a given accuracy there are things that no sequence can be kept doing, long or short.**
@@ -3340,7 +3340,7 @@ The landscape is that of Chapter 11: the share $\Omega(\xi)$ of all sequences th
 Let sequence $s$ multiply at the rate $g_{s}$, and let it be miscopied as $t$ with the small chance $k_{ts}$ per turn. Its share $p_{s}$ of a large population obeys
 
 $$
-\frac{dp_s}{dt} = (g_s - \langle g\rangle)\thinspace p_s + \sum_{t}\big(k_{st}\thinspace p_t - k_{ts}\thinspace p_s\big) \tag{12.1}
+\frac{dp_s}{dt} = (g_s - \langle g\rangle)\thinspace p_s + \sum_{t}\big(k_{st}\thinspace p_t - k_{ts}\thinspace p_s\big) \qquad\qquad\text{(12.1)}
 $$
 
 where $\langle g\rangle$ is the mean over the cloud. Add the same amount to every $g_{s}$, even one that varies in time, and nothing changes. **Only differences of growth move a cloud.** Whether the population as a whole grows, holds or dwindles can’t be seen from inside it.
@@ -3352,13 +3352,13 @@ The rates $g_{s}$ are taken as given in this chapter. They say what the surround
 Let a miscopied letter be redrawn from the bath, with the chance $\kappa$ for each letter and each turn. The bath supplies letter $a$ with the share $q_{a}$, and $q(s)$ is the product of the shares of the letters of $s$. If $s$ and $t$ differ in one place, then $k_{ts}$ is $\kappa$ times the share of the new letter, and
 
 $$
-q_s\thinspace k_{ts} = q_t\thinspace k_{st} \tag{12.2}
+q_s\thinspace k_{ts} = q_t\thinspace k_{st} \qquad\qquad\text{(12.2)}
 $$
 
 Now sort sequences by what they do. Let $J(\xi\to\xi')$ be the mean chance that one error takes a sequence of quality $\xi$ to quality $\xi'$, averaged over the sequences with $\xi$. Adding up (12.2) gives
 
 $$
-\Omega(\xi)\thinspace J(\xi\to\xi') = \Omega(\xi')\thinspace J(\xi'\to\xi) \tag{12.3}
+\Omega(\xi)\thinspace J(\xi\to\xi') = \Omega(\xi')\thinspace J(\xi'\to\xi) \qquad\qquad\text{(12.3)}
 $$
 
 Errors that spoil a function and errors that improve it stand in a fixed ratio, and the ratio is set by designability alone. If the sequences one step better are a million times fewer than those as good as the present one, then a step up is a million times rarer than the step back. **What is hard to find is easy to lose, and for the same reason.** There is no separate rate for improvement. To make improvement easier, by a richer landscape or by more errors, is to make loss easier too.
@@ -3368,7 +3368,7 @@ That errors destroy is thus not a law of its own. For a poor sequence most error
 *The push.* If single errors change $\xi$ by small amounts, (12.3) becomes a statement about drift and diffusion. Let $D_{\xi}$ be half the mean square change of $\xi$ per turn, and let it be the same for all $\xi$. Then $\xi$ drifts at the mean rate
 
 $$
-\langle\dot\xi\rangle_{\text{errors}} = D_\xi\thinspace\frac{d\ln\Omega}{d\xi} \tag{12.4}
+\langle\dot\xi\rangle_{\text{errors}} = D_\xi\thinspace\frac{d\ln\Omega}{d\xi} \qquad\qquad\text{(12.4)}
 $$
 
 This is the Einstein relation. The logarithm of $\Omega$ is an entropy, and errors push along its gradient, as thermal motion does. No single error has a direction. There are only more sequences on one side than on the other.
@@ -3380,13 +3380,13 @@ Equation (12.4) gives a way to measure a landscape without searching it: make si
 Let $z$ be any property of a sequence. From (12.1), its mean over the cloud changes as
 
 $$
-\frac{d\langle z\rangle}{dt} = \operatorname{Cov}(g,z) + \langle\dot z\rangle_{\text{errors}} \tag{12.5}
+\frac{d\langle z\rangle}{dt} = \operatorname{Cov}(g,z) + \langle\dot z\rangle_{\text{errors}} \qquad\qquad\text{(12.5)}
 $$
 
 This is the Price equation, and it is exact. The first term is all that selection can do. A covariance can’t exceed the product of the two spreads, so
 
 $$
-\Big|\frac{d\langle z\rangle}{dt}\Big|_{\text{selection}} \le\thickspace  \sigma_z\thinspace\sigma_g \tag{12.6}
+\Big|\frac{d\langle z\rangle}{dt}\Big|_{\text{selection}} \le\  \sigma_z\thinspace\sigma_g \qquad\qquad\text{(12.6)}
 $$
 
 **Selection has no force of its own. It moves the cloud by means of the differences already in it.** A cloud of one sequence can’t move at all, however steep the slope it stands on. With $z = g$, (12.5) says that selection raises the mean growth at a rate equal to its variance, which is Fisher’s theorem.
@@ -3394,7 +3394,7 @@ $$
 Equation (12.5) is not yet an equation of motion. To follow the mean one needs the spread, to follow the spread one needs the skewness, and so on without end. It closes in one important case. Let growth be a sum over places, $g(s) = \Sigma h_{i}(s_{i})$, and let the letters at different places be independent at the start. Then they stay independent, and the share $x_{a}$ of letter a at each place obeys
 
 $$
-\frac{dx_a}{dt} = \big(h_a - \bar h\big)\thinspace x_a + \kappa\thinspace(q_a - x_a), \qquad\bar h=\sum_b h_b x_b \tag{12.7}
+\frac{dx_a}{dt} = \big(h_a - \bar h\big)\thinspace x_a + \kappa\thinspace(q_a - x_a), \qquad\bar h=\sum_b h_b x_b \qquad\qquad\text{(12.7)}
 $$
 
 with nothing neglected. A cloud over $m^{n}$ sequences is then described by $n(m - 1)$ numbers. If places act together, or if the cloud is small, the letters become correlated, and (12.7) is only approximate.
@@ -3406,13 +3406,13 @@ The mean growth of a cloud can fall. Start with the best sequence alone, and err
 Write $\varphi_{s} = p_{s}/\sqrt{q_{s}}$. By (12.2), the equation of motion in these variables has a symmetric matrix $A$, up to the overall growth. Define
 
 $$
-\Lambda = \frac{\sum_{st}\varphi_s A_{st}\varphi_t}{\sum_s \varphi_s^2} = \langle g\rangle_b - \rho[b], \qquad b_s = \frac{\varphi_s^2}{\sum_t \varphi_t^2} \tag{12.8}
+\Lambda = \frac{\sum_{st}\varphi_s A_{st}\varphi_t}{\sum_s \varphi_s^2} = \langle g\rangle_b - \rho[b], \qquad b_s = \frac{\varphi_s^2}{\sum_t \varphi_t^2} \qquad\qquad\text{(12.8)}
 $$
 
 Here $\rho[b]$ is the rent that a line would pay to live with the occupations $b$. A short calculation gives $d\Lambda/dt = 2(\langle A^{2}\rangle- \langle A\rangle^{2})$, with averages in the state $\varphi$. This is twice a variance, so
 
 $$
-\frac{d\Lambda}{dt}\thickspace\ge\thickspace0 \tag{12.9}
+\frac{d\Lambda}{dt}\ \ge\ 0 \qquad\qquad\text{(12.9)}
 $$
 
 and $\Lambda$ comes to rest at the growth rate $\lambda$, the greatest value it can have. Chapter 8 found that $\lambda$ is the maximum of growth less rent. **Here we see the cloud climb to that maximum by itself, and never turn back.** What rises is neither growth nor information but growth after rent.
@@ -3426,7 +3426,7 @@ Let all sequences with $\xi$ above some value $\xi_{0}$ do equally well, and let
 Take the smooth landscape of a sum of many small contributions, a Gaussian $\Omega$ of width $\sigma$, with $\xi$ measured from its middle. By (12.4) the density $n(\xi)$ of the cloud obeys
 
 $$
-\frac{\partial n}{\partial t} = D_\xi\frac{\partial}{\partial\xi}\Big(\frac{\partial n}{\partial\xi} + \frac{\xi}{\sigma^2}\thinspace n\Big), \qquad n(\xi_0)=0 \tag{12.10}
+\frac{\partial n}{\partial t} = D_\xi\frac{\partial}{\partial\xi}\Big(\frac{\partial n}{\partial\xi} + \frac{\xi}{\sigma^2}\thinspace n\Big), \qquad n(\xi_0)=0 \qquad\qquad\text{(12.10)}
 $$
 
 and after some time dies away as $e^{-rt}$, where $r$ is the rent. For some places of the edge the solution is simple:
@@ -3445,7 +3445,7 @@ As the function gets rarer, the working sequences crowd towards the edge, and th
 The rent approaches
 
 $$
-r \thickspace\to\thickspace  \frac{D_\xi}{2\sigma^2}\thinspace I \tag{12.11}
+r \ \to\  \frac{D_\xi}{2\sigma^2}\thinspace I \qquad\qquad\text{(12.11)}
 $$
 
 for rare functions. With two equal letters this is exactly the least that the inequality of Chapter 11 allows, and with four it is within a tenth of it. On a smooth landscape, a rare function is about as cheap to keep as its rarity permits.
@@ -3463,7 +3463,7 @@ Equation (12.1) is for a population without end. In a real one, chance decides w
 Suppose a new sequence appears with the advantage $\Delta$, and let $x$ be its share. In one turn $x$ grows on average by $\Delta x(1 - x)$, with a variance of $x(1 - x)/N$. The mean of $e^{-2N\Delta x}$ then doesn’t change, because the two effects cancel. In the end $x$ is either 0 or 1. Starting from a single copy, $x = 1/N$, the chance that it takes over is therefore
 
 $$
-\pi(\Delta) = \frac{1-e^{-2\Delta}}{1-e^{-2N\Delta}} \tag{12.12}
+\pi(\Delta) = \frac{1-e^{-2\Delta}}{1-e^{-2N\Delta}} \qquad\qquad\text{(12.12)}
 $$
 
 A good change of small effect usually fails: its chance is about $2\Delta$. A change with no effect succeeds with the chance $1/N$. A bad change can succeed as well, if $2N|\Delta|$ is not large. An advantage smaller than $1/2N$ isn’t seen.
@@ -3471,7 +3471,7 @@ A good change of small effect usually fails: its chance is about $2\Delta$. A ch
 *The neutral walk.* Changes that do no harm arise in the whole population at the rate $Nu_{0}$ per turn, where $u_{0}$ is the chance of such a change per copy. Each takes over with the chance $1/N$. So the sequence of the population changes at the rate
 
 $$
-N u_0\cdot\frac1N = u_0 \tag{12.13}
+N u_0\cdot\frac1N = u_0 \qquad\qquad\text{(12.13)}
 $$
 
 The number has dropped out. **A sequence that is free to change does so at the rate at which it is miscopied, in a population of any size.** It has nowhere to go and no way to stay. It wanders among all the sequences that will do, and after about $1/\kappa$ turns nothing at a free place recalls what was there before. Evolution is, for the most part, a random walk through the sequences that work.
@@ -3481,7 +3481,7 @@ The number has dropped out. **A sequence that is free to change does so at the r
 If errors are so rare that each is lost or has taken over before the next arrives, the whole population is at one sequence at a time, and steps from one to another. It goes from $s$ to $t$ at the rate $N k_{ts}\thinspace\pi(g_{t} - g_{s})$. From (12.12), $\pi(\Delta)/\pi(-\Delta)$ is $e^{2N\Delta}$, for small $\Delta$ and with $N$ in place of $N - 1$. Together with (12.2) this is detailed balance, and after a long time the population is found at $s$ with the probability
 
 $$
-P_s \thickspace\propto\thickspace  q_s\thinspace e^{\thinspace2N g_s} \tag{12.14}
+P_s \ \propto\  q_s\thinspace e^{\thinspace2N g_s} \qquad\qquad\text{(12.14)}
 $$
 
 **This is Boltzmann’s distribution, with growth in place of the negative energy, and $2N$ in place of the inverse temperature.** A small population is hot. It wanders over the whole landscape and hardly feels the hills. A large one is cold, and sits on the peaks. A single sequence, too, has an entropy: it is the logarithm of the share of sequences that do as well.
@@ -3489,7 +3489,7 @@ $$
 Like every such distribution, (12.14) makes a certain quantity as large as possible:
 
 $$
-\langle g\rangle_P - \frac{1}{2N}\sum_s P_s\ln\frac{P_s}{q_s} \tag{12.15}
+\langle g\rangle_P - \frac{1}{2N}\sum_s P_s\ln\frac{P_s}{q_s} \qquad\qquad\text{(12.15)}
 $$
 
 It is growth less the price of information, once more. For a population without end the price was the rent. For a small one it is $1/2N$ per nat.
@@ -3497,7 +3497,7 @@ It is growth less the price of information, once more. For a population without 
 Now let a share $e^{-I}$ of sequences have a function that is worth $\Delta$. By (12.14) the function is present for more than half of the time if
 
 $$
-2N\Delta \thickspace>\thickspace  I \tag{12.16}
+2N\Delta \ >\  I \qquad\qquad\text{(12.16)}
 $$
 
 The advantage has to outweigh the sheer number of sequences that don’t work. For an additive function this says that each letter must earn its own place. A letter worth much less than $1/2N$ will be right no more often than chance would have it.
@@ -3507,7 +3507,7 @@ The advantage has to outweigh the sheer number of sequences that don’t work. F
 In a large population a function is lost if its advantage doesn’t cover its rent. In a small one it is lost if (12.16) fails. The first loss is an average, and happens to every cloud. The second is an accident, and must happen sooner or later. Put side by side, with the floor under the rent from Chapter 11,
 
 $$
-\Delta \thickspace>\thickspace  \frac{I}{2N} \quad(\text{few}), \qquad\qquad\Delta \thickspace>\thickspace  \rho\thickspace\ge\thickspace  \kappa\thinspace\alpha\thinspace I \quad(\text{many}) \tag{12.17}
+\Delta \ >\  \frac{I}{2N} \quad(\text{few}), \qquad\qquad\Delta \ >\  \rho\ \ge\  \kappa\thinspace\alpha\thinspace I \quad(\text{many}) \qquad\qquad\text{(12.17)}
 $$
 
 **Either way, a function must earn in proportion to its information.** The price of a nat is $1/2N$ or $\kappa\alpha$, whichever is the larger. They are equal at $N = 1/2\kappa\alpha$. Below that number more copies help. Above it only better copying does (Figure 12.1, right).
@@ -3515,7 +3515,7 @@ $$
 Condition (12.16) speaks of very long times. A population that already has the function may keep it for long without satisfying the condition for finding it again. Let $u$ be the chance per copy of losing the function. Then an accident happens after about
 
 $$
-T \thickspace\approx\thickspace  \frac{e^{2N\Delta}-1}{2N\Delta\thinspace u} \tag{12.18}
+T \ \approx\  \frac{e^{2N\Delta}-1}{2N\Delta\thinspace u} \qquad\qquad\text{(12.18)}
 $$
 
 turns. This has the form of an escape over a barrier, and it depends on $N$ exponentially. A few times $1/2N$ in advantage makes the difference between a function that is soon gone and one that lasts.
@@ -3527,13 +3527,13 @@ Let a large population stand on a long slope, where improvements worth $s$ each 
 By Fisher’s theorem the speed $v$ is the variance of $g$ in the cloud. In a population without end, a few sequences would at once be far ahead, and the variance would grow without limit. But sequences come in whole numbers. The front of the cloud is where the expected number falls to one. For a Gaussian cloud of variance $v$ this is at a height $\ell$ above the mean, with
 
 $$
-\ell^2 = 2v\ln N \tag{12.19}
+\ell^2 = 2v\ln N \qquad\qquad\text{(12.19)}
 $$
 
 The front moves when one of the few sequences there is improved. They multiply at the rate $\ell$ relative to the mean, and it takes them a time of about $\ln(s/u)/\ell$ to become numerous enough to yield a sequence one step better. So $v = s\ell/\ln(s/u)$. Eliminating $\ell$,
 
 $$
-v \thickspace\approx\thickspace  \frac{2s^2\thinspace\ln N}{\ln^2(s/u)} \tag{12.20}
+v \ \approx\  \frac{2s^2\thinspace\ln N}{\ln^2(s/u)} \qquad\qquad\text{(12.20)}
 $$
 
 The speed rises only as the logarithm of the number. Improvements that arise in different lines can’t be joined. They compete, and all but one of them are lost. **What limits a large population is not the supply of improvements but the fact that each sequence has only one parent.** If sequences exchange pieces, improvements at different places need not compete, letters become independent as in (12.7), and the speed can rise with the number itself.
@@ -3660,13 +3660,13 @@ This chapter lists the questions that the book cannot answer. Each is put as sha
 For a list of parts in a held bath, Part One gave
 
 $$
-L\thinspace n = \lambda\thinspace n, \qquad v\thinspace L = \lambda\thinspace v \tag{13.1}
+L\thinspace n = \lambda\thinspace n, \qquad v\thinspace L = \lambda\thinspace v \qquad\qquad\text{(13.1)}
 $$
 
 and with it the growth rate $\lambda$, the composition, and the prospects $v$ of every state. For a machine, Part Two gave the ratio of forward to backward turns, which is fixed by the bath alone. It also showed that a machine has no worth of its own, since every state of a cycle has the same prospects. Its worth is lent by the cell. For a sequence that is copied once in every generation it gave the rent,
 
 $$
-\rho= n_e\thinspace\varepsilon\thickspace\le\thickspace  \ln M - \lambda T \tag{13.2}
+\rho= n_e\thinspace\varepsilon\ \le\  \ln M - \lambda T \qquad\qquad\text{(13.2)}
 $$
 
 where $n_{e}$ is the number of letters that matter, $\varepsilon$ the error made on each, $M$ the number of copies left by each working sequence, and $T$ the generation time.
@@ -3676,7 +3676,7 @@ In each of these results the other description appears as a constant. The operat
 To join them, one function is needed. Let $\xi$ stand for everything about a sequence that its surroundings can feel: the weight of its fold, the firmness of its grip, its rate of turning. Let $\beta(\xi,\thinspace z)$ be the number of copies made in unit time of a sequence with parameters $\xi$, in a cell with contents $z$. Then the numbers $n(\xi)$ of sequences in each cell of a growing line obey
 
 $$
-\frac{dn(\xi')}{dt} = \sum_{\xi} n(\xi)\thinspace\beta(\xi, z)\thinspace Q(\xi\to\xi') \thickspace-\thickspace  \lambda\thinspace n(\xi') \tag{13.3}
+\frac{dn(\xi')}{dt} = \sum_{\xi} n(\xi)\thinspace\beta(\xi, z)\thinspace Q(\xi\to\xi') \ -\  \lambda\thinspace n(\xi') \qquad\qquad\text{(13.3)}
 $$
 
 where $Q$ is the chance that a copy made from $\xi$ arrives at $\xi'$. This is equation (12.1) with one change. **The machines that make up $z$ are the sequences counted by $n$.** The things copied set the rates of copying (Figure 13.1).
@@ -3692,7 +3692,7 @@ Equation (13.3) is a way of putting the problem, and no more. Every question bel
 The first need is the map from a sequence to its parameters $\xi$. Chapter 10 found what values a machine should have. Its grip should release near the geometric mean of two rates, and its fold should lie in a window set by the generation time. Chapters 11 and 12 found the cost of finding such values. If a share $\Omega$ of all sequences has them, the cost is
 
 $$
-I = -\ln\Omega \tag{13.4}
+I = -\ln\Omega \qquad\qquad\text{(13.4)}
 $$
 
 and the same $\Omega$ fixes how easily they are lost, since the share of sequences at $\xi$ times the chance of stepping to $\xi'$ equals the share at $\xi'$ times the chance of stepping back.
@@ -3712,7 +3712,7 @@ The questions are these.
 Suppose that the copying rate were a product,
 
 $$
-\beta(\xi, z) = a(z)\thinspace h(\xi) \tag{13.5}
+\beta(\xi, z) = a(z)\thinspace h(\xi) \qquad\qquad\text{(13.5)}
 $$
 
 The steady solution of (13.3) would then be the same in every cell. The sequences could be found with no cell in the problem, and the cell would need only the mean of $h$. This book was written as though (13.5) were true. Part One held the list fixed, and Part Two held the cell fixed.
@@ -3720,7 +3720,7 @@ The steady solution of (13.3) would then be the same in every cell. The sequence
 Where (13.5) holds, a sequence carries no information about the cell it is in. Over any set of cell states for which the solution of (13.3) is the same, the mutual information between sequence and state is zero,
 
 $$
-I(\sigma; z) = \Big\langle\sum_{\xi} p_z(\xi)\thinspace\ln\frac{p_z(\xi)}{\bar p(\xi)} \Big\rangle_z = 0 \tag{13.6}
+I(\sigma; z) = \Big\langle\sum_{\xi} p_z(\xi)\thinspace\ln\frac{p_z(\xi)}{\bar p(\xi)} \Big\rangle_z = 0 \qquad\qquad\text{(13.6)}
 $$
 
 where $p_{z}$ is the distribution of sequences in state $z$ and $\bar{p}$ its mean over the states. **The directions in which the problem separates are those in which a sequence says nothing about its cell.** Whatever a sequence knows of its cell lies in the remainder, and there the two descriptions must be solved together.
@@ -3770,7 +3770,7 @@ Part One found when a part is kept. Its gain in growth must exceed its rent. It 
 A step from a list $A$ to a list with one part more changes the distribution of sequences from $p_{A}$ to $p_{B}$. Its cost is
 
 $$
-I(A \to B) = \sum_{\xi} p_B(\xi)\thinspace\ln\frac{p_B(\xi)}{p_A(\xi)} \tag{13.7}
+I(A \to B) = \sum_{\xi} p_B(\xi)\thinspace\ln\frac{p_B(\xi)}{p_A(\xi)} \qquad\qquad\text{(13.7)}
 $$
 
 16. Is there a staircase? That is, a sequence of lists, each of them a growing state, in which every step costs less than the search potential of the state before it, running from a few parts to a cell.
@@ -3786,7 +3786,7 @@ Every known cell keeps its list in one polymer and does its work with another. A
 The rent sharpens an old difficulty. A list is held only if $n_{e}\thinspace\varepsilon$ is less than $\ln M$. A reader that makes few errors is long, and a long reader is a long list. Let the reader need $n_{r}(\varepsilon)$ letters to reach the error $\varepsilon$. Then
 
 $$
-\big[\thinspace n_r(\varepsilon) + n_0\thinspace\big]\thinspace\varepsilon\thickspace\le\thickspace  \ln M \tag{13.8}
+\big[\thinspace n_r(\varepsilon) + n_0\thinspace\big]\thinspace\varepsilon\ \le\  \ln M \qquad\qquad\text{(13.8)}
 $$
 
 where $n_{0}$ counts the letters for everything else. Whether (13.8) can be met at all depends on how fast $n_{r}$ rises as $\varepsilon$ falls, and this is a fact about machines that is not known.

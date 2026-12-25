@@ -22,7 +22,7 @@ Version 0.1 is sent out for comment. Its results and its numbers may change. If 
 | --- | --- |
 | `Biophysics.pdf` | The book as it is meant to be read |
 | `text/` | The same text, one Markdown file for each chapter |
-| `biophysics.md` | The whole text in one file |
+| `biophysics.md` | The whole text in one file, to download or to give to an assistant |
 | `figures/` | The figures |
 | `AGENTS.md` | A guide for language models that read the book for someone |
 | `index.json` | Every section, equation, figure, table, statement, problem and source, with its number |

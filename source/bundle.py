@@ -135,7 +135,7 @@ def main():
     open(os.path.join(OUT, "text", "notation.md"), "w").write(front)
     contents = ("- [Foreword](text/00-foreword.md)\n" if 0 in names else "") + "".join((f"\n**{PARTS[c['number']]}**\n\n" if c["number"] in PARTS else "\n" if c["number"] == 13 else "")
                        + f"- [{c['number']}. {c['title']}](text/{names[c['number']]})\n" for c in index["chapters"])
-    book = "# Biophysics\n\nJoseph Murphy Brisendine. Version 0.1, Christmas 2026.\n\n" + "\n\n".join(whole[:len(names) - len(index["chapters"])] + [front] + whole[len(names) - len(index["chapters"]):])
+    book = "# Biophysics\n\nJoseph Murphy Brisendine. Version 0.1, Christmas 2026.\n\n*This is the whole book in one file, to download or to give to an assistant. To read it on GitHub, open the [chapters](text) one by one: GitHub stops drawing the equations partway through a page as long as this one.*\n\n" + "\n\n".join(whole[:len(names) - len(index["chapters"])] + [front] + whole[len(names) - len(index["chapters"]):])
     open(os.path.join(OUT, "biophysics.md"), "w").write(book.replace("](../figures/", "](figures/"))
     json.dump(index, open(os.path.join(OUT, "index.json"), "w"), ensure_ascii=False, indent=1)
     used = sorted({f["file"][8:-4] for c in index["chapters"] for f in c["figures"]}) + ["cover"]

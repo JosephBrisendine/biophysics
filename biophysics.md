@@ -2,6 +2,8 @@
 
 Joseph Murphy Brisendine. Version 0.1, Christmas 2026.
 
+*This is the whole book in one file, to download or to give to an assistant. To read it on GitHub, open the [chapters](text) one by one: GitHub stops drawing the equations partway through a page as long as this one.*
+
 # Foreword
 
 *Blessed are those that read the original text.*

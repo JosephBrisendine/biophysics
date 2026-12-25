@@ -475,7 +475,7 @@ There is a second quantity, the $\sigma$ of (2.2) added up along the history of 
 Now suppose that some states can’t be told apart, or that we choose not to. Their events are added together, and $a$ and $b$ become sums. The function $(a - b)\thinspace\ln(a/b)$ is convex and of degree one, and for such a function the value at a sum never exceeds the sum of the values:
 
 $$
-\Big(\sum_i a_i-\sum_i b_i\Big)\ln\thinspace\frac{\sum_i a_i}{\sum_i b_i} \ \le\  \sum_i (a_i-b_i)\ln\thinspace\frac{a_i}{b_i} \qquad\qquad\text{(2.7)}
+\Big(\sum_i a_i-\sum_i b_i\Big)\thinspace\ln\thinspace\frac{\sum_i a_i}{\sum_i b_i} \ \le\  \sum_i (a_i-b_i)\thinspace\ln\thinspace\frac{a_i}{b_i} \qquad\qquad\text{(2.7)}
 $$
 
 **What is left out of a description goes on dissipating unseen.** A simplified model may give the right rates and the right growth. The dissipation it shows is a lower bound. The two sides of (2.7) agree when all the events that were joined had the same force, and in particular when the states that were merged are at equilibrium with one another and the joined events take the same free energy from the bath.
@@ -1202,7 +1202,7 @@ $$
 Define the control of step $r$ as the change in growth rate per relative change in its rate constant. Because $n$ and $v$ are eigenvectors, their own changes cancel to first order, and
 
 $$
-c_r \equiv\frac{\partial\lambda}{\partial\ln\thinspace k_r} = k_r\thinspace v\thinspace(B_r - D_r)\thinspace n \qquad\qquad\text{(5.4)}
+c_r \equiv\frac{\partial\lambda}{\partial\thinspace\ln\thinspace k_r} = k_r\thinspace v\thinspace(B_r - D_r)\thinspace n \qquad\qquad\text{(5.4)}
 $$
 
 Differentiating (5.3) with respect to $s$ gives
@@ -1237,7 +1237,7 @@ $$
 
 Here $V(z)$ is the prospects of a cell with contents $z$, and its gradient $\nabla V$ is the worth of one more molecule of each kind. A step has control in proportion to the worth of what it makes, less the worth of what it uses.
 
-Let $\varepsilon^{r}_ {i} = \partial\ln\thinspace f_{r}/\partial\ln\thinspace z_{i}$ be the elasticity of step $r$ towards substance $i$. Since $\nabla V$ is a left eigenvector of the linearised motion,
+Let $\varepsilon^{r}_ {i} = \partial\thinspace\ln\thinspace f_{r}/\partial\thinspace\ln\thinspace z_{i}$ be the elasticity of step $r$ towards substance $i$. Since $\nabla V$ is a left eigenvector of the linearised motion,
 
 $$
 \sum_r C_r\thinspace\varepsilon^r_i = z_i\thinspace\frac{\partial V}{\partial z_i} \qquad\qquad\text{(5.8)}
@@ -1270,7 +1270,7 @@ The right side is an average, over states, of the gain $g_{i} = [v(L'-L)]_ {i}/v
 For a large cell the same law reads
 
 $$
-\lambda' - \lambda= \sum_r \big[f'_ r(z') - f_r(z')\big]\  S_r\cdot\nabla\ln\thinspace V(z') \qquad\qquad\text{(5.11)}
+\lambda' - \lambda= \sum_r \big[f'_ r(z') - f_r(z')\big]\  S_r\cdot\nabla\thinspace\ln\thinspace V(z') \qquad\qquad\text{(5.11)}
 $$
 
 Here $V$ is needed at the new composition $z'$, away from the old steady state. It can be measured there without making the change: bring an old cell to that composition and count the descendants it leaves. The law is silent if $V(z') = 0$, that is, if the old cell could not live from the new composition.
@@ -1405,7 +1405,7 @@ $$
 The sum of the two inequalities is
 
 $$
-\sum_r \Big[ (J'_ r - J_r)\ln\thinspace\frac{k'_ r}{k_r} - (k'_ r - k_r)(T'_ r - T_r) \Big] \ \ge\  0
+\sum_r \Big[ (J'_ r - J_r)\thinspace\ln\thinspace\frac{k'_ r}{k_r} - (k'_ r - k_r)(T'_ r - T_r) \Big] \ \ge\  0
 $$
 
 Let a single rate be raised, and let $\bar{k} = (k' - k)/\ln(k'/k)$, a mean that lies between $k$ and $k'$. Then
@@ -1784,7 +1784,7 @@ Take a newborn cell with list $s$ and follow it until it next divides, releasing
 The reverse of a route that yields $t$ begins by fusing with a cell that carries $t$. If $\beta$ is the rate constant of fusion, such encounters occur at the rate $\beta cp_{t}$. Not every encounter leads back to the start, so the $b_{i}$ for list $t$ sum to at most $\beta cp_{t}$. The logarithm being concave, the mean of $\sigma_{i} = \ln(a_{i}/b_{i})$ obeys
 
 $$
-\langle\sigma\rangle_s \ \ge\  \ln\thinspace\frac{a}{\beta c} + \sum_t q(t|s)\ln\thinspace\frac{q(t|s)}{p_t} \qquad\qquad\text{(7.6)}
+\langle\sigma\rangle_s \ \ge\  \ln\thinspace\frac{a}{\beta c} + \sum_t q(t|s)\thinspace\ln\thinspace\frac{q(t|s)}{p_t} \qquad\qquad\text{(7.6)}
 $$
 
 Now average both sides over parents drawn from the bath. The last term becomes at least the mutual information of parent and daughter, $I(s;\thinspace t)$, and equals it when the daughters’ lists are distributed like those of the bath:
@@ -1854,7 +1854,7 @@ In the last case the population is at equilibrium as far as its lists are concer
 The second law is almost indifferent to accuracy. If each letter is miscopied with probability $\varepsilon$, and all wrong letters are equally likely, the errors enter (7.11) only through
 
 $$
-H(t|s) = n\thinspace\big[\thinspace  -\varepsilon\ln\thinspace\varepsilon- (1-\varepsilon)\ln(1-\varepsilon) + \varepsilon\ln(m-1) \thinspace\big] \qquad\qquad\text{(7.13)}
+H(t|s) = n\thinspace\big[\thinspace  -\varepsilon\thinspace\ln\thinspace\varepsilon- (1-\varepsilon)\thinspace\ln(1-\varepsilon) + \varepsilon\thinspace\ln(m-1) \thinspace\big] \qquad\qquad\text{(7.13)}
 $$
 
 With four letters and $\varepsilon= 10^{-3}$ this is 0.009 per letter, against $\ln\thinspace4 = 1.386$ for the letter itself. Going from one error in a thousand to none at all raises the least price by less than 1%.
@@ -2365,7 +2365,7 @@ $$
 A machine is therefore two independent things. One is a **coin**, which decides the direction of each turn and falls forward or backward with probability
 
 $$
-p_\pm= \frac{e^{\pm A/2}}{2\thinspace\cos\thinspace h(A/2)} \qquad\qquad\text{(9.4)}
+p_\pm= \frac{e^{\pm A/2}}{2\thinspace\cosh(A/2)} \qquad\qquad\text{(9.4)}
 $$
 
 The other is a **clock**, which decides when the turn is complete and knows nothing of the coin. The bias of the coin depends on the drive alone and is set by the bath. The molecule has a say only in the clock.
@@ -2389,7 +2389,7 @@ This is the fluctuation theorem in its most familiar form. In Part One it was no
 The form that growth does obey holds here as well. Weight each history by $e^{-\chi\sigma}$, where $\sigma= nA$ is what it has dissipated in its turns. Let $\Lambda(\chi)$ be the rate at which the weighted total grows. It is an eigenvalue of the rates of the ring, with the step that closes the ring weighted by $e^{\mp\chi A}$. In the determinant that fixes the eigenvalues, $\chi$ can enter only through products that go right round. There are two of these, $\Pi_{+}$ and $\Pi_{-}$, so that
 
 $$
-Q(\Lambda) = \Pi_+e^{-\chi A} + \Pi_-e^{\chi A} = 2\sqrt{\Pi_+\Pi_-}\thinspace\cos\thinspace h\negthinspace\big[A(\chi-\tfrac12)\big] \qquad\qquad\text{(9.6)}
+Q(\Lambda) = \Pi_+e^{-\chi A} + \Pi_-e^{\chi A} = 2\sqrt{\Pi_+\Pi_-}\thinspace\cosh\negthinspace\big[A(\chi-\tfrac12)\big] \qquad\qquad\text{(9.6)}
 $$
 
 where $Q$ is a polynomial of degree $N$ that doesn't contain $\chi$. The coin is on the right of this equation and the clock is on the left. The right side is unchanged when $\chi$ is replaced by $1 - \chi$. Hence so is $\Lambda$:
@@ -2439,7 +2439,7 @@ They are the greatest speed, the extent to which substrate fills the machines, a
 Two machines with the same $J$ may differ in how evenly they turn. Let the variance of $n$ grow as $FJt$. For events that come at random $F$ is one, and for a perfect clock with no backward turns it is zero. Let $c^{2}$ be the variance of the time of one turn, divided by the square of its mean. The coin and the clock each contribute:
 
 $$
-F = \coth\thinspace\frac A2 - (1-c^2)\tanh\thinspace\frac A2 \qquad\qquad\text{(9.12)}
+F = \coth\thinspace\frac A2 - (1-c^2)\thinspace\tanh\thinspace\frac A2 \qquad\qquad\text{(9.12)}
 $$
 
 The drive limits the evenness. For a ring of $N$ states,
@@ -2491,7 +2491,7 @@ $$
 As $a$ is raised from nothing to a great excess, $R$ goes from $k_{2}'/k_{2}$ to $k_{1}/k_{1}'$. Divide the second by the first:
 
 $$
-\frac{R_{\max}}{R_{\min}} = \frac{k_1k_2}{k_1'k_2'} = e^{A}, \qquad\frac{\partial\ln\thinspace R}{\partial\ln\thinspace a} \ \le\  \tanh\thinspace\frac A4 \qquad\qquad\text{(9.18)}
+\frac{R_{\max}}{R_{\min}} = \frac{k_1k_2}{k_1'k_2'} = e^{A}, \qquad\frac{\partial\thinspace\ln\thinspace R}{\partial\thinspace\ln\thinspace a} \ \le\  \tanh\thinspace\frac A4 \qquad\qquad\text{(9.18)}
 $$
 
 **The range of the switch is the exponential of the drive.** At equilibrium the range is one. The enzymes may be present in any amounts and the protein won't take notice, because catalysts don't move an equilibrium. With a drive the ratio of the forms reports the amount of an enzyme, and the cell can use it as a signal.
@@ -3110,7 +3110,7 @@ It also says what a landscape is. We shall picture function as a height above th
 Suppose an environment can make a single distinction among the letters: this group, or the rest. Which one tells it most? If the group makes up the share $x$ of the letters, the answer to one such question is worth
 
 $$
-H(x) = -x\thinspace\ln\thinspace x - (1-x)\ln(1-x) \qquad\qquad\text{(11.7)}
+H(x) = -x\thinspace\ln\thinspace x - (1-x)\thinspace\ln(1-x) \qquad\qquad\text{(11.7)}
 $$
 
 This is greatest when the split is even.
@@ -3174,7 +3174,7 @@ The last term is the information in the rule itself. A sound rule for design is 
 *From below, by comparison.* Take a fair sample of working sequences and ask of each place separately how far its letters depart from the reference. If the letters of the reference are independent, then
 
 $$
-\sum_{i=1}^n \sum_a p_i(a)\ln\thinspace\frac{p_i(a)}{q_a} \ \le\  I \qquad\qquad\text{(11.13)}
+\sum_{i=1}^n \sum_a p_i(a)\thinspace\ln\thinspace\frac{p_i(a)}{q_a} \ \le\  I \qquad\qquad\text{(11.13)}
 $$
 
 What is missed is whatever the letters do in concert. The sample must be fair. Sequences taken from living things share ancestors as well as functions, and may seem to need more than they do.

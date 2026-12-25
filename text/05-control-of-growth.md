@@ -27,7 +27,7 @@ $$
 Define the control of step $r$ as the change in growth rate per relative change in its rate constant. Because $n$ and $v$ are eigenvectors, their own changes cancel to first order, and
 
 $$
-c_r \equiv\frac{\partial\lambda}{\partial\ln\thinspace k_r} = k_r\thinspace v\thinspace(B_r - D_r)\thinspace n \qquad\qquad\text{(5.4)}
+c_r \equiv\frac{\partial\lambda}{\partial\thinspace\ln\thinspace k_r} = k_r\thinspace v\thinspace(B_r - D_r)\thinspace n \qquad\qquad\text{(5.4)}
 $$
 
 Differentiating (5.3) with respect to $s$ gives
@@ -62,7 +62,7 @@ $$
 
 Here $V(z)$ is the prospects of a cell with contents $z$, and its gradient $\nabla V$ is the worth of one more molecule of each kind. A step has control in proportion to the worth of what it makes, less the worth of what it uses.
 
-Let $\varepsilon^{r}_ {i} = \partial\ln\thinspace f_{r}/\partial\ln\thinspace z_{i}$ be the elasticity of step $r$ towards substance $i$. Since $\nabla V$ is a left eigenvector of the linearised motion,
+Let $\varepsilon^{r}_ {i} = \partial\thinspace\ln\thinspace f_{r}/\partial\thinspace\ln\thinspace z_{i}$ be the elasticity of step $r$ towards substance $i$. Since $\nabla V$ is a left eigenvector of the linearised motion,
 
 $$
 \sum_r C_r\thinspace\varepsilon^r_i = z_i\thinspace\frac{\partial V}{\partial z_i} \qquad\qquad\text{(5.8)}
@@ -95,7 +95,7 @@ The right side is an average, over states, of the gain $g_{i} = [v(L'-L)]_ {i}/v
 For a large cell the same law reads
 
 $$
-\lambda' - \lambda= \sum_r \big[f'_ r(z') - f_r(z')\big]\  S_r\cdot\nabla\ln\thinspace V(z') \qquad\qquad\text{(5.11)}
+\lambda' - \lambda= \sum_r \big[f'_ r(z') - f_r(z')\big]\  S_r\cdot\nabla\thinspace\ln\thinspace V(z') \qquad\qquad\text{(5.11)}
 $$
 
 Here $V$ is needed at the new composition $z'$, away from the old steady state. It can be measured there without making the change: bring an old cell to that composition and count the descendants it leaves. The law is silent if $V(z') = 0$, that is, if the old cell could not live from the new composition.
@@ -230,7 +230,7 @@ $$
 The sum of the two inequalities is
 
 $$
-\sum_r \Big[ (J'_ r - J_r)\ln\thinspace\frac{k'_ r}{k_r} - (k'_ r - k_r)(T'_ r - T_r) \Big] \ \ge\  0
+\sum_r \Big[ (J'_ r - J_r)\thinspace\ln\thinspace\frac{k'_ r}{k_r} - (k'_ r - k_r)(T'_ r - T_r) \Big] \ \ge\  0
 $$
 
 Let a single rate be raised, and let $\bar{k} = (k' - k)/\ln(k'/k)$, a mean that lies between $k$ and $k'$. Then

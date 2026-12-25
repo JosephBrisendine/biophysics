@@ -47,7 +47,7 @@ $$
 A machine is therefore two independent things. One is a **coin**, which decides the direction of each turn and falls forward or backward with probability
 
 $$
-p_\pm= \frac{e^{\pm A/2}}{2\thinspace\cos\thinspace h(A/2)} \qquad\qquad\text{(9.4)}
+p_\pm= \frac{e^{\pm A/2}}{2\thinspace\cosh(A/2)} \qquad\qquad\text{(9.4)}
 $$
 
 The other is a **clock**, which decides when the turn is complete and knows nothing of the coin. The bias of the coin depends on the drive alone and is set by the bath. The molecule has a say only in the clock.
@@ -71,7 +71,7 @@ This is the fluctuation theorem in its most familiar form. In Part One it was no
 The form that growth does obey holds here as well. Weight each history by $e^{-\chi\sigma}$, where $\sigma= nA$ is what it has dissipated in its turns. Let $\Lambda(\chi)$ be the rate at which the weighted total grows. It is an eigenvalue of the rates of the ring, with the step that closes the ring weighted by $e^{\mp\chi A}$. In the determinant that fixes the eigenvalues, $\chi$ can enter only through products that go right round. There are two of these, $\Pi_{+}$ and $\Pi_{-}$, so that
 
 $$
-Q(\Lambda) = \Pi_+e^{-\chi A} + \Pi_-e^{\chi A} = 2\sqrt{\Pi_+\Pi_-}\thinspace\cos\thinspace h\negthinspace\big[A(\chi-\tfrac12)\big] \qquad\qquad\text{(9.6)}
+Q(\Lambda) = \Pi_+e^{-\chi A} + \Pi_-e^{\chi A} = 2\sqrt{\Pi_+\Pi_-}\thinspace\cosh\negthinspace\big[A(\chi-\tfrac12)\big] \qquad\qquad\text{(9.6)}
 $$
 
 where $Q$ is a polynomial of degree $N$ that doesn't contain $\chi$. The coin is on the right of this equation and the clock is on the left. The right side is unchanged when $\chi$ is replaced by $1 - \chi$. Hence so is $\Lambda$:
@@ -121,7 +121,7 @@ They are the greatest speed, the extent to which substrate fills the machines, a
 Two machines with the same $J$ may differ in how evenly they turn. Let the variance of $n$ grow as $FJt$. For events that come at random $F$ is one, and for a perfect clock with no backward turns it is zero. Let $c^{2}$ be the variance of the time of one turn, divided by the square of its mean. The coin and the clock each contribute:
 
 $$
-F = \coth\thinspace\frac A2 - (1-c^2)\tanh\thinspace\frac A2 \qquad\qquad\text{(9.12)}
+F = \coth\thinspace\frac A2 - (1-c^2)\thinspace\tanh\thinspace\frac A2 \qquad\qquad\text{(9.12)}
 $$
 
 The drive limits the evenness. For a ring of $N$ states,
@@ -173,7 +173,7 @@ $$
 As $a$ is raised from nothing to a great excess, $R$ goes from $k_{2}'/k_{2}$ to $k_{1}/k_{1}'$. Divide the second by the first:
 
 $$
-\frac{R_{\max}}{R_{\min}} = \frac{k_1k_2}{k_1'k_2'} = e^{A}, \qquad\frac{\partial\ln\thinspace R}{\partial\ln\thinspace a} \ \le\  \tanh\thinspace\frac A4 \qquad\qquad\text{(9.18)}
+\frac{R_{\max}}{R_{\min}} = \frac{k_1k_2}{k_1'k_2'} = e^{A}, \qquad\frac{\partial\thinspace\ln\thinspace R}{\partial\thinspace\ln\thinspace a} \ \le\  \tanh\thinspace\frac A4 \qquad\qquad\text{(9.18)}
 $$
 
 **The range of the switch is the exponential of the drive.** At equilibrium the range is one. The enzymes may be present in any amounts and the protein won't take notice, because catalysts don't move an equilibrium. With a drive the ratio of the forms reports the amount of an enzyme, and the cell can use it as a signal.

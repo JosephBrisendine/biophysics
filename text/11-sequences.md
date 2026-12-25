@@ -75,7 +75,7 @@ It also says what a landscape is. We shall picture function as a height above th
 Suppose an environment can make a single distinction among the letters: this group, or the rest. Which one tells it most? If the group makes up the share $x$ of the letters, the answer to one such question is worth
 
 $$
-H(x) = -x\thinspace\ln\thinspace x - (1-x)\ln(1-x) \qquad\qquad\text{(11.7)}
+H(x) = -x\thinspace\ln\thinspace x - (1-x)\thinspace\ln(1-x) \qquad\qquad\text{(11.7)}
 $$
 
 This is greatest when the split is even.
@@ -139,7 +139,7 @@ The last term is the information in the rule itself. A sound rule for design is 
 *From below, by comparison.* Take a fair sample of working sequences and ask of each place separately how far its letters depart from the reference. If the letters of the reference are independent, then
 
 $$
-\sum_{i=1}^n \sum_a p_i(a)\ln\thinspace\frac{p_i(a)}{q_a} \ \le\  I \qquad\qquad\text{(11.13)}
+\sum_{i=1}^n \sum_a p_i(a)\thinspace\ln\thinspace\frac{p_i(a)}{q_a} \ \le\  I \qquad\qquad\text{(11.13)}
 $$
 
 What is missed is whatever the letters do in concert. The sample must be fair. Sequences taken from living things share ancestors as well as functions, and may seem to need more than they do.

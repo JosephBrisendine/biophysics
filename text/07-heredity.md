@@ -53,7 +53,7 @@ Take a newborn cell with list $s$ and follow it until it next divides, releasing
 The reverse of a route that yields $t$ begins by fusing with a cell that carries $t$. If $\beta$ is the rate constant of fusion, such encounters occur at the rate $\beta cp_{t}$. Not every encounter leads back to the start, so the $b_{i}$ for list $t$ sum to at most $\beta cp_{t}$. The logarithm being concave, the mean of $\sigma_{i} = \ln(a_{i}/b_{i})$ obeys
 
 $$
-\langle\sigma\rangle_s \ \ge\  \ln\thinspace\frac{a}{\beta c} + \sum_t q(t|s)\ln\thinspace\frac{q(t|s)}{p_t} \qquad\qquad\text{(7.6)}
+\langle\sigma\rangle_s \ \ge\  \ln\thinspace\frac{a}{\beta c} + \sum_t q(t|s)\thinspace\ln\thinspace\frac{q(t|s)}{p_t} \qquad\qquad\text{(7.6)}
 $$
 
 Now average both sides over parents drawn from the bath. The last term becomes at least the mutual information of parent and daughter, $I(s;\thinspace t)$, and equals it when the daughters’ lists are distributed like those of the bath:
@@ -123,7 +123,7 @@ In the last case the population is at equilibrium as far as its lists are concer
 The second law is almost indifferent to accuracy. If each letter is miscopied with probability $\varepsilon$, and all wrong letters are equally likely, the errors enter (7.11) only through
 
 $$
-H(t|s) = n\thinspace\big[\thinspace  -\varepsilon\ln\thinspace\varepsilon- (1-\varepsilon)\ln(1-\varepsilon) + \varepsilon\ln(m-1) \thinspace\big] \qquad\qquad\text{(7.13)}
+H(t|s) = n\thinspace\big[\thinspace  -\varepsilon\thinspace\ln\thinspace\varepsilon- (1-\varepsilon)\thinspace\ln(1-\varepsilon) + \varepsilon\thinspace\ln(m-1) \thinspace\big] \qquad\qquad\text{(7.13)}
 $$
 
 With four letters and $\varepsilon= 10^{-3}$ this is 0.009 per letter, against $\ln\thinspace4 = 1.386$ for the letter itself. Going from one error in a thousand to none at all raises the least price by less than 1%.

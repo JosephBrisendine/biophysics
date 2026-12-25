@@ -75,7 +75,7 @@ There is a second quantity, the $\sigma$ of (2.2) added up along the history of 
 Now suppose that some states can’t be told apart, or that we choose not to. Their events are added together, and $a$ and $b$ become sums. The function $(a - b)\thinspace\ln(a/b)$ is convex and of degree one, and for such a function the value at a sum never exceeds the sum of the values:
 
 $$
-\Big(\sum_i a_i-\sum_i b_i\Big)\ln\thinspace\frac{\sum_i a_i}{\sum_i b_i} \ \le\  \sum_i (a_i-b_i)\ln\thinspace\frac{a_i}{b_i} \qquad\qquad\text{(2.7)}
+\Big(\sum_i a_i-\sum_i b_i\Big)\thinspace\ln\thinspace\frac{\sum_i a_i}{\sum_i b_i} \ \le\  \sum_i (a_i-b_i)\thinspace\ln\thinspace\frac{a_i}{b_i} \qquad\qquad\text{(2.7)}
 $$
 
 **What is left out of a description goes on dissipating unseen.** A simplified model may give the right rates and the right growth. The dissipation it shows is a lower bound. The two sides of (2.7) agree when all the events that were joined had the same force, and in particular when the states that were merged are at equilibrium with one another and the joined events take the same free energy from the bath.

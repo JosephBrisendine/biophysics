@@ -10,7 +10,7 @@ These letters keep one meaning throughout Part One.
 | $F(z),\ K(z)$ | rate of change of the contents; its table of responses $\partial F/\partial z$ |
 | $L,\ n,\ v$ | rates for a population; numbers of cells in each state; prospects |
 | $V(z)$ | prospects of a large cell |
-| $\mathcal R$ | replacement number |
+| $ℛ$ | replacement number |
 | $G,\ \mu$ | free energy of a cell; chemical potential, both in units of $kT$ |
 | $\sigma$ | free energy dissipated in one event, or along one history |
 | $D$ | rate of dissipation. A diffusion constant carries the name of its substance, as in $D_c$ |

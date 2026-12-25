@@ -98,6 +98,7 @@ def github(t):
     """GitHub reads some signs inside mathematics as Markdown, so write them in a way that it leaves alone."""
     def words(m):
         s = re.sub(r"\\[,;!{}\\|]|\*", lambda k: SPELL[k[0]], m[0])
+        s = re.sub(r"\\mathcal *\{?([RL])\}?", lambda k: {"R": "ℛ", "L": "ℒ"}[k[1]], s)     # GitHub would set a plain R or L
         s = re.sub(r"(?<=[}\]')])_(?=\S)", "_ ", s)
         s = re.sub(r"\\(ln|log|exp|sinh|cosh|tanh|coth|sin|cos)\s*(?=[A-Za-z0-9]|\\(?!big|Big|lbrace|left|thinspace|negthinspace|qquad|cdot|ne\b|ge\b|le\b| ))",
                    lambda k: k[0].strip() + r"\thinspace ", s)      # GitHub sets "ln c" as "lnc"
@@ -129,6 +130,7 @@ def main():
         whole.append(t)
         open(os.path.join(OUT, "text", names[n]), "w").write(t)
     front = open(os.path.join(HERE, "tex", "notation.md")).read()
+    front = github(front)
     open(os.path.join(OUT, "text", "notation.md"), "w").write(front)
     contents = ("- [Foreword](text/00-foreword.md)\n" if 0 in names else "") + "".join((f"\n**{PARTS[c['number']]}**\n\n" if c["number"] in PARTS else "\n" if c["number"] == 13 else "")
                        + f"- [{c['number']}. {c['title']}](text/{names[c['number']]})\n" for c in index["chapters"])

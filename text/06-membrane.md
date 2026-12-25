@@ -41,10 +41,10 @@ When can a membrane move a substance from one side to the other, with the substa
 Near equilibrium the second argument is Curie’s principle. Write the flow $J$ and the rate of burning $r$ as linear in the two forces, the free energy $\Delta\mu$ gained by crossing inwards and the free energy $A$ released by the fuel:
 
 $$
-J = \mathcal L_{11}\thinspace\Delta\mu+ \mathcal L_{12}\thinspace A, \qquad r = \mathcal L_{12}\thinspace\Delta\mu+ \mathcal L_{22}\thinspace A \qquad\qquad\text{(6.4)}
+J = ℒ_{11}\thinspace\Delta\mu+ ℒ_{12}\thinspace A, \qquad r = ℒ_{12}\thinspace\Delta\mu+ ℒ_{22}\thinspace A \qquad\qquad\text{(6.4)}
 $$
 
-Reflection reverses $J$ and $\Delta\mu$ but not $r$ and $A$. Hence $\mathcal{L}_ {12} = 0$ unless the membrane has two different faces.
+Reflection reverses $J$ and $\Delta\mu$ but not $r$ and $A$. Hence $ℒ_{12} = 0$ unless the membrane has two different faces.
 
 **To move something, a membrane must be both driven and lopsided, and either one alone gives nothing.** The lopsidedness may lie in the machinery, all pumps facing one way. It may equally lie in the fuel: a perfectly symmetric carrier moves its cargo if the fuel is on one side only. A closed surface with its reactions inside has this asymmetry for nothing. Pumps, which use it, are the subject of Chapter 10.
 
@@ -232,7 +232,7 @@ A voltage of 100 mV takes about 6,000 charges per square micrometre. That is 20,
 
 **6.4 Many small pumps.** Pumps are inserted facing in or out at random, $N$ in all. How does the net flow of a typical cell grow with $N$? What does this say about the need to control the direction of insertion?
 
-**6.5 Curvature.** The two faces of a membrane of thickness $d$, wrapped on a sphere of radius $R$, are not quite alike. Estimate the size of $\mathcal{L}_ {12}$ in (6.4) relative to $\mathcal{L}_ {11}$ and $\mathcal{L}_ {22}$ for a fuelled but otherwise symmetric membrane. For which cells might it matter?
+**6.5 Curvature.** The two faces of a membrane of thickness $d$, wrapped on a sphere of radius $R$, are not quite alike. Estimate the size of $ℒ_{12}$ in (6.4) relative to $ℒ_{11}$ and $ℒ_{22}$ for a fuelled but otherwise symmetric membrane. For which cells might it matter?
 
 ## Notes
 
@@ -297,10 +297,10 @@ The fuel burned is proportional to $N$. So the useful share of the work falls as
 
 To obtain a flow $J$, a cell with controlled insertion needs $J/j$ pumps, and one with random insertion about $(J/j)^{2}$. For a few pumps the difference is small. The need to control direction therefore comes with size and speed, and a small early cell could have done without. The cells that happened to pump the right way would have been the ones to grow.
 
-**6.5 Curvature.** When $R$ is infinite the two faces are alike, and $\mathcal{L}_ {12}$ is zero by reflection. Turning the membrane inside out changes $R$ to $-R$ and changes the sign of $\mathcal{L}_ {12}$. So the leading term is odd in $1/R$, and the only length to compare $R$ with is the thickness $d$. Dimensions then suggest
+**6.5 Curvature.** When $R$ is infinite the two faces are alike, and $ℒ_{12}$ is zero by reflection. Turning the membrane inside out changes $R$ to $-R$ and changes the sign of $ℒ_{12}$. So the leading term is odd in $1/R$, and the only length to compare $R$ with is the thickness $d$. Dimensions then suggest
 
 $$
-\mathcal L_{12} \ \sim\  \frac{d}{R}\thinspace\sqrt{\mathcal L_{11}\thinspace\mathcal L_{22}}
+ℒ_{12} \ \sim\  \frac{d}{R}\thinspace\sqrt{ℒ_{11}\thinspaceℒ_{22}}
 $$
 
-up to a numerical factor. The square root is the natural unit, since the second law requires $\mathcal{L}_ {12}^{2} \le\mathcal{L}_ {11}\mathcal{L}_ {22}$. With $d = 4$ nm the ratio $d/R$ is 0.8% for $R = 0.5$ µm and 20% for $R = 20$ nm. Curvature alone is of no use to a bacterium. It might matter for vesicles some tens of nanometres across, whose membrane is lopsided simply because it is closed.
+up to a numerical factor. The square root is the natural unit, since the second law requires $ℒ_{12}^{2} \leℒ_{11}ℒ_{22}$. With $d = 4$ nm the ratio $d/R$ is 0.8% for $R = 0.5$ µm and 20% for $R = 20$ nm. Curvature alone is of no use to a bacterium. It might matter for vesicles some tens of nanometres across, whose membrane is lopsided simply because it is closed.

@@ -46,7 +46,7 @@ These letters keep one meaning throughout Part One.
 | $F(z),\ K(z)$ | rate of change of the contents; its table of responses $\partial F/\partial z$ |
 | $L,\ n,\ v$ | rates for a population; numbers of cells in each state; prospects |
 | $V(z)$ | prospects of a large cell |
-| $\mathcal R$ | replacement number |
+| $ℛ$ | replacement number |
 | $G,\ \mu$ | free energy of a cell; chemical potential, both in units of $kT$ |
 | $\sigma$ | free energy dissipated in one event, or along one history |
 | $D$ | rate of dissipation. A diffusion constant carries the name of its substance, as in $D_c$ |
@@ -148,10 +148,10 @@ It is the same equation as (1.4). **To say that a list of parts is closed is to 
 
 A list may fail in two ways. A part may be on it that no part makes and the bath doesn’t supply; growth then dilutes it to nothing. Or each part may be made, but not for the others. Two parts that each make only themselves, at different rates, never keep their proportions, and the slower one vanishes from the mixture. A closed list is one whose parts are made for one another. A cell that goes on growing when the bath holds no ready-made parts is a prototroph. One that stops growing when a part is removed from the bath is an auxotroph for that part. Equation (1.6) is the same for both, since $F$ includes what is taken up.
 
-The sign of $\lambda$ can be read from a count. Let part $j$ make part $i$ at the rate $M_{ij}$, at the composition of the state, and let it be lost at the rate $d_{j}$. During its life it makes $M_{ij}/d_{j}$ of part $i$. Let $\mathcal{R}$ be the largest eigenvalue of this table of replacements. Then
+The sign of $\lambda$ can be read from a count. Let part $j$ make part $i$ at the rate $M_{ij}$, at the composition of the state, and let it be lost at the rate $d_{j}$. During its life it makes $M_{ij}/d_{j}$ of part $i$. Let $ℛ$ be the largest eigenvalue of this table of replacements. Then
 
 $$
-\lambda\ge0 \quad\Longleftrightarrow\quad\mathcal R \ge1, \qquad\text{and}\qquad\mathcal R = 1 + \frac{\lambda}{d} \qquad\qquad\text{(1.7)}
+\lambda\ge0 \quad\Longleftrightarrow\quadℛ \ge1, \qquad\text{and}\qquadℛ = 1 + \frac{\lambda}{d} \qquad\qquad\text{(1.7)}
 $$
 
 with the second relation when all parts are lost at the same rate $d$. **On average, the parts of a living thing make at least one replacement each before they fall apart.** Exactly one is standing still.
@@ -292,7 +292,7 @@ The chapter can be put in a sentence. Given a bath and a list of parts, **the ce
 | --- | --- |
 | What grows? | Everything on the list, in proportion, at the rate $\lambda$ |
 | What dissipates? | Building, and the replacement of what falls apart, even at $\lambda= 0$ |
-| What decays? | Every part. A list is closed when $\mathcal{R} \ge1$ |
+| What decays? | Every part. A list is closed when $ℛ \ge1$ |
 | What crosses the boundary? | Food, in proportion to the membrane the cell has made |
 | What could kill it? | Loss of any part that can’t be made without itself |
 | What is inherited? | The list, and some of every such part |
@@ -301,7 +301,7 @@ The chapter can be put in a sentence. Given a bath and a list of parts, **the ce
 
 A ribosome is the machine that builds machines. It joins about 15 amino acids a second and contains about 7,400 of them, so it needs some 8 minutes to make the protein of another ribosome. This is $1/k$, and it bounds the growth of every cell that builds in this way: even one made of ribosomes alone could multiply by no more than $e$ in that time. *E. coli* at its fastest doubles in about 20 minutes, which is within a factor of four of the bound.
 
-The bulk of its protein falls apart at about 1% an hour. At one doubling an hour $\lambda= 0.69$ per hour, and $\mathcal{R}$ is about 70. A fast bacterium is very far from standing still. For one that doubles once in three days, growth and decay are equal, and $\mathcal{R} = 2$.
+The bulk of its protein falls apart at about 1% an hour. At one doubling an hour $\lambda= 0.69$ per hour, and $ℛ$ is about 70. A fast bacterium is very far from standing still. For one that doubles once in three days, growth and decay are equal, and $ℛ = 2$.
 
 ## Problems
 
@@ -1464,10 +1464,10 @@ When can a membrane move a substance from one side to the other, with the substa
 Near equilibrium the second argument is Curie’s principle. Write the flow $J$ and the rate of burning $r$ as linear in the two forces, the free energy $\Delta\mu$ gained by crossing inwards and the free energy $A$ released by the fuel:
 
 $$
-J = \mathcal L_{11}\thinspace\Delta\mu+ \mathcal L_{12}\thinspace A, \qquad r = \mathcal L_{12}\thinspace\Delta\mu+ \mathcal L_{22}\thinspace A \qquad\qquad\text{(6.4)}
+J = ℒ_{11}\thinspace\Delta\mu+ ℒ_{12}\thinspace A, \qquad r = ℒ_{12}\thinspace\Delta\mu+ ℒ_{22}\thinspace A \qquad\qquad\text{(6.4)}
 $$
 
-Reflection reverses $J$ and $\Delta\mu$ but not $r$ and $A$. Hence $\mathcal{L}_ {12} = 0$ unless the membrane has two different faces.
+Reflection reverses $J$ and $\Delta\mu$ but not $r$ and $A$. Hence $ℒ_{12} = 0$ unless the membrane has two different faces.
 
 **To move something, a membrane must be both driven and lopsided, and either one alone gives nothing.** The lopsidedness may lie in the machinery, all pumps facing one way. It may equally lie in the fuel: a perfectly symmetric carrier moves its cargo if the fuel is on one side only. A closed surface with its reactions inside has this asymmetry for nothing. Pumps, which use it, are the subject of Chapter 10.
 
@@ -1655,7 +1655,7 @@ A voltage of 100 mV takes about 6,000 charges per square micrometre. That is 20,
 
 **6.4 Many small pumps.** Pumps are inserted facing in or out at random, $N$ in all. How does the net flow of a typical cell grow with $N$? What does this say about the need to control the direction of insertion?
 
-**6.5 Curvature.** The two faces of a membrane of thickness $d$, wrapped on a sphere of radius $R$, are not quite alike. Estimate the size of $\mathcal{L}_ {12}$ in (6.4) relative to $\mathcal{L}_ {11}$ and $\mathcal{L}_ {22}$ for a fuelled but otherwise symmetric membrane. For which cells might it matter?
+**6.5 Curvature.** The two faces of a membrane of thickness $d$, wrapped on a sphere of radius $R$, are not quite alike. Estimate the size of $ℒ_{12}$ in (6.4) relative to $ℒ_{11}$ and $ℒ_{22}$ for a fuelled but otherwise symmetric membrane. For which cells might it matter?
 
 ## Notes
 
@@ -1720,13 +1720,13 @@ The fuel burned is proportional to $N$. So the useful share of the work falls as
 
 To obtain a flow $J$, a cell with controlled insertion needs $J/j$ pumps, and one with random insertion about $(J/j)^{2}$. For a few pumps the difference is small. The need to control direction therefore comes with size and speed, and a small early cell could have done without. The cells that happened to pump the right way would have been the ones to grow.
 
-**6.5 Curvature.** When $R$ is infinite the two faces are alike, and $\mathcal{L}_ {12}$ is zero by reflection. Turning the membrane inside out changes $R$ to $-R$ and changes the sign of $\mathcal{L}_ {12}$. So the leading term is odd in $1/R$, and the only length to compare $R$ with is the thickness $d$. Dimensions then suggest
+**6.5 Curvature.** When $R$ is infinite the two faces are alike, and $ℒ_{12}$ is zero by reflection. Turning the membrane inside out changes $R$ to $-R$ and changes the sign of $ℒ_{12}$. So the leading term is odd in $1/R$, and the only length to compare $R$ with is the thickness $d$. Dimensions then suggest
 
 $$
-\mathcal L_{12} \ \sim\  \frac{d}{R}\thinspace\sqrt{\mathcal L_{11}\thinspace\mathcal L_{22}}
+ℒ_{12} \ \sim\  \frac{d}{R}\thinspace\sqrt{ℒ_{11}\thinspaceℒ_{22}}
 $$
 
-up to a numerical factor. The square root is the natural unit, since the second law requires $\mathcal{L}_ {12}^{2} \le\mathcal{L}_ {11}\mathcal{L}_ {22}$. With $d = 4$ nm the ratio $d/R$ is 0.8% for $R = 0.5$ µm and 20% for $R = 20$ nm. Curvature alone is of no use to a bacterium. It might matter for vesicles some tens of nanometres across, whose membrane is lopsided simply because it is closed.
+up to a numerical factor. The square root is the natural unit, since the second law requires $ℒ_{12}^{2} \leℒ_{11}ℒ_{22}$. With $d = 4$ nm the ratio $d/R$ is 0.8% for $R = 0.5$ µm and 20% for $R = 20$ nm. Curvature alone is of no use to a bacterium. It might matter for vesicles some tens of nanometres across, whose membrane is lopsided simply because it is closed.
 
 
 # 7. Heredity and entropy production
@@ -2679,7 +2679,7 @@ $$
 (\lambda+ d)\thinspace w = J\thinspace\frac{w}{m}, \qquad\lambda+ d = \frac Jm
 $$
 
-The worth itself cancels. During its mean stay $1/(\lambda+ d)$ the machine makes $J/(m(\lambda+ d))$ copies, which is exactly one. This holds at every growth rate, since the stay includes dilution. The number $\mathcal{R}$ of Part One counts the copies made before breaking, with dilution left out. It is $J/(md) = 1 + \lambda/d$, in agreement with equation (1.7). For a ribosome, counting only its amino acids, $J/m$ is one per 8.3 minutes. Since $\lambda$ can't exceed it, no cell with such ribosomes can double in less than $8.3\thinspace\ln\thinspace2$, or 5.7 minutes, whatever else it does.
+The worth itself cancels. During its mean stay $1/(\lambda+ d)$ the machine makes $J/(m(\lambda+ d))$ copies, which is exactly one. This holds at every growth rate, since the stay includes dilution. The number $ℛ$ of Part One counts the copies made before breaking, with dilution left out. It is $J/(md) = 1 + \lambda/d$, in agreement with equation (1.7). For a ribosome, counting only its amino acids, $J/m$ is one per 8.3 minutes. Since $\lambda$ can't exceed it, no cell with such ribosomes can double in less than $8.3\thinspace\ln\thinspace2$, or 5.7 minutes, whatever else it does.
 
 
 # 10. Machines
@@ -2947,7 +2947,7 @@ How far real machines are from the bound (10.23) can be seen from ClpXP, a machi
 
 **10.1 The myosin motor.** Myosin walks along an actin filament in steps of length $L$. Each step forward burns one ATP, and each step backward makes one. A force $F$ pulls against the walk. It slows the forward steps and hastens the backward ones, so that their rates are $\alpha= \alpha_{0}e^{-F\delta/kT}$ and $\gamma= \gamma_{0}e^{F(L-\delta)/kT}$, where $\delta$ is the distance the motor has moved when it reaches the barrier. (a) Find the force $F_{m}$ at which the motor stands still, and show that it doesn’t depend on $\delta$. (b) Find the velocity as a function of $F/F_{m}$ for $\delta= L$ and for $\delta= 0$. Which motor keeps its speed better under load?
 
-**10.2 Loose coupling.** A machine that slips a little has, near equilibrium, the flows $J_{f} = \mathcal{L}(A - qw)$ of fuel and $J_{l} = \mathcal{L}(qA - w)$ of load, where $q$ lies between 0 and 1 and measures how tightly the two are coupled. At what load does the lifting stop? Write the efficiency $J_{l}\thinspace w/(J_{f}\thinspace A)$ in terms of $x = w/A$, and show that at its greatest it equals $x^{2}$. What is it for $q = 0.9$?
+**10.2 Loose coupling.** A machine that slips a little has, near equilibrium, the flows $J_{f} = ℒ(A - qw)$ of fuel and $J_{l} = ℒ(qA - w)$ of load, where $q$ lies between 0 and 1 and measures how tightly the two are coupled. At what load does the lifting stop? Write the efficiency $J_{l}\thinspace w/(J_{f}\thinspace A)$ in terms of $x = w/A$, and show that at its greatest it equals $x^{2}$. What is it for $q = 0.9$?
 
 **10.3 How many at once.** A pump that never slips raises $n$ ions in each turn, from the concentration $c_{o}$ to $c_{i}$. What is the greatest ratio $c_{i}/c_{o}$ it can hold, and by how much must its grip on each ion change? With $A = 20$, how many ions can be raised a thousandfold in one turn?
 

@@ -74,10 +74,10 @@ It is the same equation as (1.4). **To say that a list of parts is closed is to 
 
 A list may fail in two ways. A part may be on it that no part makes and the bath doesn’t supply; growth then dilutes it to nothing. Or each part may be made, but not for the others. Two parts that each make only themselves, at different rates, never keep their proportions, and the slower one vanishes from the mixture. A closed list is one whose parts are made for one another. A cell that goes on growing when the bath holds no ready-made parts is a prototroph. One that stops growing when a part is removed from the bath is an auxotroph for that part. Equation (1.6) is the same for both, since $F$ includes what is taken up.
 
-The sign of $\lambda$ can be read from a count. Let part $j$ make part $i$ at the rate $M_{ij}$, at the composition of the state, and let it be lost at the rate $d_{j}$. During its life it makes $M_{ij}/d_{j}$ of part $i$. Let $\mathcal{R}$ be the largest eigenvalue of this table of replacements. Then
+The sign of $\lambda$ can be read from a count. Let part $j$ make part $i$ at the rate $M_{ij}$, at the composition of the state, and let it be lost at the rate $d_{j}$. During its life it makes $M_{ij}/d_{j}$ of part $i$. Let $ℛ$ be the largest eigenvalue of this table of replacements. Then
 
 $$
-\lambda\ge0 \quad\Longleftrightarrow\quad\mathcal R \ge1, \qquad\text{and}\qquad\mathcal R = 1 + \frac{\lambda}{d} \qquad\qquad\text{(1.7)}
+\lambda\ge0 \quad\Longleftrightarrow\quadℛ \ge1, \qquad\text{and}\qquadℛ = 1 + \frac{\lambda}{d} \qquad\qquad\text{(1.7)}
 $$
 
 with the second relation when all parts are lost at the same rate $d$. **On average, the parts of a living thing make at least one replacement each before they fall apart.** Exactly one is standing still.
@@ -218,7 +218,7 @@ The chapter can be put in a sentence. Given a bath and a list of parts, **the ce
 | --- | --- |
 | What grows? | Everything on the list, in proportion, at the rate $\lambda$ |
 | What dissipates? | Building, and the replacement of what falls apart, even at $\lambda= 0$ |
-| What decays? | Every part. A list is closed when $\mathcal{R} \ge1$ |
+| What decays? | Every part. A list is closed when $ℛ \ge1$ |
 | What crosses the boundary? | Food, in proportion to the membrane the cell has made |
 | What could kill it? | Loss of any part that can’t be made without itself |
 | What is inherited? | The list, and some of every such part |
@@ -227,7 +227,7 @@ The chapter can be put in a sentence. Given a bath and a list of parts, **the ce
 
 A ribosome is the machine that builds machines. It joins about 15 amino acids a second and contains about 7,400 of them, so it needs some 8 minutes to make the protein of another ribosome. This is $1/k$, and it bounds the growth of every cell that builds in this way: even one made of ribosomes alone could multiply by no more than $e$ in that time. *E. coli* at its fastest doubles in about 20 minutes, which is within a factor of four of the bound.
 
-The bulk of its protein falls apart at about 1% an hour. At one doubling an hour $\lambda= 0.69$ per hour, and $\mathcal{R}$ is about 70. A fast bacterium is very far from standing still. For one that doubles once in three days, growth and decay are equal, and $\mathcal{R} = 2$.
+The bulk of its protein falls apart at about 1% an hour. At one doubling an hour $\lambda= 0.69$ per hour, and $ℛ$ is about 70. A fast bacterium is very far from standing still. For one that doubles once in three days, growth and decay are equal, and $ℛ = 2$.
 
 ## Problems
 
